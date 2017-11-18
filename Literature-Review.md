@@ -67,6 +67,7 @@ Increased number of sales of wireless devices and with the ability to track and 
 To define these terms:
 
 • PULL: Information flow that is expected by the user;
+
 • PUSH: Information flow that will be displayed and sent to the user. [10]
 
 With the usage of a wireless network and a database in our project, it is important to send and get data to and from the database. With the help of this method, information can be get from and sent to the user in a flowing and non-disturbing way.
