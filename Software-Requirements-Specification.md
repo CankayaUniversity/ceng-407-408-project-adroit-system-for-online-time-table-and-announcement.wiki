@@ -62,6 +62,12 @@ Utku KILAVUZ c1411031@student.cankaya.edu.tr
 
 4.4.3.	[Usability](#443-usability)
 
+# **List Of Figures**
+
+* Figure 1: Website Use Case
+* Figure 2: Mobile Application Use Case
+* Figure 3: Touchscreen Use Case
+
 # 1. Introduction
 ## 1.1. Purpose
 The purpose of this document is describing the project which is called Adroit System for Online Time Table and Announcement. This project aims to update the schedule actively and display sudden announcements without losing time, eliminate the difficulty of updating the currently-used schedule tables, eliminate the risk of papers hung on the door getting damaged, prevent paper waste and ease the communication and interaction between teachers and students. This document includes detailed information about requirements of the project. It reflects the identified constraints and proposed software functionalities. Moreover, the SRS document explains how teachers and students interact with the project. This document explains how concerns of the stakeholders are met.
