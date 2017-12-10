@@ -14,3 +14,4 @@
 
 
 * [Project Website](https://onlinetimetableandannouncement.wordpress.com/)
+* [Literature View](https://github.com/CankayaUniversity/ceng-407-408-project-adroit-system-for-online-time-table-and-announcement/wiki/Literature-Review)
