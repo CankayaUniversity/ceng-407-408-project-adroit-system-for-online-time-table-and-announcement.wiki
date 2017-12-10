@@ -1,12 +1,12 @@
-## **Adroit System for Online Time Table and Announcement**
+# **Adroit System for Online Time Table and Announcement**
 
-Timur ATİLA-201311006
+Timur ATİLA c1311006@student.cankaya.edu.tr
 
-Özlem KILIÇ-201311030
+Özlem KILIÇ c1311030@student.cankaya.edu.tr
 
-Hatice Nazlı KUŞ-201311037
+Hatice Nazlı KUŞ c1311037@student.cankaya.edu.tr
 
-Utku KILAVUZ-201411031
+Utku KILAVUZ c1411031@student.cankaya.edu.tr
 
 
 
