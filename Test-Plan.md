@@ -8,12 +8,164 @@ Hatice Nazlı KUŞ c1311037@student.cankaya.edu.tr
 
 Utku KILAVUZ c1411031@student.cankaya.edu.tr
 
-# 1.	INTRODUCTION
+# **Table Of Contents**
+
+1.	[Introduction](#1-introduction)
+
+1.1	[Version Control](#11-version-control)
+
+1.2	[Overview](#12-overview)
+
+1.3	[Scope](#13-scope)
+
+1.4	[Terminology](#14-terminology)
+
+2.	[Features to be Tested](#2-features-to-be-tested)
+
+2.1	[Graphical User Interface (GUI)](#21-graphical-user-interface-(-gui-))
+
+2.2	[Mobile Application (MA)](#22-mobile-application-(-ma-))
+
+2.3	[Website (WS)](#23-website-(-ws-))
+
+3.	[Item Pass/Fail Criteria](#3-item-pass-/-fail-criteria)
+
+3.1	[Exit Criteria](#31-exit-criteria)
+
+4.	[References](#4-references)
+
+5.	[Test Design Specification](#5-test-design-specification)
+
+5.1	[Graphical User Interface (GUI)](#51-graphical-user-interface-(-gui-))
+
+5.1.1 [Sub Features to be Tested](#511-sub-features-to-be-tested)
+
+5.1.2 [Test Cases](#512-test-cases)
+
+5.2	Mobile Application (MA)
+
+5.2.1 [Sub Features to be Tested](#521-sub-features-to-be-tested)
+
+5.2.2 [Test Cases](#522-test-cases)
+
+5.3	Website (WS)
+
+5.3.1 [Sub Features to be Tested](#531-sub-features-to-be-tested)
+
+5.3.2 [Test Cases](#532-test-cases)
+
+5.4	Connection (CNC)
+
+5.4.1 [Sub Features to be Tested](#541-sub-features-to-be-tested)
+
+5.5	Equipment (EQ)
+
+5.5.1 [Sub Features to be Tested](#551-sub-features-to-be-tested)
+
+6.	Detailed Test Cases
+
+6.1	[GUI.R_BTN.01](#61-guirbtn)
+
+6.2	GUI.L_BTN.01
+
+6.3	GUI.TP_TS.01
+
+6.4	GUI.EP_TS.01
+
+6.5	GUI.EP_TS.02
+
+6.6	GUI.EP_TS.03
+
+6.7	GUI.AP_TS.01
+
+6.8	GUI. LGN_BTN_WS.01
+
+6.9	GUI. EM_BTN_WS.01
+
+6.10	GUI.PA_BTN_WS.01
+
+6.11	GUI. ET_BTN_WS.01
+
+6.12	GUI. LG_BTN_WS.01
+
+6.13	GUI. VD_BTN_WS.01
+
+6.14	GUI. AT_BTN_WS.01
+
+6.15	GUI. LGN_BTN_MA.01
+
+6.16	GUI. EM_BTN_MA.01
+
+6.17	GUI. PA_BTN_MA.01
+
+6.18	GUI. ET_BTN_MA.01
+
+6.19	GUI. LG_BTN_MA.01
+
+6.20	MA.LGN.01
+
+6.21	MA.LGN.02
+
+6.22	MA.LGN.03
+
+6.23	MA.LGN.04
+
+6.24	MA.EM.01
+
+6.25	MA.AN.01
+
+6.26	MA.AN.02
+
+6.27	MA.TT.01
+
+6.28	MA.TT.02
+
+6.29	WS.LGN.01
+
+6.30	WS.LGN 02
+
+6.31	WS.LGN.03
+
+6.32	WS.LGN.04
+
+6.33	WS.EM.01
+
+6.34	WS.AN.01
+
+6.35	WS.AN.02
+
+6.36	WS.TT.01
+
+6.37	WS.TT.02
+
+6.38	WS.AT.01
+
+6.39	WS.VD.01
+
+6.40	CNC.DB.01
+
+6.41	CNC.DB.02
+
+6.42	CNC.WSVR.01
+
+6.43	CNC.WSVR.02
+
+6.44	EQ.MS.01
+
+6.45	EQ.MS.02
+
+6.46	EQ.MS.03
+
+6.47	EQ.MS.04
+
+6.48	EQ.CMR.01
+
+6.49	EQ.CMR.02
+
+# 1.	Introduction
 ## 1.1 	Version Control
 ![](https://image.ibb.co/faYbhx/00.png)
 		
-		
-
 ## 1.2 	Overview
 The functions of Adroit System for Online Time Table and Announcement Project’s users which are admins, teachers and students will be tested. These functions have already been determined in the software requirements specification document.
 ## 1.3 	Scope
@@ -23,7 +175,7 @@ This document encapsulates the test plan of the use cases and functions, test de
 
 ![](https://image.ibb.co/jfOsNx/001.png)
 
-# 2.	FEATURES TO BE TESTED
+# 2.	Features to be Tested
 This section lists and gives a brief description of all the major features to be tested.  For each major feature there will be a Test Design Specification added at the end of this document.
 
 ## 2.1 	Graphical User Interface (GUI)
@@ -35,7 +187,7 @@ Mobile application will be developed for teachers. Mobile application includes l
 ## 2.3 	Website (WS)
 Website will be developed for teachers and admins. Website includes login panel, email panel, announcement panel and timetable panel for teachers. Also, admins can use login panel, verify panel and add a teacher panel. It will be expected from teachers that they will successfully login to their account, change their timetable, publish an announcement, check their emails, logout and will be expected from admins that they will successfully login to their account, add a teacher to the database, verify the device and logout.
 
-# 3.	ITEM PASS/FAIL CRITERIA
+# 3.	Item Pass/Fail Criteria
 ## 3.1 	Exit Criteria
 •	100% of the test cases are executed
 
@@ -43,14 +195,14 @@ Website will be developed for teachers and admins. Website includes login panel,
 
 •	All High and Medium Priority test cases passed
 
-# 4.	REFERENCES
+# 4.	References
 [1]. GitHub. (2018). Software Design Document. [online] Available at: https://github.com/CankayaUniversity/ceng-407-408-project-adroit-system-for-online-time-table-and-announcement/wiki/Software-Design-Document [Accessed 6 Mar. 2018].
 
 [2]. GitHub. (2018). Software Requirements Specification Document. [online] Available at: https://github.com/CankayaUniversity/ceng-407-408-project-adroit-system-for-online-time-table-and-announcement/wiki/Software-Requirements-Specification [Accessed 6 Mar. 2018].
  
-# 5.	TEST DESIGN SPECIFICATIONS
+# 5.	Test Design Specification
 ## 5.1 	Graphical User Interface (GUI)
-### 5.1.1 Sub features to be tested
+### 5.1.1 Sub Features to be Tested
 #### 5.1.1.1	Right Arrow Button on Touchscreen (GUI.R_BTN)
 Students can navigate between the pages by using right arrow button.
 #### 5.1.1.2	Left Arrow Button on Touchscreen (GUI.L_BTN)
@@ -95,7 +247,7 @@ Teachers can logout from the system by clicking logout button.
 ![](https://image.ibb.co/fOH59c/Ekran_Al_nt5_s.png)
 
 ## 5.2 	Mobile Application (MA) 
-### 5.2.1 Sub features to be tested
+### 5.2.1 Sub Features to be Tested
 #### 5.2.1.1	Login (MA.LGN)
 When entering the system, login page will appear. To access further features login operation must be successful.
 #### 5.2.1.2	Email (MA.EM)
@@ -110,7 +262,7 @@ Teachers can see their current time table and make changes on it.
 ![](https://image.ibb.co/dtk8Uc/7.png)
 
 ## 5.3 	Website (WS)
-### 5.3.1 Sub features to be tested
+### 5.3.1 Sub Features to be Tested
 #### 5.3.1.1	Login (WS.LGN)
 When entering the system, login page will appear. To access further features login operation must be successful.
 #### 5.3.1.2	Email (WS.EM)
@@ -130,7 +282,7 @@ Admins can verify a newly registered device.
 ![](https://image.ibb.co/kObtvH/9.png)
 
 ## 5.4 	Connection (CNC)
-### 5.4.1 Sub features to be tested
+### 5.4.1 Sub Features to be Tested
 #### 5.4.1.1	Database (CNC.DB)
 To get certain information, database connection must be enabled.
 #### 5.4.1.2	Web Server (CNC.WSVR)
