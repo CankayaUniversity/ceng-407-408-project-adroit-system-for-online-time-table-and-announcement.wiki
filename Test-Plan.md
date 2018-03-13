@@ -167,592 +167,82 @@ When someone chooses to send an email to the teacher, the camera will take the p
 ## 6.9 	GUI. EM_BTN_WS.01
 ![](https://image.ibb.co/k19MFH/21.png)
 ## 6.10 	GUI.PA_BTN_WS.01
-
-TC_ID	GUI.PA_BTN_WS.01
-Purpose	Publish Announcements Page is opened on the website.
-Requirements	4.1.1
-Priority	High.
-Estimated Time Needed	5 Seconds.
-Dependency	The teacher is logged in to the system. 
-Setup	The user homepage on the website is prepared.
-Procedure		[A01] Login to the system.
-	            [A02] Click the “Publish Announcements” Button.
-		[V01] Observe that the Publish Announcements Page is appearing correctly.
-Cleanup	Go back to user homepage.
-
-6.11 	GUI. ET_BTN_WS.01
-
-TC_ID	GUI. ET_BTN_WS.01
-Purpose	Edit Timetable Page is opened on the website.
-Requirements	4.1.1
-Priority	High.
-Estimated Time Needed	5 Seconds.
-Dependency	The teacher is logged in to the system. 
-Setup	The user homepage on the website is prepared.
-Procedure		[A01] Login to the system.
-	            [A02] Click the “Edit Timetable” Button.
-		[V01] Observe that the Edit Timetable Page is appearing correctly.
-Cleanup	Go back to user homepage.
-
-6.12 	GUI. LG_BTN_WS.01
-
-TC_ID	GUI. LG_BTN_WS.01
-Purpose	Logout Page is opened on the website.
-Requirements	4.1.1
-Priority	Low.
-Estimated Time Needed	2 Seconds.
-Dependency	The teacher is logged in to the system. 
-Setup	The user homepage on the website is prepared.
-Procedure		[A01] Login to the system.
-	            [A02] Click the “Logout” Button.
-		[V01] Observe that the Home Page is appearing correctly.
-Cleanup	-
-
-
-6.13 	GUI. VD_BTN_WS.01
-
-TC_ID	GUI. VD_BTN_WS.01
-Purpose	Verify the Device Page is opened on the website.
-Requirements	4.1.1
-Priority	High.
-Estimated Time Needed	5 Seconds.
-Dependency	The admin is logged in to the system. 
-Setup	The admin homepage on the website is prepared.
-Procedure		[A01] Login to the system.
-	            [A02] Click the “Verify the Device” Button.
-		[V01] Observe that the Verify the Device Page is appearing correctly.
-Cleanup	Go back to admin homepage.
-
-6.14 	GUI. AT_BTN_WS.01
-
-TC_ID	GUI. AT_BTN_WS.01
-Purpose	Add a Teacher Page is opened on the website.
-Requirements	4.1.1
-Priority	High.
-Estimated Time Needed	5 Seconds.
-Dependency	The admin is logged in to the system. 
-Setup	The admin homepage on the website is prepared.
-Procedure		[A01] Login to the system.
-	            [A02] Click the “Add a Teacher” Button.
-		[V01] Observe that the Add a Teacher Page is appearing correctly.
-Cleanup	Go back to admin homepage.
-
-6.15 	GUI. LGN_BTN_MA.01
-
-TC_ID	GUI. LGN_BTN_MA.01
-Purpose	Email and password textboxes are displayed on the mobile application to the teacher.
-Requirements	4.1.2
-Priority	High.
-Estimated Time Needed	2 Seconds.
-Dependency	The application has been started.
-Setup	The login page on the mobile application is prepared.
-Procedure		[A01] Download the mobile application.
-	            [A02] Open the mobile application.
-	            [A03] Click the “Login” Button.
-		[V01] Observe that the login page is appearing correctly.
-Cleanup	Go back to homepage.
-
-
-
-6.16 	GUI. EM_BTN_MA.01
-
-TC_ID	GUI. EM_BTN_MA.01
-Purpose	Email interface is opened on the mobile application.
-Requirements	4.1.2
-Priority	High.
-Estimated Time Needed	2 Seconds.
-Dependency	The teacher is logged in to the mobile application.
-Setup	The user homepage on the mobile application is prepared.
-Procedure		[A01] Login to the mobile application.
-	            [A02] Click the “Check Email” Button.
-		[V01] Observe that the Email interface is appearing correctly.
-Cleanup	Go back to user homepage.
-
-6.17 	GUI. PA_BTN_MA.01
-
-TC_ID	GUI. PA_BTN_MA.01
-Purpose	Publish Announcements interface is opened on the mobile application.
-Requirements	4.1.2
-Priority	High.
-Estimated Time Needed	2 Seconds.
-Dependency	The teacher is logged in to the mobile application.
-Setup	The user homepage on the mobile application is prepared.
-Procedure		[A01] Login to the mobile application.
-	            [A02] Click the “Publish Announcements” Button.
-		[V01] Observe that the Publish Announcements interface is appearing correctly.
-Cleanup	Go back to user homepage.
-
-
-
-
-
-
-
-
-
-
-
-
-6.18 	GUI. ET_BTN_MA.01
-
-TC_ID	GUI. ET_BTN_MA.01
-Purpose	Edit Timetable interface is opened on the mobile application.
-Requirements	4.1.2
-Priority	High.
-Estimated Time Needed	2 Seconds.
-Dependency	The teacher is logged in to the mobile application. 
-Setup	The user homepage on the mobile application is prepared.
-Procedure		[A01] Login to the system.
-	            [A02] Click the “Edit Timetable” Button.
-		[V01] Observe that the Edit Timetable interface is appearing correctly.
-Cleanup	Go back to user homepage.
-6.19 	GUI. LG_BTN_MA.01
-
-TC_ID	GUI. LG_BTN_MA.01
-Purpose	Logout interface is opened on the mobile application.
-Requirements	4.1.2
-Priority	Low.
-Estimated Time Needed	2 Seconds.
-Dependency	The teacher is logged in to the system. 
-Setup	The user homepage on the mobile application is prepared.
-Procedure		[A01] Login to the system.
-	            [A02] Click the “Logout” Button.
-		[V01] Observe that the Home Page is appearing correctly.
-Cleanup	-
-
-
-6.20 	MA.LGN.01
-
-TC_ID	MA.LGN.01
-Purpose	Enter valid email address and password.
-Requirements	4.1.2
-Priority	Low.
-Estimated Time Needed	5 Seconds.
-Dependency	Login button is clicked.
-Setup	The Login interface is prepared.
-Procedure		[A01] Enter an email address.
-	            [A02] Enter a password.
-	            [A03] Click the Login Button.
-		[V01] Observe that the user homepage is appearing correctly.
-Cleanup	Go back to homepage.
-
-
-6.21 	MA.LGN.02
-
-
-TC_ID	MA.LGN.02
-Purpose	Enter valid password and invalid email address.
-Requirements	4.1.2
-Priority	Low.
-Estimated Time Needed	5 Seconds.
-Dependency	Login button is clicked.
-Setup	The Login interface is prepared.
-Procedure		[A01] Enter an email address.
-	            [A02] Enter a password.
-	            [A03] Click the Login Button.
-		[V01] Observe that the warning message has been displayed.
-Cleanup	Go back to homepage.
-
-6.22 	MA.LGN.03
-	
-TC_ID	MA.LGN.03
-Purpose	Enter invalid password and valid email address.
-Requirements	4.1.2
-Priority	Low.
-Estimated Time Needed	5 Seconds.
-Dependency	Login button is clicked.
-Setup	The Login interface is prepared.
-Procedure		[A01] Enter an email address.
-	            [A02] Enter a password.
-	            [A03] Click the Login Button.
-		[V01] Observe that the warning message has been displayed.
-Cleanup	Go back to homepage.
-
-
-6.23 	MA.LGN.04
-	
-TC_ID	MA.LGN.04
-Purpose	Enter invalid password and invalid email address.
-Requirements	4.1.2
-Priority	Low.
-Estimated Time Needed	5 Seconds.
-Dependency	Login button is clicked.
-Setup	The Login interface is prepared.
-Procedure		[A01] Enter an email address.
-	            [A02] Enter a password.
-	            [A03] Click the Login Button.
-		[V01] Observe that the warning message has been displayed.
-Cleanup	Go back to homepage.
-
-6.24 	MA.EM.01
-
-TC_ID	MA.EM.01
-Purpose	All emails are displayed with the time sent, name of the sender and their content.
-Requirements	4.1.2
-Priority	High.
-Estimated Time Needed	10 Seconds.
-Dependency	The teacher is logged in to the mobile application.
-Setup	The Email interface is prepared.
-Procedure		[A01] Click the “Check Email” button on the user homepage.
-		[V01] Observe that the all emails are appearing correctly.
-Cleanup	Go back to user homepage.
-
-6.25 	MA.AN.01
-
-TC_ID	MA.AN.01
-Purpose	All the published announcements with their dates are displayed.
-Requirements	4.1.2
-Priority	Medium.
-Estimated Time Needed	10 Seconds.
-Dependency	The teacher is logged in to the mobile application.
-Setup	The Publish Announcement interface is prepared.
-Procedure		[A01] Click the “Publish Announcement” button on the user homepage.
-	            [A02] Click the “All Announcements” button.
-		[V01] Observe that the all announcements are appearing correctly.
-Cleanup	Go back to user homepage.
-
-6.26 	MA.AN.02
-
-TC_ID	MA.AN.02
-Purpose	By using the textbox and the button, a new announcement is published.
-Requirements	4.1.2
-Priority	Medium.
-Estimated Time Needed	10 Seconds.
-Dependency	The teacher is logged in to the mobile application.
-Setup	The Announcement interface is prepared.
-Procedure		[A01] Click the “Publish Announcement” button on the user homepage.
-	            [A02] Click the “Publish a New Announcement” button.
-		[V01] Observe that the all announcements are appearing correctly.
-Cleanup	Go back to user homepage.
-
-6.27 	MA.TT.01
-
-TC_ID	MA.TT.01
-Purpose	Teacher’s timetable with lectures and times are displayed.
-Requirements	4.1.2
-Priority	High.
-Estimated Time Needed	10 Seconds.
-Dependency	The teacher is logged in to the mobile application.
-Setup	The Timetable interface is prepared.
-Procedure		[A01] Click the “Edit Timetable” button on the user homepage.
-		[V01] Observe that the teacher’s timetable is appearing correctly.
-Cleanup	Go back to user homepage.
-
-6.28 	MA.TT.02
-
-TC_ID	MA.TT.02
-Purpose	By clicking on a box in the timetable, the teacher’s timetable is edited.
-Requirements	4.1.2
-Priority	Medium.
-Estimated Time Needed	10 Seconds.
-Dependency	The teacher is logged in to the mobile application.
-Setup	The Timetable interface is prepared.
-Procedure		[A01] Click the “Edit Timetable” button on the user homepage.
-	            [A02] Click on any lecture hour.
-	            [A03] Add or delete anything.
-		[V01] Observe that the teacher’s new timetable is appearing correctly.
-Cleanup	Go back to user homepage.
-
-6.29 	WS.LGN.01
-
-TC_ID	WS.LGN.01
-Purpose	Enter valid email address and password.
-Requirements	4.1.1
-Priority	Low.
-Estimated Time Needed	5 Seconds.
-Dependency	Login button is clicked.
-Setup	The Login Page is prepared.
-Procedure		[A01] Enter an email address.
-	            [A02] Enter a password.
-	            [A03] Click the Login Button.
-		[V01] Observe that the user homepage is appearing correctly.
-Cleanup	Go back to homepage.
-
-6.30 	WS.LGN 02
-
-TC_ID	WS.LGN.02
-Purpose	Enter valid password and invalid email address.
-Requirements	4.1.1
-Priority	Low.
-Estimated Time Needed	5 Seconds.
-Dependency	Login button is clicked.
-Setup	The Login Page is prepared.
-Procedure		[A01] Enter an email address.
-	            [A02] Enter a password.
-	            [A03] Click the Login Button.
-		[V01] Observe that the warning message has been displayed.
-Cleanup	Go back to homepage.
-
-6.31 	WS.LGN.03
-	
-	
-TC_ID	WS.LGN.03
-Purpose	Enter invalid password and valid email address.
-Requirements	4.1.1
-Priority	Low.
-Estimated Time Needed	5 Seconds.
-Dependency	Login button is clicked.
-Setup	The Login Page is prepared.
-Procedure		[A01] Enter an email address.
-	            [A02] Enter a password.
-	            [A03] Click the Login Button.
-		[V01] Observe that the warning message has been displayed.
-Cleanup	Go back to homepage.
-
-6.32 	WS.LGN.04
-	
-TC_ID	WS.LGN.04
-Purpose	Enter invalid password and invalid email address.
-Requirements	4.1.1
-Priority	Low.
-Estimated Time Needed	5 Seconds.
-Dependency	Login button is clicked.
-Setup	The Login Page is prepared.
-Procedure		[A01] Enter an email address.
-	            [A02] Enter a password.
-	            [A03] Click the Login Button.
-		[V01] Observe that the warning message has been displayed.
-Cleanup	Go back to homepage.
-
-6.33 	WS.EM.01
-
-TC_ID	WS.EM.01
-Purpose	All emails are displayed with the time sent, name of the sender and their content.
-Requirements	4.1.1
-Priority	High.
-Estimated Time Needed	10 Seconds.
-Dependency	The teacher is logged in to the website.
-Setup	The Email Page is prepared.
-Procedure		[A01] Click the “Check Email” button on the user homepage.
-		[V01] Observe that the all emails are appearing correctly.
-Cleanup	Go back to user homepage.
-
-6.34 	WS.AN.01
-
-TC_ID	WS.AN.01
-Purpose	All the published announcements with their dates are displayed.
-Requirements	4.1.1
-Priority	Medium.
-Estimated Time Needed	10 Seconds.
-Dependency	The teacher is logged in to the website.
-Setup	The Publish Announcement Page is prepared.
-Procedure		[A01] Click the “Publish Announcement” button on the user homepage.
-	            [A02] Click the “All Announcements” button.
-		[V01] Observe that the all announcements are appearing correctly.
-Cleanup	Go back to user homepage.
-
-6.35 	WS.AN.02
-
-TC_ID	WS.AN.02
-Purpose	By using the textbox and the button, a new announcement is published.
-Requirements	4.1.1
-Priority	High.
-Estimated Time Needed	10 Seconds.
-Dependency	The teacher is logged in to the website
-Setup	The Announcement Page is prepared.
-Procedure		[A01] Click the “Publish Announcement” button on the user homepage.
-	            [A02] Click the “Publish a New Announcement” button.
-		[V01] Observe that the all announcements are appearing correctly.
-Cleanup	Go back to user homepage.
-
-6.36 	WS.TT.01
-
-TC_ID	WS.TT.01
-Purpose	Teacher’s timetable with lectures and times are displayed.
-Requirements	4.1.1
-Priority	High.
-Estimated Time Needed	10 Seconds.
-Dependency	The teacher is logged in to the website.
-Setup	The Timetable Page is prepared.
-Procedure		[A01] Click the “Edit Timetable” button on the user homepage.
-		[V01] Observe that the teacher’s timetable is appearing correctly.
-Cleanup	Go back to user homepage.
-
-6.37 	WS.TT.02
-
-TC_ID	WS.TT.02
-Purpose	By clicking on a box in the timetable, the teacher’s timetable is edited.
-Requirements	4.1.1
-Priority	Medium.
-Estimated Time Needed	10 Seconds.
-Dependency	The teacher is logged in to the website.
-Setup	The Timetable Page is prepared.
-Procedure		[A01] Click the “Edit Timetable” button on the user homepage.
-	            [A02] Click on any lecture hour.
-	            [A03] Add or delete anything.
-		[V01] Observe that the teacher’s new timetable is appearing correctly.
-Cleanup	Go back to user homepage.
-
-
-
-6.38 	WS.AT.01
-
-TC_ID	WS.AT.01
-Purpose	A teacher is added to the database.
-Requirements	4.1.1
-Priority	Low.
-Estimated Time Needed	10 Seconds.
-Dependency	The admin is logged in to the website.
-Setup	The Adding Page is prepared.
-Procedure		[A01] Click “Add a Teacher” button.
-	            [A02] Select the teacher name in drop-down list.
-	            [A03] Select a free device in drop-down list.
-	            [A04] Click the Match button.
-		[V01] Observe that the warning message is appearing correctly.
-Cleanup	Go back to user homepage.
-
-6.39 	WS.VD.01
-
-TC_ID	WS.VD.01
-Purpose	A newly registered device is verified.
-Requirements	4.1.1
-Priority	Low.
-Estimated Time Needed	10 Seconds.
-Dependency	The admin is logged in to the website.
-Setup	The Verify the Device Page is prepared.
-Procedure		[A01] Click “Verify the Device” button.
-	            [A02] Enter the device ID.
-		[V01] Observe that the warning message is appearing correctly.
-Cleanup	Go back to user homepage.
-
-6.40 	CNC.DB.01
-
-TC_ID	CNC.DB.01
-Purpose	Connection is enabled.
-Requirements	4.1.3
-Priority	High.
-Estimated Time Needed	10 Seconds.
-Dependency	-
-Setup	The data is prepared.
-Procedure		[A01] Start the system.
-		[V01] Observe that the “Connection is established.” message is appearing.
-Cleanup	-
-
-6.41 	CNC.DB.02
-
-TC_ID	CNC.DB.02
-Purpose	Connection is failed.
-Requirements	4.1.3
-Priority	High.
-Estimated Time Needed	10 Seconds.
-Dependency	-
-Setup	The data is prepared.
-Procedure		[A01] Start the system.
-		[V01] Observe that the “Connection is not established.” message is appearing.
-Cleanup	-
-
-6.42 	CNC.WSVR.01
-
-TC_ID	CNC.WSVR.01
-Purpose	Conneciton is enabled.
-Requirements	4.1.3
-Priority	High.
-Estimated Time Needed	5 Seconds.
-Dependency	The Raspberry Pi is running.
-Setup	-
-Procedure		[A01] Start the system.
-		[V01] Observe that the “Connection is established.” message is appearing.
-Cleanup	-
-
-6.43 	CNC.WSVR.02
-
-TC_ID	CNC.WSVR.02
-Purpose	Conneciton is failed.
-Requirements	4.1.3
-Priority	High.
-Estimated Time Needed	5 Seconds.
-Dependency	The Raspberry Pi is running.
-Setup	-
-Procedure		[A01] Start the system.
-		[V01] Observe that the “Connection is not established.” message is appearing.
-Cleanup	-
-
-
-
-6.44 	EQ.MS.01
-
-TC_ID	EQ.MS.01
-Purpose	There is no one in front of the device, the screen is closed.
-Requirements	4.1.3
-Priority		Medium.
-Estimated Time Needed	-
-Dependency	Device is running.
-Setup	Motion sensor is implemented.
-Procedure		[A01] Stay out of the range of the sensor.
-		[V01] Observe that the screen is closed.
-Cleanup	-
-
-
-
-6.45 	EQ.MS.02
-
-TC_ID	EQ.MS.02
-Purpose	There is no one in front of the device, the screen is not closed.
-Requirements	4.1.3
-Priority		Medium.
-Estimated Time Needed	-
-Dependency	Device is running.
-Setup	Motion sensor is implemented.
-Procedure		[A01] Stay out of the range of the sensor.
-		[V01] Observe that the screen is not closed.
-Cleanup	-
-
-
-6.46 	EQ.MS.03
-
-TC_ID	EQ.MS.03
-Purpose	There is someone in front of the device, the screen is opened.
-Requirements	4.1.3
-Priority		Medium.
-Estimated Time Needed	-
-Dependency	Device is running.
-Setup	Motion sensor is implemented.
-Procedure		[A01] Stay inside of the range of the sensor.
-		[V01] Observe that the screen is opened.
-Cleanup	-
-
-6.47 	EQ.MS.04
-
-TC_ID	EQ.MS.04
-Purpose	There is someone in front of the device, the screen is not opened.
-Requirements	4.1.3
-Priority		High.
-Estimated Time Needed	-
-Dependency	Device is running.
-Setup	Motion sensor is implemented.
-Procedure		[A01] Stay inside of the range of the sensor.
-		[V01] Observe that the screen is not opened.
-Cleanup	-
-
-
-6.48 	EQ.CMR.01
-
-TC_ID	EQ.CMR.01
-Purpose	The photograph is taken.
-Requirements	4.1.3
-Priority		Low.
-Estimated Time Needed	3 Seconds.
-Dependency	An Email Message template is choosen.
-Setup	The camera is implemented.
-Procedure		[A01] Click the right arrow button.
-	            [A02] Enter the email address.
-	            [A03] Choose an email message template.
-		[V01] Observe that the photograph is taken.
-Cleanup	Go back to main page.
-
-6.49 	EQ.CMR.02
-
-TC_ID	EQ.CMR.02
-Purpose	The photograph is not taken.
-Requirements	4.1.3
-Priority		Low.
-Estimated Time Needed	3 Seconds.
-Dependency	An Email Message template is choosen.
-Setup	The camera is implemented.
-Procedure		[A01] Click the right arrow button.
-	            [A02] Enter the email address.
-	            [A03] Choose an email message template.
-		[V01] Observe that the photograph is not taken.
-Cleanup	Go back to main page.
-
-
+![](https://image.ibb.co/c6jKkH/22.png)
+## 6.11 	GUI. ET_BTN_WS.01
+![](https://image.ibb.co/feHGXx/23.png)
+## 6.12 	GUI. LG_BTN_WS.01
+![](https://image.ibb.co/dQDqsx/24.png)
+## 6.13 	GUI. VD_BTN_WS.01
+![](https://image.ibb.co/mdA9kH/25.png)
+## 6.14 	GUI. AT_BTN_WS.01
+![](https://image.ibb.co/iEtjKc/26.png)
+## 6.15 	GUI. LGN_BTN_MA.01
+![](https://image.ibb.co/fn5Lsx/27.png)
+## 6.16 	GUI. EM_BTN_MA.01
+![](https://image.ibb.co/mVs0sx/28.png)
+## 6.17 	GUI. PA_BTN_MA.01
+![](https://image.ibb.co/bzhdec/29.png)
+## 6.18 	GUI. ET_BTN_MA.01
+![](https://image.ibb.co/mdFmXx/30.png)
+## 6.19 	GUI. LG_BTN_MA.01
+![](https://image.ibb.co/b0OUkH/31.png)
+## 6.20 	MA.LGN.01
+![](https://image.ibb.co/dTm4Kc/32.png)
+## 6.21 	MA.LGN.02
+![](https://image.ibb.co/fRpPKc/33.png)
+## 6.22 	MA.LGN.03
+![](https://image.ibb.co/kpwRXx/34.png)
+## 6.23 	MA.LGN.04
+![](https://image.ibb.co/hcpfsx/35.png)
+## 6.24 	MA.EM.01
+![](https://image.ibb.co/gwCYCx/36.png)
+## 6.25 	MA.AN.01
+![](https://image.ibb.co/juS0sx/37.png)
+## 6.26 	MA.AN.02
+![](https://image.ibb.co/cyYJec/38.png)
+## 6.27 	MA.TT.01
+![](https://image.ibb.co/groUkH/39.png)
+## 6.28 	MA.TT.02
+![](https://image.ibb.co/m9hYCx/40.png)
+## 6.29 	WS.LGN.01
+![](https://image.ibb.co/iLoJec/41.png)
+## 6.30 	WS.LGN 02
+![](https://image.ibb.co/hoz25H/42.png)
+## 6.31 	WS.LGN.03
+![](https://image.ibb.co/iVq9kH/43.png)
+## 6.32 	WS.LGN.04
+![](https://image.ibb.co/gTvLsx/44.png)
+## 6.33 	WS.EM.01
+![](https://image.ibb.co/hsqWzc/45.png)
+## 6.34 	WS.AN.01
+![](https://image.ibb.co/mOfWzc/46.png)
+## 6.35 	WS.AN.02
+![](https://image.ibb.co/nv5yec/47.png)
+## 6.36 	WS.TT.01
+![](https://image.ibb.co/jAe5sx/48.png)
+## 6.37 	WS.TT.02
+![](https://image.ibb.co/hD8LQH/49.png)
+## 6.38 	WS.AT.01
+![](https://image.ibb.co/mWrJCx/50.png)
+## 6.39 	WS.VD.01
+![](https://image.ibb.co/nwcQsx/51.png)
+## 6.40 	CNC.DB.01
+![](https://image.ibb.co/cQPS5H/52.png)
+## 6.41 	CNC.DB.02
+![](https://image.ibb.co/naZiec/53.png)
+## 6.42 	CNC.WSVR.01
+![](https://image.ibb.co/fff0QH/54.png)
+## 6.43 	CNC.WSVR.02
+![](https://image.ibb.co/iGUGzc/55.png)
+## 6.44 	EQ.MS.01
+![](https://image.ibb.co/dXmwzc/56.png)
+## 6.45 	EQ.MS.02
+![](https://image.ibb.co/m8n3ec/57.png)
+## 6.46 	EQ.MS.03
+![](https://image.ibb.co/cPsrXx/58.png)
+## 6.47 	EQ.MS.04
+![](https://image.ibb.co/ihqZkH/59.png)
+## 6.48 	EQ.CMR.01
+![](https://image.ibb.co/fXDn5H/60.png)
+## 6.49 	EQ.CMR.02
+![](https://image.ibb.co/nbdLQH/61.png)
