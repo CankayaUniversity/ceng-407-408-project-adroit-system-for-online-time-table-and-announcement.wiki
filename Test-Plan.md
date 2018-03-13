@@ -10,7 +10,7 @@ Utku KILAVUZ c1411031@student.cankaya.edu.tr
 
 # **Table Of Contents**
 
-1.	[Introduction](#1-introduction)
+1.[INTRODUCTION](#1-introduction)
 
 1.1	[Version Control](#11-version-control)
 
@@ -20,7 +20,7 @@ Utku KILAVUZ c1411031@student.cankaya.edu.tr
 
 1.4	[Terminology](#14-terminology)
 
-2.	[Features to be Tested](#2-features-to-be-tested)
+2.[FEATURES TO BE TESTED](#2-features-to-be-tested)
 
 2.1	[Graphical User Interface (GUI)](#21-graphical-user-interface-(-gui-))
 
@@ -28,13 +28,13 @@ Utku KILAVUZ c1411031@student.cankaya.edu.tr
 
 2.3	[Website (WS)](#23-website-(-ws-))
 
-3.	[Item Pass/Fail Criteria](#3-item-pass-/-fail-criteria)
+3.[ITEM PASS/FAIL CRITERIA](#3-item-pass-/-fail-criteria)
 
 3.1	[Exit Criteria](#31-exit-criteria)
 
-4.	[References](#4-references)
+4.[REFERENCES](#4-references)
 
-5.	[Test Design Specification](#5-test-design-specification)
+5.[TEST DESIGN SPECIFICATION](#5-test-design-specification)
 
 5.1	[Graphical User Interface (GUI)](#51-graphical-user-interface-(-gui-))
 
@@ -62,7 +62,7 @@ Utku KILAVUZ c1411031@student.cankaya.edu.tr
 
 5.5.1 [Sub Features to be Tested](#551-sub-features-to-be-tested)
 
-6.	[Detailed Test Cases](#5-detailed-test-cases)
+6.[DETAIL TEST CASES](#5-detailed-test-cases)
 
 6.1	[GUI.R_BTN.01](#61-gui-.-r-_-btn-.-01)
 
