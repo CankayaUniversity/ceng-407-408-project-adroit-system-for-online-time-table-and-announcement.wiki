@@ -19,3 +19,4 @@
 * [Software Design Document](https://github.com/CankayaUniversity/ceng-407-408-project-adroit-system-for-online-time-table-and-announcement/wiki/Software-Design-Document)
 * [Project Report](http://m.yollayap.com/bbtc/1515578775396.pdf)
 * [Project Work Plan](https://docs.google.com/spreadsheets/d/1R5OZuXpnrZETuuiR06nfPwE7E36ugMfoPXRMzjUD410/edit?usp=sharing)
+* [Test Plan](https://github.com/CankayaUniversity/ceng-407-408-project-adroit-system-for-online-time-table-and-announcement/wiki/Test-Plan)
