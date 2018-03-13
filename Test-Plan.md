@@ -42,125 +42,125 @@ Utku KILAVUZ c1411031@student.cankaya.edu.tr
 
 5.1.2 [Test Cases](#512-test-cases)
 
-5.2	Mobile Application (MA)
+5.2	[Mobile Application (MA)](#52-mobile-application-(-ma-))
 
 5.2.1 [Sub Features to be Tested](#521-sub-features-to-be-tested)
 
 5.2.2 [Test Cases](#522-test-cases)
 
-5.3	Website (WS)
+5.3	[Website (WS)](#53-website-(-ws-))
 
 5.3.1 [Sub Features to be Tested](#531-sub-features-to-be-tested)
 
 5.3.2 [Test Cases](#532-test-cases)
 
-5.4	Connection (CNC)
+5.4	[Connection (CNC)](#54-connection-(-cnc-))
 
 5.4.1 [Sub Features to be Tested](#541-sub-features-to-be-tested)
 
-5.5	Equipment (EQ)
+5.5	[Equipment (EQ)](#55-equipment-(-eq-))
 
 5.5.1 [Sub Features to be Tested](#551-sub-features-to-be-tested)
 
-6.	Detailed Test Cases
+6.	[Detailed Test Cases](#5-detailed-test-cases)
 
-6.1	[GUI.R_BTN.01](#61-guirbtn)
+6.1	[GUI.R_BTN.01](#61-gui-.-r-_-btn-.-01)
 
-6.2	GUI.L_BTN.01
+6.2	[GUI.L_BTN.01](#62-guilbtn)
 
-6.3	GUI.TP_TS.01
+6.3	[GUI.TP_TS.01](#63-guitpts)
 
-6.4	GUI.EP_TS.01
+6.4	[GUI.EP_TS.01](#64-guiepts)
 
-6.5	GUI.EP_TS.02
+6.5	[GUI.EP_TS.02](#65-guiepts)
 
-6.6	GUI.EP_TS.03
+6.6	[GUI.EP_TS.03](#66-guiepts)
 
-6.7	GUI.AP_TS.01
+6.7	[GUI.AP_TS.01](#67-guiapts)
 
-6.8	GUI. LGN_BTN_WS.01
+6.8	[GUI. LGN_BTN_WS.01](#68-guilgnbtnws)
 
-6.9	GUI. EM_BTN_WS.01
+6.9	[GUI. EM_BTN_WS.01](#69-guiembtnws)
 
-6.10	GUI.PA_BTN_WS.01
+6.10	[GUI.PA_BTN_WS.01](#610-guipabtnws)
 
-6.11	GUI. ET_BTN_WS.01
+6.11	[GUI. ET_BTN_WS.01](#611-guietbtnws)
 
-6.12	GUI. LG_BTN_WS.01
+6.12	[GUI. LG_BTN_WS.01](#612-guilgbtnws)
 
-6.13	GUI. VD_BTN_WS.01
+6.13	[GUI. VD_BTN_WS.01](#613-guivdbtnws)
 
-6.14	GUI. AT_BTN_WS.01
+6.14	[GUI. AT_BTN_WS.01](#614-guiatbtnws)
 
-6.15	GUI. LGN_BTN_MA.01
+6.15	[GUI. LGN_BTN_MA.01](#615-guilgnbtnma)
 
-6.16	GUI. EM_BTN_MA.01
+6.16	[GUI. EM_BTN_MA.01](#616-guiembtnma)
 
-6.17	GUI. PA_BTN_MA.01
+6.17	[GUI. PA_BTN_MA.01](#617-guipabtnma)
 
-6.18	GUI. ET_BTN_MA.01
+6.18	[GUI. ET_BTN_MA.01](#618-guietbtnma)
 
-6.19	GUI. LG_BTN_MA.01
+6.19	[GUI. LG_BTN_MA.01](#619-guilgbtnma)
 
-6.20	MA.LGN.01
+6.20	[MA.LGN.01](#620-malgn)
 
-6.21	MA.LGN.02
+6.21	[MA.LGN.02](#621-malgn)
 
-6.22	MA.LGN.03
+6.22	[MA.LGN.03](#622-malgn)
 
-6.23	MA.LGN.04
+6.23	[MA.LGN.04](#623-malgn)
 
-6.24	MA.EM.01
+6.24	[MA.EM.01](#624-maem)
 
-6.25	MA.AN.01
+6.25	[MA.AN.01](#625-maan)
 
-6.26	MA.AN.02
+6.26	[MA.AN.02](#626-maan)
 
-6.27	MA.TT.01
+6.27	[MA.TT.01](#627-matt)
 
-6.28	MA.TT.02
+6.28	[MA.TT.02](#628-matt)
 
-6.29	WS.LGN.01
+6.29	[WS.LGN.01](#629-wslgn)
 
-6.30	WS.LGN 02
+6.30	[WS.LGN 02](#630-wslgn)
 
-6.31	WS.LGN.03
+6.31	[WS.LGN.03](#631-wslgn)
 
-6.32	WS.LGN.04
+6.32	[WS.LGN.04](#632-wslgn)
 
-6.33	WS.EM.01
+6.33	[WS.EM.01](#633-wsem)
 
-6.34	WS.AN.01
+6.34	[WS.AN.01](#634-wsan)
 
-6.35	WS.AN.02
+6.35	[WS.AN.02](#635-wsan)
 
-6.36	WS.TT.01
+6.36	[WS.TT.01](#636-wstt)
 
-6.37	WS.TT.02
+6.37	[WS.TT.02](#637-wstt)
 
-6.38	WS.AT.01
+6.38	[WS.AT.01](#638-wsat)
 
-6.39	WS.VD.01
+6.39	[WS.VD.01](#639-wsvd)
 
-6.40	CNC.DB.01
+6.40	[CNC.DB.01](#640-cncdb)
 
-6.41	CNC.DB.02
+6.41	[CNC.DB.02](#641-cncdb)
 
-6.42	CNC.WSVR.01
+6.42	[CNC.WSVR.01](#642-cncwsvr)
 
-6.43	CNC.WSVR.02
+6.43	[CNC.WSVR.02](#643-cncwsvr)
 
-6.44	EQ.MS.01
+6.44	[EQ.MS.01](#644-eqms)
 
-6.45	EQ.MS.02
+6.45	[EQ.MS.02](#645-eqms)
 
-6.46	EQ.MS.03
+6.46	[EQ.MS.03](#646-eqms)
 
-6.47	EQ.MS.04
+6.47	[EQ.MS.04](#647-eqms)
 
-6.48	EQ.CMR.01
+6.48	[EQ.CMR.01](#648-eqcmr)
 
-6.49	EQ.CMR.02
+6.49	[EQ.CMR.02](#649-eqcmr)
 
 # 1.	Introduction
 ## 1.1 	Version Control
