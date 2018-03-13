@@ -162,7 +162,7 @@ Utku KILAVUZ c1411031@student.cankaya.edu.tr
 
 6.49	[EQ.CMR.02](#649-eqcmr)
 
-# 1.	Introduction
+# 1.	INTRODUCTION
 ## 1.1 	Version Control
 ![](https://image.ibb.co/faYbhx/00.png)
 		
@@ -175,7 +175,7 @@ This document encapsulates the test plan of the use cases and functions, test de
 
 ![](https://image.ibb.co/jfOsNx/001.png)
 
-# 2.	Features to be Tested
+# 2.	FEATURES TO BE TESTED
 This section lists and gives a brief description of all the major features to be tested.  For each major feature there will be a Test Design Specification added at the end of this document.
 
 ## 2.1 	Graphical User Interface (GUI)
@@ -187,7 +187,7 @@ Mobile application will be developed for teachers. Mobile application includes l
 ## 2.3 	Website (WS)
 Website will be developed for teachers and admins. Website includes login panel, email panel, announcement panel and timetable panel for teachers. Also, admins can use login panel, verify panel and add a teacher panel. It will be expected from teachers that they will successfully login to their account, change their timetable, publish an announcement, check their emails, logout and will be expected from admins that they will successfully login to their account, add a teacher to the database, verify the device and logout.
 
-# 3.	Item Pass/Fail Criteria
+# 3.	ITEM PASS/FAIL CRITERIA
 ## 3.1 	Exit Criteria
 •	100% of the test cases are executed
 
@@ -195,12 +195,12 @@ Website will be developed for teachers and admins. Website includes login panel,
 
 •	All High and Medium Priority test cases passed
 
-# 4.	References
+# 4.	REFERENCES
 [1]. GitHub. (2018). Software Design Document. [online] Available at: https://github.com/CankayaUniversity/ceng-407-408-project-adroit-system-for-online-time-table-and-announcement/wiki/Software-Design-Document [Accessed 6 Mar. 2018].
 
 [2]. GitHub. (2018). Software Requirements Specification Document. [online] Available at: https://github.com/CankayaUniversity/ceng-407-408-project-adroit-system-for-online-time-table-and-announcement/wiki/Software-Requirements-Specification [Accessed 6 Mar. 2018].
  
-# 5.	Test Design Specification
+# 5.	TEST DESIGN SPECIFICATION
 ## 5.1 	Graphical User Interface (GUI)
 ### 5.1.1 Sub Features to be Tested
 #### 5.1.1.1	Right Arrow Button on Touchscreen (GUI.R_BTN)
@@ -298,7 +298,7 @@ The device will get into sleep mode when there is no one in front of it and it w
 When someone chooses to send an email to the teacher, the camera will take the picture of him/her.
 
 ![](https://image.ibb.co/e68v9c/12.png)
-# 6.	Detailed Test Cases
+# 6.	DETAIL TEST CASES
 ## 6.1 	GUI.R_BTN.01
 ![](https://image.ibb.co/fyWU2x/13.png)
 
