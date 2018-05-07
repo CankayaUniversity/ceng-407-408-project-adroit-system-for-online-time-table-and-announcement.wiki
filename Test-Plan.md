@@ -215,12 +215,12 @@ Students can send an email to the teacher by selecting a template message and ty
 Announcements published by the teacher will be displayed to the students on announcement panel.
 #### 5.1.1.6	Login Button on Website (GUI.LGN_BTN_WS)
 Admins and teachers have to login to the system by entering email and password for performing various actions by clicking login button.
-#### 5.1.1.7	Check Email Button on Website (GUI.EM_BTN_WS)
-Teachers can go to check emails page by clicking the check email button.
-#### 5.1.1.8	Publish Announcement Button on Website (GUI.PA_BTN_WS)
-Teachers can go to publish announcement page by clicking publish announcement button.
-#### 5.1.1.9	Edit Timetable Button on Website (GUI.ET_BTN_WS)
-Teachers can go to edit timetable page by clicking edit timetable button.
+#### 5.1.1.7	Email Button on Website (GUI.EM_BTN_WS)
+Teachers can go to emails page by clicking the email button.
+#### 5.1.1.8	Announcement Button on Website (GUI.PA_BTN_WS)
+Teachers can go to announcement page by clicking announcement button.
+#### 5.1.1.9	Timetable Button on Website (GUI.ET_BTN_WS)
+Teachers can go to timetable page by clicking timetable button.
 #### 5.1.1.10	Logout Button on Website (GUI.LG_BTN_WS)
 Admins and Teachers can logout from the system by clicking logout button.
 #### 5.1.1.11	Verify the Device Button on Website (GUI.VD_BTN_WS)
