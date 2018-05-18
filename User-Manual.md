@@ -55,11 +55,36 @@ You can go to add a teacher page by clicking add a teacher button. This is the A
 _Figure 13: Website-AddTeacher_   
 
 ## Touchscreen
-![Figure 1: Touchscreen- Timetable](https://i.imgur.com/YdWOEBV.png)
-![Figure 2: Touchscreen-Email ](https://i.imgur.com/P2jfcRA.png)
-![Figure 3: Touchscreen- Announcement](https://i.imgur.com/0jy9MXS.png)
+![Figure 14: Touchscreen- Timetable](https://i.imgur.com/YdWOEBV.png)    
+_Figure 14: Touchscreen- Timetable_      
+![Figure 15: Touchscreen-Email](https://i.imgur.com/P2jfcRA.png)    
+_Figure 15: Touchscreen-Email_   
+![Figure 16: Touchscreen- Announcement](https://i.imgur.com/0jy9MXS.png)    
+_Figure 16: Touchscreen- Announcement_   
 
 
 ## Mobile Application
-![Figure 1: Mobile Application-Login Page](https://i.imgur.com/Dw3vdCm.png)
-![Figure 2: Mobile Application- TimeTable](https://i.imgur.com/IyaCeBs.png)
+![Figure 17: Mobile Application-Login Page](https://i.imgur.com/Dw3vdCm.png)   
+_Figure 17: Mobile Application-Login Page_   
+![Figure 18: Mobile Application-Teacher Homepage](https://i.imgur.com/Ay76oGc.png)   
+_Figure 18: Mobile Application-Teacher Homepage_   
+
+
+![Figure 19: Mobile Application- TimeTable](https://i.imgur.com/IyaCeBs.png)   
+_Figure 19: Mobile Application- TimeTable_   
+
+
+![Figure 20: Mobile Application- Announcement Page](https://i.imgur.com/YuOhJ9K.png)       
+_Figure 20: Mobile Application- Announcement Page_   
+
+
+![Figure 21: Mobile Application- Email Page](https://i.imgur.com/mq7LjRi.png)   
+_Figure 21: Mobile Application- EmailPage_   
+
+
+![Figure 22: Mobile Application- Email-Reply Page](https://i.imgur.com/lUPl6Bp.png)    
+_Figure 22: Mobile Application- Email-Reply Page_   
+
+
+
+
