@@ -1,7 +1,7 @@
 # User Manual
 
 ## Website
-The website will be implemented for the use of teachers and admins. According to user type, the pages they use will change. First of all, all users have to login to the system by entering email and password for performing various actions by clicking login button (Figure 1). If user clicks on the remember me box, the user name will be automatically written on the next login. 
+The website has been implemented for the use of teachers and admins. According to user type, the pages they use will change. First of all, all users have to login to the system by entering email and password for performing various actions by clicking login button (Figure 1). If user clicks on the remember me box, the user name will be automatically written on the next login. 
 ![Figure 1: Website- Login](https://i.imgur.com/sivIslN.png)   
 _Figure 1: Website-Login_   
 If you are a teacher, you will see and use this homepage (Figure 2). There are four buttons; timetable button, announcements button, email button and logout button. You can go to timetable page by clicking timetable button. You can go to announcement page by clicking announcement button. You can go to emails page by clicking the email button. You can logout from the system by clicking logout button.
@@ -55,14 +55,17 @@ You can go to add a teacher page by clicking add a teacher button. This is the A
 _Figure 13: Website-AddTeacher_   
 
 ## Touchscreen
+The website has been implemented for the use of students. If you are a student, you can use touchscreen to communicate with the teacher. You can navigate between the pages by using right arrow button and left arrow button. Timetable of the teacher displays to you on the main page of the touchscreen (Figure 14). If you click the right arrow button, you go to Email page. On the other hand, if you click the left arrow button, you go to Announcement page.
+
 ![Figure 14: Touchscreen- Timetable](https://i.imgur.com/YdWOEBV.png)    
 _Figure 14: Touchscreen- Timetable_      
 
+You can send an email to the teacher by selecting a template message and typing in their email address (Figure 15). You can select one of four template messages by clicking on the selected one. By clicking the numbers on the numpad, you can enter their student numbers. You can delete a number they entered by clicking the del button. You can delete all the entered numbers by clicking the res button. If you click the right arrow button, you go to Announcement page. On the other hand, if you click the left arrow button, you go to Timetable page.   
 
 ![Figure 15: Touchscreen-Email](https://i.imgur.com/P2jfcRA.png)    
 _Figure 15: Touchscreen-Email_   
 
-
+Announcements published by the teacher displays to you on announcement page (Figure 16). If you click the right arrow button, you go to Timetable page. On the other hand, if you click the left arrow button, you go to Email page.
 ![Figure 16: Touchscreen- Announcement](https://i.imgur.com/0jy9MXS.png)    
 _Figure 16: Touchscreen- Announcement_   
 
