@@ -85,19 +85,22 @@ There are four buttons; timetable button, announcements button, email button and
 ![Figure 18: Mobile Application-Teacher Homepage](https://i.imgur.com/Ay76oGc.png)   
 _Figure 18: Mobile Application-Teacher Homepage_   
 
-This page is the Timetable Page (Figure 19). You can add extra hours into your timetable by selecting day, hour and content. Also, you can delete all the edit extra hours in Timetable page. By clicking homepage button, you come back to Teacher Homepage (Figure 18).   
+This page is the Timetable Page (Figure 19). You can add extra hours into your timetable by selecting day, hour and content. Also, you can delete all the edit extra hours in Timetable page. You can see your timetable for Tuesday by clicking the Tuesday button. You can see your timetable for Wednesday by clicking the Wednesday button. You can see your timetable for Thursday by clicking the Thursday button. Youcan see your timetable for Friday by clicking the Friday button. By clicking homepage button, you come back to Teacher Homepage (Figure 18).
+  
 
 ![Figure 19: Mobile Application- TimeTable](https://i.imgur.com/IyaCeBs.png)   
 _Figure 19: Mobile Application- TimeTable_   
 
 
+
 ![Figure 20: Mobile Application- Announcement Page](https://i.imgur.com/YuOhJ9K.png)       
 _Figure 20: Mobile Application- Announcement Page_   
 
-
+This page is the Email Page (Figure 21). You can see all emails in this page. Also, you can send a message with reply button.  
 ![Figure 21: Mobile Application- Email Page](https://i.imgur.com/mq7LjRi.png)   
 _Figure 21: Mobile Application- EmailPage_   
 
+This page is the Reply Page(Figure 22). You can reply an email by typing in the sender’s email address and the message content with send button.
 
 ![Figure 22: Mobile Application- Email-Reply Page](https://i.imgur.com/lUPl6Bp.png)    
 _Figure 22: Mobile Application- Email-Reply Page_   
