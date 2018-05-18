@@ -6,20 +6,53 @@ The website will be implemented for the use of teachers and admins. According to
 _Figure 1: Website-Login_   
 If you are a teacher, you will see and use this homepage (Figure 2). There are four buttons; timetable button, announcements button, email button and logout button. You can go to timetable page by clicking timetable button. You can go to announcement page by clicking announcement button. You can go to emails page by clicking the email button. You can logout from the system by clicking logout button.
 ![Figure 2: Website-TeacherHomepage ](https://i.imgur.com/6TrxkzO.png)   
+_Figure 2: Website-TeacherHomepage_     
 This page is the Timetable Page (Figure 3). You can add extra hours into your timetable by selecting day, hour and content. Also, you can delete all the edit extra hours in Timetable page. By clicking homepage button, you come back to Teacher Homepage (Figure 2).   
-_Figure 2: Website-TeacherHomepage_  
-![Figure 2: Website-Timetable ](https://i.imgur.com/IFYNq42.png)
-![Figure 3: Website- Announcement](https://i.imgur.com/O5pOVog.png)
-![Figure 3: Website- EditAnnouncement](https://i.imgur.com/3fGzeA9.png)
-![Figure 3: Website- NewAnnouncement](https://i.imgur.com/HVQdayM.png)
-![Figure 3: Website- Email](https://i.imgur.com/t58X9o5.png)
-![Figure 3: Website- ReplyEmail](https://i.imgur.com/AbRPipJ.png)
-![Figure 3: Website- SentEmail](https://i.imgur.com/mSk1oSw.png)
-![Figure 3: Website- TrashEmail](https://i.imgur.com/dkERk0X.png)
-![Figure 1: Website- AdminHomepage](https://i.imgur.com/ja8fAhX.png)
-![Figure 2: Website-VerifytheDevice ](https://i.imgur.com/lXKl5xY.png)
-![Figure 2: Website-AddaTeacher ](https://i.imgur.com/iRlVofA.png)
 
+![Figure 3: Website-Timetable ](https://i.imgur.com/IFYNq42.png)
+_Figure 3: Website-Timetable_   
+This page is the Announcement Page (Figure 4). You can see all the published announcements with their published date by clicking the all announcements button. If the ‘Last Day’ warning it appears for any announcement, it is the last day for this announcement before it expires.  
+ 
+![Figure 4: Website- Announcement](https://i.imgur.com/O5pOVog.png)
+_Figure 4: Website-Announcement_   
+You can go to edit announcements page by clicking the edit announcement button. This page is the Edit Announcements Page (Figure 5). You can select any announcement to perform actions by clicking the select button appearing on the gridview. After clicking the select button, you can update your announcement content via textboxes and by clicking the update announcements button. After clicking the select button, the you can choose not to perform any action by clicking the exit button appearing on the gridview. You can remove an announcement by clicking the remove button appearing on the gridview.   
+
+![Figure 5: Website- EditAnnouncement](https://i.imgur.com/3fGzeA9.png)
+_Figure 5: Website-EditAnnouncement_   
+You can go to publish announcements page by clicking the new announcement button. This page is the New Announcement Page (Figure 6). You can publish a new announcement after filling the content textbox, selecting an expire date and clicking the publish button.   
+
+![Figure 6: Website- NewAnnouncement](https://i.imgur.com/HVQdayM.png)
+_Figure 6: Website-NewAnnouncement_   
+
+You can go to emails page by clicking the email button. You can see the received emails by clicking the inbox button on the email page. This is the Inbox Page (Figure 7).  You can select any emails to perform actions by clicking the select button appearing on the gridview. You can go to Çankaya University Webmail service by clicking the webmail button.   
+
+![Figure 7: Website- Email](https://i.imgur.com/t58X9o5.png)
+_Figure 7: Website-Email_   
+After clicking on the select button, you can reply an email by clicking the reply button appearing on the gridview. After clicking the reply button, the you can send replies to the students by writing an email content and clicking the send button. After clicking the select button, the you can choose not to perform any action by clicking the exit button appearing on the gridview. After selecting emails by clicking on the checkboxes, the you can delete the selected emails by clicking the delete button. (Figure 8)   
+
+![Figure 8: Website- ReplyEmail](https://i.imgur.com/AbRPipJ.png)
+_Figure 8: Website-ReplyEmail_   
+You can see the emails sent to the students by clicking the sent mail button. This is the Sent Mail Page (Figure 9). After selecting emails by clicking on the checkboxes, the you can delete the selected emails by clicking the delete button.   
+
+![Figure 9: Website- SentEmail](https://i.imgur.com/mSk1oSw.png)
+_Figure 9: Website-SentEmail_   
+You can see the deleted emails by clicking the trash button. This is the Trash Page (Figure 10). After selecting emails by clicking on the checkboxes, you can delete the selected emails permanently by clicking the delete button.   
+
+![Figure 10: Website- TrashEmail](https://i.imgur.com/dkERk0X.png)
+_Figure 10: Website-TrashEmail_   
+If you are an admin, you will see and use this homepage (Figure 11). There are three buttons; Verify the Device button, Add a Teacher button and Logout button. You can go to Verify the Device page by clicking Verify the Device button. You can go to Add a Teacher page by clicking Add a Teacher button.   
+
+![Figure 11: Website- AdminHomepage](https://i.imgur.com/ja8fAhX.png)
+_Figure 11: Website-AdminHomepage_   
+You can go to verify the device page by clicking verify the device button. This is the Verify the Device Page (Figure 12). Device Id automatically comes up. You cannot change the Device Id. You can write new code for the device.    
+
+![Figure 12: Website-VerifytheDevice](https://i.imgur.com/lXKl5xY.png)
+_Figure 12: Website-VerifytheDevice_  
+
+You can go to add a teacher page by clicking add a teacher button. This is the Add a Teacher Page (Figure 13). You can select a teacher and a device that are available. After these selections, by clicking the match button, you can match them.
+ 
+![Figure 13: Website-AddTeacher](https://i.imgur.com/iRlVofA.png)
+_Figure 13: Website-AddTeacher_   
 
 ## Touchscreen
 ![Figure 1: Touchscreen- Timetable](https://i.imgur.com/YdWOEBV.png)
