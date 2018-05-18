@@ -57,15 +57,23 @@ _Figure 13: Website-AddTeacher_
 ## Touchscreen
 ![Figure 14: Touchscreen- Timetable](https://i.imgur.com/YdWOEBV.png)    
 _Figure 14: Touchscreen- Timetable_      
+
+
 ![Figure 15: Touchscreen-Email](https://i.imgur.com/P2jfcRA.png)    
 _Figure 15: Touchscreen-Email_   
+
+
 ![Figure 16: Touchscreen- Announcement](https://i.imgur.com/0jy9MXS.png)    
 _Figure 16: Touchscreen- Announcement_   
+
+
 
 
 ## Mobile Application
 ![Figure 17: Mobile Application-Login Page](https://i.imgur.com/Dw3vdCm.png)   
 _Figure 17: Mobile Application-Login Page_   
+
+
 ![Figure 18: Mobile Application-Teacher Homepage](https://i.imgur.com/Ay76oGc.png)   
 _Figure 18: Mobile Application-Teacher Homepage_   
 
