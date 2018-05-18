@@ -5,6 +5,7 @@ The website has been implemented for the use of teachers and admins. According t
 ![Figure 1: Website- Login](https://i.imgur.com/sivIslN.png)   
 _Figure 1: Website-Login_   
 If you are a teacher, you will see and use this homepage (Figure 2). There are four buttons; timetable button, announcements button, email button and logout button. You can go to timetable page by clicking timetable button. You can go to announcement page by clicking announcement button. You can go to emails page by clicking the email button. You can logout from the system by clicking logout button.
+
 ![Figure 2: Website-TeacherHomepage ](https://i.imgur.com/6TrxkzO.png)   
 _Figure 2: Website-TeacherHomepage_     
 This page is the Timetable Page (Figure 3). You can add extra hours into your timetable by selecting day, hour and content. Also, you can delete all the edit extra hours in Timetable page. By clicking homepage button, you come back to Teacher Homepage (Figure 2).   
@@ -73,13 +74,18 @@ _Figure 16: Touchscreen- Announcement_
 
 
 ## Mobile Application
+The mobile application has been implemented for the use of teacher. If you are a teacher, you can use mobile application to communicate with the students. You have to login to the system by entering email and password for performing various actions by clicking login button (Figure 17).  
+  
 ![Figure 17: Mobile Application-Login Page](https://i.imgur.com/Dw3vdCm.png)   
 _Figure 17: Mobile Application-Login Page_   
+
+There are four buttons; timetable button, announcements button, email button and logout button. You can go to timetable page by clicking timetable button. You can go to announcement page by clicking announcement button. You can go to emails page by clicking the email button. You can logout from the system by clicking logout button.(Figure 18).   
 
 
 ![Figure 18: Mobile Application-Teacher Homepage](https://i.imgur.com/Ay76oGc.png)   
 _Figure 18: Mobile Application-Teacher Homepage_   
 
+This page is the Timetable Page (Figure 19). You can add extra hours into your timetable by selecting day, hour and content. Also, you can delete all the edit extra hours in Timetable page. By clicking homepage button, you come back to Teacher Homepage (Figure 18).   
 
 ![Figure 19: Mobile Application- TimeTable](https://i.imgur.com/IyaCeBs.png)   
 _Figure 19: Mobile Application- TimeTable_   
