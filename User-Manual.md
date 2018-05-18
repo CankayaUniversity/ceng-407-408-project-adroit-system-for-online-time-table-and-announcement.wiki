@@ -2,7 +2,8 @@
 
 ## Website
 The website will be implemented for the use of teachers and admins. According to user type, the pages they use will change. First of all, all users have to login to the system by entering email and password for performing various actions by clicking login button. If user clicks on the remember me box, the user name will be automatically written on the next login. 
-![Figure 1: Website- Login](https://i.imgur.com/sivIslN.png)
+![Figure 1: Website- Login](https://i.imgur.com/sivIslN.png)   
+_Figure 1: Website-Login_
 
 If you are a teacher, you will see and use this homepage (FİGURE 2). There are four buttons; timetable button, announcements button, email button and logout button. You can go to timetable page by clicking timetable button. You can go to announcement page by clicking announcement button. You can go to emails page by clicking the email button. You can logout from the system by clicking logout button.
 ![Figure 2: Website-TeacherHomepage ](https://i.imgur.com/6TrxkzO.png)
