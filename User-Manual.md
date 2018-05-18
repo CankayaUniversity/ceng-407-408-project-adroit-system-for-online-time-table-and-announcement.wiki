@@ -91,19 +91,30 @@ This page is the Timetable Page (Figure 19). You can add extra hours into your t
 ![Figure 19: Mobile Application- TimeTable](https://i.imgur.com/IyaCeBs.png)   
 _Figure 19: Mobile Application- TimeTable_   
 
+This is the Announcement Homepage (Figure 20). There are two buttons; Publish an Announcement button and Edit Announcement button. If you click the Publish an Announcement button, you are directed to Publish Announcement Page (Figure 21). On the other hand, if you click the Edit Announcement button, you are directed to Edit Announcement Page (Figure 22).
+
+![Figure 20: Mobile Application- Announcement HomePage](https://i.imgur.com/YuOhJ9K.png)       
+_Figure 20: Mobile Application- Announcement HomePage_   
+
+This is the Publish Announcement Page (Figure 21). You can publish a new announcement after entering a content, selecting an expiry date and clicking the publish button.
+
+![Figure 21: Mobile Application- Publish Announcement Page](https://i.imgur.com/YuOhJ9K.png)       
+_Figure 21: Mobile Application- Publish Announcement Page_   
+
+This is the Edit Announcement Page (Figure 22). You can update a selected announcement by entering a new content and clicking on the update button. You can delete a selected announcement by clicking on the delete button.
 
 
-![Figure 20: Mobile Application- Announcement Page](https://i.imgur.com/YuOhJ9K.png)       
-_Figure 20: Mobile Application- Announcement Page_   
+![Figure 22: Mobile Application- Edit Announcement Page](https://i.imgur.com/YuOhJ9K.png)       
+_Figure 22: Mobile Application- Edit Announcement Page_   
 
-This page is the Email Page (Figure 21). You can see all emails in this page. Also, you can send a message with reply button.  
-![Figure 21: Mobile Application- Email Page](https://i.imgur.com/mq7LjRi.png)   
-_Figure 21: Mobile Application- EmailPage_   
+This page is the Email Page (Figure 23). You can see all emails in this page. Also, you can send a message with reply button.  
+![Figure 23: Mobile Application- Email Page](https://i.imgur.com/mq7LjRi.png)   
+_Figure 23: Mobile Application- EmailPage_   
 
-This page is the Reply Page(Figure 22). You can reply an email by typing in the sender’s email address and the message content with send button.
+This page is the Reply Page(Figure 24). You can reply an email by typing in the sender’s email address, message subject and the message content with send button.
 
-![Figure 22: Mobile Application- Email-Reply Page](https://i.imgur.com/lUPl6Bp.png)    
-_Figure 22: Mobile Application- Email-Reply Page_   
+![Figure 24: Mobile Application- Email-Reply Page](https://i.imgur.com/lUPl6Bp.png)    
+_Figure 24: Mobile Application- Email-Reply Page_   
 
 
 
