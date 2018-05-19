@@ -29,7 +29,7 @@ You can go to emails page by clicking the email button. You can see the received
 
 ![Figure 7: Website- Email](https://i.imgur.com/t58X9o5.png)
 _Figure 7: Website-Email_   
-After clicking on the select button, you can reply an email by clicking the reply button appearing on the gridview. After clicking the reply button, the you can send replies to the students by writing an email content and clicking the send button. After clicking the select button, the you can choose not to perform any action by clicking the exit button appearing on the gridview. After selecting emails by clicking on the checkboxes, the you can delete the selected emails by clicking the delete button. (Figure 8)   
+After clicking on the select button, you can reply an email by clicking the reply button appearing on the gridview. After clicking the reply button, you can send replies to the students by writing an email content and clicking the send button. After clicking the select button, you can choose not to perform any action by clicking the exit button appearing on the gridview. After selecting emails by clicking on the checkboxes, you can delete the selected emails by clicking the delete button. (Figure 8)   
 
 ![Figure 8: Website- ReplyEmail](https://i.imgur.com/AbRPipJ.png)
 _Figure 8: Website-ReplyEmail_   
