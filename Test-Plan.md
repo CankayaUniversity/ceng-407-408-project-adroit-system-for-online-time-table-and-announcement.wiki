@@ -433,89 +433,19 @@ When someone chooses to send an email to the teacher, the camera will take the p
 ![](https://i.imgur.com/iE2Ctil.png)
 ## 6.22 	GUI.IP_SND_BTN_WS.02
 ![](https://i.imgur.com/BHYXtk8.png)
-
-
 ## 6.23 	GUI.IP_SND_BTN_WS.03
-![]()
+![](https://i.imgur.com/DVP8dkI.png)
 ## 6.24 	GUI.IP_EXT_BTN_WS.01
-![]()
+![](https://i.imgur.com/No7zMCM.png)
 ## 6.25 	GUI.IP_DEL_BTN_WS.01
-![]()
+![](https://i.imgur.com/owyfXaP.png)
 ## 6.26 	GUI.IP_DEL_BTN_WS.02
-![]()
+![](https://i.imgur.com/LNKLQvE.png)
 ## 6.27 	GUI.EM_SM_BTN_WS.01
-![]() 
+![](https://i.imgur.com/eVyCVlv.png) 
 ## 6.28 	GUI.SM_DEL_BTN_WS.01
-![]()
+![](https://i.imgur.com/MJArW4V.png)
 ## 6.29 	GUI.SM_DEL_BTN_WS.02
-![]()
-## 6.15 	GUI. LGN_BTN_MA.01
-![](https://image.ibb.co/fn5Lsx/27.png)
-## 6.16 	GUI. EM_BTN_MA.01
-![](https://image.ibb.co/mVs0sx/28.png)
-## 6.17 	GUI. PA_BTN_MA.01
-![](https://image.ibb.co/bzhdec/29.png)
-## 6.18 	GUI. ET_BTN_MA.01
-![](https://image.ibb.co/mdFmXx/30.png)
-## 6.19 	GUI. LG_BTN_MA.01
-![](https://image.ibb.co/b0OUkH/31.png)
-## 6.20 	MA.LGN.01
-![](https://image.ibb.co/dTm4Kc/32.png)
-## 6.21 	MA.LGN.02
-![](https://image.ibb.co/fRpPKc/33.png)
-## 6.22 	MA.LGN.03
-![](https://image.ibb.co/kpwRXx/34.png)
-## 6.23 	MA.LGN.04
-![](https://image.ibb.co/hcpfsx/35.png)
-## 6.24 	MA.EM.01
-![](https://image.ibb.co/gwCYCx/36.png)
-## 6.25 	MA.AN.01
-![](https://image.ibb.co/juS0sx/37.png)
-## 6.26 	MA.AN.02
-![](https://image.ibb.co/cyYJec/38.png)
-## 6.27 	MA.TT.01
-![](https://image.ibb.co/groUkH/39.png)
-## 6.28 	MA.TT.02
-![](https://image.ibb.co/m9hYCx/40.png)
-## 6.29 	WS.LGN.01
-![](https://image.ibb.co/iLoJec/41.png)
-## 6.30 	WS.LGN 02
-![](https://image.ibb.co/hoz25H/42.png)
-## 6.31 	WS.LGN.03
-![](https://image.ibb.co/iVq9kH/43.png)
-## 6.32 	WS.LGN.04
-![](https://image.ibb.co/gTvLsx/44.png)
-## 6.33 	WS.EM.01
-![](https://image.ibb.co/hsqWzc/45.png)
-## 6.34 	WS.AN.01
-![](https://image.ibb.co/mOfWzc/46.png)
-## 6.35 	WS.AN.02
-![](https://image.ibb.co/nv5yec/47.png)
-## 6.36 	WS.TT.01
-![](https://image.ibb.co/jAe5sx/48.png)
-## 6.37 	WS.TT.02
-![](https://image.ibb.co/hD8LQH/49.png)
-## 6.38 	WS.AT.01
-![](https://image.ibb.co/mWrJCx/50.png)
-## 6.39 	WS.VD.01
-![](https://image.ibb.co/nwcQsx/51.png)
-## 6.40 	CNC.DB.01
-![](https://image.ibb.co/cQPS5H/52.png)
-## 6.41 	CNC.DB.02
-![](https://image.ibb.co/naZiec/53.png)
-## 6.42 	CNC.WSVR.01
-![](https://image.ibb.co/fff0QH/54.png)
-## 6.43 	CNC.WSVR.02
-![](https://image.ibb.co/iGUGzc/55.png)
-## 6.44 	EQ.MS.01
-![](https://image.ibb.co/dXmwzc/56.png)
-## 6.45 	EQ.MS.02
-![](https://image.ibb.co/m8n3ec/57.png)
-## 6.46 	EQ.MS.03
-![](https://image.ibb.co/cPsrXx/58.png)
-## 6.47 	EQ.MS.04
-![](https://image.ibb.co/ihqZkH/59.png)
-## 6.48 	EQ.CMR.01
-![](https://image.ibb.co/fXDn5H/60.png)
-## 6.49 	EQ.CMR.02
-![](https://image.ibb.co/nbdLQH/61.png)
+![](https://i.imgur.com/OxU7GGA.png)
+## 6.30 	GUI.EM_TRS_BTN_WS.01
+![](https://i.imgur.com/Ky7rc7g.png)
