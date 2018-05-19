@@ -114,7 +114,7 @@ On teachers’ side, by using the Wi-Fi connection between Raspberry Pi and thei
 2.2.3.3. Admin must know how to use a computer.
  
 ## 2.3. Operating Environment
-This project will run on Raspberry Pi and a touchscreen which will be connected to each other. C# programming language will be used to design and implement a user interface. On the database side, MSSQL will be used to design and implement the necessary entities, tables and relations. The touchscreen will be hung on the teacher’s door. Apart from that, the mobile application will run on Android Platform.
+This project will run on Raspberry Pi and a touchscreen which will be connected to each other. Python programming language will be used to design and implement a user interface. On the database side, MySQL will be used to design and implement the necessary entities, tables and relations. The touchscreen will be hung on the teacher’s door. Apart from that, the mobile application will run on Android Platform.
 
 # 3. External Interface Requirements
 ## 3.1. User Interfaces
@@ -129,16 +129,19 @@ A database connection is required to read/write data about teachers, their time 
 ### 4.1.1. Website Use Case
 
 * Login as Teacher
-* Login as Admin
-* Edit Timetable
-* Publish Grades
+* Edit Time Table
+* Check Announcements
+* Edit an Announcement
 * Publish an Announcement
+* Check Emails
+* Send an Email
+* Login as Admin
 * Add a Teacher to the Database
 * Verify the Device
 * Logout 
 
 #### 4.1.1.1. Diagram
-![](https://image.ibb.co/frVBCw/website_Use_Case.png)
+![](https://image.ibb.co/fX6ULo/Website.jpg)
 
 _Figure 1:_ Website Use Case
 
@@ -146,8 +149,11 @@ _Figure 1:_ Website Use Case
 
 * Login as Teacher: Teacher should login to his/her account before performing any actions.
 * Edit Time Table: After the login, the teacher can modify his/her time table.
-* Publish Grades: After the login, the teacher can publish exam or homework grades. 
+* Check Announcements: After the login, the teacher can check all announcements
+* Edit an Announcement: After the login, the teacher can edit any announcement.
 * Publish an Announcement: After the login, the teacher can publish a new announcement.
+* Check Emails: After the login, the teacher can check the received emails.
+* Send an Email: After the login, the teacher can reply any received emails.
 * Login as Admin: Admin should login to his/her account before performing any actions.
 * Verify the Device: After the login, the admin can verify a newly registered device.
 * Add a Teacher to the Database: After the login, the admin can add a teacher to the database.
@@ -170,59 +176,87 @@ _Figure 1:_ Website Use Case
 
 2.1.2. The teacher shall remove an existing course or meeting from his/her time table which is displayed in the middle of the screen.
 
-****3.** Publish Grades**
+****3.** Check Announcements**
 
-3.1. The teacher shall publish exam or homework grades which will be on display for one week.
+3.1. Teacher shall check all published announcements. 
 
-****4.** Publish an Announcement**
+3.1.1. If there are no announcements, a message will be displayed in the middle of the screen.
 
-4.1. The teacher shall publish a new announcement which will be on display for one week.
+****4.** Edit an Announcement**
 
-****5.** Login as Admin**
+4.1. Teacher shall modify his/her published announcements
 
-5.1. Admin shall login to the system using e-mail address and password.
+4.1.1.	The teacher shall update his/her published announcement information.
 
-5.1.1. If the password is invalid for the e-mail address, error message is displayed under the login button for 5 seconds.
+4.1.2.	The teacher shall remove his/her published announcement.
 
-5.1.2. If the login is successful, admin is redirected to the actions menu in a second.
+****5.** Publish an Announcement**
 
-****6.** Verify the Device**
+5.1. The teacher shall publish a new announcement which will be on display for a period of time that the teacher chose.
 
-6.1. The admin shall verify a newly registered device which will be verify for a term.
 
-****7.** Add a Teacher to the Database**
+****6.** Check Emails**
 
-7.1. The admin shall add a teacher to the database who will be active for one term.
+6.1. The Teacher shall check the received emails which will be refreshed every 10 seconds.
 
-****8.** Logout**
+6.1.1. If there are no emails, a message will be displayed in the middle of the screen.
 
-8.1. Admin and Teacher shall exit from the system.
+****7.** Send an Email**
 
-8.1.1. A message will be displayed for 3 seconds to show the logout is successful.
+7.1. Teacher shall reply any emails sent by the students.
+
+****8.** Login as Admin**
+
+8.1. Admin shall login to the system using e-mail address and password.
+
+8.1.1. If the password is invalid for the e-mail address, error message is displayed under the login button for 5 seconds.
+
+8.1.2. If the login is successful, admin is redirected to the actions menu in a second.
+
+****9.** Verify the Device**
+
+9.1. The admin shall verify a newly registered device which will be verify for a term.
+
+****10.** Add a Teacher to the Database**
+
+10.1. The admin shall add a teacher to the database who will be active for one term.
+
+****11.** Logout**
+
+11.1. Admin and Teacher shall exit from the system.
+
+11.1.1. A message will be displayed for 3 seconds to show the logout is successful.
 
 ### 4.1.2. Mobile Application Use Case	
-* Login as Teacher
+* Login
 * Edit Timetable
+* Check Emails
+* Send an Email
 * Publish an Announcement
-* Check the Notes
+* Edit Announcements
+* Check Announcements
 * Logout
 
 #### 4.1.2.1. Diagram
-![](https://image.ibb.co/jq1Meb/Mobile_Application_Use_Case.png)
+![](https://image.ibb.co/mXUoD8/Mobile_Use_Case.jpg)
 
 _Figure 2:_ Mobile Application Use Case
 
 #### 4.1.2.2. Brief Description
 
-* Login as Teacher: Teacher should login to his/her account before performing any actions.
+* Login: Teacher should login to his/her account before performing any actions.
 * Edit Time Table: After the login, the teacher can modify his/her time table.
+* Check Emails: After the login, the teacher can check the received emails from students.
+* Send an Email: After the login, the teacher can reply any received emails.
 * Publish an Announcement: After the login, the teacher can publish a new announcement.
-* Check the Notes: After the login, the teacher can check the received messages from students.
+* Edit Announcements: After the login, the teacher can edit any announcement.
+* Check Announcements: After the login, the teacher can check all announcements.
 * Logout: Teacher or Admin can logout any time after login.
+
 
 #### 4.1.2.3. Initial Step by Step Description
 
-****1.** Login as Teacher**
+****1.** Login**
 
 1.1. Teacher shall login to the system using e-mail address and password.
 
@@ -238,26 +272,53 @@ _Figure 2:_ Mobile Application Use Case
 
 2.1.2. The teacher shall remove an existing course or meeting from his/her time table which is displayed in the middle of the screen.
 
-****3.** Publish an Announcement**
+****3.** Check Emails**
 
-3.1. The teacher shall publish a new announcement which will be on display for one week.
+3.1. The Teacher shall check the received emails which will be refreshed every 10 seconds.
 
-****4.** Check the Notes**
+3.1.1. If there are no emails, a message will be displayed in the middle of the screen.
 
-4.1. The Teacher shall check the received messages which will be refreshed every 10 seconds.
+****4.** Send an Email** 
+ 
+4.1.	Teacher shall reply any emails sent by the students.
 
-**5. Logout**
+4.1.1.	After filling the email content textbox, the teacher shall click on the send button.
 
-5.1. Teacher shall exit from the system.
+4.1.2.	If the email cannot be sent in 5 seconds, a message will be displayed on the screen.
 
-5.1.1. A message will be displayed for 3 seconds to show the logout is successful.
+****5.** Publish an Announcement**
+
+5.1. The teacher shall publish a new announcement which will be on display for a period of time that the teacher chose.
+
+****6.** Check Announcements **
+
+6.1.	Teacher shall check all published announcements. 
+
+6.1.1.	If there are no announcements, a message will be displayed in the middle of the screen.
+
+****7.** Edit an Announcement **
+
+7.1. Teacher shall modify his/her published announcements.
+
+7.1.1. The teacher shall update his/her published announcement information.
+
+7.1.2. The teacher shall remove his/her published announcement.
+
+**8. Logout**
+
+8.1. Teacher shall exit from the system.
+
+8.1.1. A message will be displayed for 3 seconds to show the logout is successful.
 
 ### 4.1.3. Touchscreen Use Case	
 
 * Check Announcements
+* Check the Teacher’s Timetable
 * Send an Email
 * Fill the Email Address
+* Take a Picture
 * Navigate Between the Menus
+
 
 #### 4.1.3.1. Diagram
 ![](https://image.ibb.co/guuGeb/Touch_Screen_Use_Case.png)
