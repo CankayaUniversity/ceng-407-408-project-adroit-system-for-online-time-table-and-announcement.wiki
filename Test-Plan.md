@@ -487,25 +487,24 @@ When someone chooses to send an email to the teacher, the camera will take the p
 ![]()
 ## 6.50 	GUI.A_PA_BTN_MA.01
 ![](https://image.ibb.co/daSYfo/71.png)
-
 ## 6.51 	GUI.PA_P_BTN_MA.01
-![]()
+![](https://image.ibb.co/j3WWY8/72.png)
 ## 6.52 	GUI.A_EDT_BTN_MA.01
 ![](https://image.ibb.co/kyaKLo/73.png)
 ## 6.53 	GUI.EA_U_BTN_MA.01
 ![](https://image.ibb.co/bz0VRT/74.png)
 ## 6.54 	GUI.EA_DEL_BTN_MA.01
 ![](https://image.ibb.co/hAEeLo/75.png)
-## 6.55 	GUI. ET_BTN_MA.01
-![]()
+## 6.55 	GUI. T_BTN_MA.01
+![](https://image.ibb.co/kaAfRT/76.png)
 ## 6.56 	GUI.TP_T_BTN_MA.01
 ![](https://image.ibb.co/mf6Ft8/77.png)
 ## 6.57 	GUI.TP_W_BTN_MA.01
 ![](https://image.ibb.co/hTyTD8/78.png)
-## 6.58 	GUI.TP_T_BTN_MA.01
-![](https://image.ibb.co/kJVx6T/79.png)
-## 6.59 	GUI.TP_T_BTN_MA.01
-![](https://image.ibb.co/iGaat8/80.png)
+## 6.58 	GUI.TP_TH_BTN_MA.01
+![](https://image.ibb.co/bN6LRT/79.png)
+## 6.59 	GUI.TP_F_BTN_MA.01
+![](https://image.ibb.co/c1X5t8/80.png)
 ## 6.60 	GUI.TP_ADD_BTN_MA.01
 ![](https://image.ibb.co/f2uDfo/81.png)
 ## 6.61 	GUI.TP_ADD_BTN_MA.02
