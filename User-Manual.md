@@ -76,44 +76,44 @@ _Figure 16: Touchscreen- Announcement_
 ## Mobile Application
 The mobile application has been implemented for the use of teacher. If you are a teacher, you can use mobile application to communicate with the students. You have to login to the system by entering email and password for performing various actions by clicking login button (Figure 17).  
   
-![Figure 17: Mobile Application-Login Page](https://i.imgur.com/Dw3vdCm.png)   
+![LoginPageMobile](https://image.ibb.co/hbadwT/mobile1_1.png)  
 _Figure 17: Mobile Application-Login Page_   
 
 There are four buttons; timetable button, announcements button, email button and logout button. You can go to timetable page by clicking timetable button. You can go to announcement page by clicking announcement button. You can go to emails page by clicking the email button. You can logout from the system by clicking logout button.(Figure 18).   
 
 
-![Figure 18: Mobile Application-Teacher Homepage](https://i.imgur.com/Ay76oGc.png)   
+![Figure 18: Mobile Application-Teacher Homepage](https://image.ibb.co/iZQiVo/mobile2_1.png)   
 _Figure 18: Mobile Application-Teacher Homepage_   
 
 This page is the Timetable Page (Figure 19). You can add extra hours into your timetable by selecting day, hour and content. Also, you can delete all the edit extra hours in Timetable page. You can see your timetable for Tuesday by clicking the Tuesday button. You can see your timetable for Wednesday by clicking the Wednesday button. You can see your timetable for Thursday by clicking the Thursday button. You can see your timetable for Friday by clicking the Friday button. By clicking homepage button, you come back to Teacher Homepage (Figure 18).
   
 
-![Figure 19: Mobile Application- TimeTable](https://i.imgur.com/IyaCeBs.png)   
+![Figure 19: Mobile Application- TimeTable](https://image.ibb.co/iEMU38/mobile3_1.png)   
 _Figure 19: Mobile Application- TimeTable_   
 
 This is the Announcement Homepage (Figure 20). There are two buttons; Publish an Announcement button and Edit Announcement button. If you click the Publish an Announcement button, you are directed to Publish Announcement Page (Figure 21). On the other hand, if you click the Edit Announcement button, you are directed to Edit Announcement Page (Figure 22).
 
-![Figure 20: Mobile Application- Announcement HomePage](https://i.imgur.com/YuOhJ9K.png)       
+![Figure 20: Mobile Application- Announcement HomePage](https://image.ibb.co/gHYgGT/mobile4_1.png)       
 _Figure 20: Mobile Application- Announcement HomePage_   
 
 This is the Publish Announcement Page (Figure 21). You can publish a new announcement after entering a content, selecting an expiry date and clicking the publish button.
 
-![Figure 21: Mobile Application- Publish Announcement Page](https://i.imgur.com/YuOhJ9K.png)       
+![Figure 21: Mobile Application- Publish Announcement Page](https://image.ibb.co/nDZowT/mobile4_2.png)       
 _Figure 21: Mobile Application- Publish Announcement Page_   
 
 This is the Edit Announcement Page (Figure 22). You can update a selected announcement by entering a new content and clicking on the update button. You can delete a selected announcement by clicking on the delete button.
 
 
-![Figure 22: Mobile Application- Edit Announcement Page](https://i.imgur.com/YuOhJ9K.png)       
+![Figure 22: Mobile Application- Edit Announcement Page](https://image.ibb.co/fd1wi8/mobile4_3.png)       
 _Figure 22: Mobile Application- Edit Announcement Page_   
 
 This page is the Email Page (Figure 23). You can see all emails in this page. Also, you can send a message with reply button.  
-![Figure 23: Mobile Application- Email Page](https://i.imgur.com/mq7LjRi.png)   
+![Figure 23: Mobile Application- Email Page](https://image.ibb.co/m9qTwT/mobile5_1.png)   
 _Figure 23: Mobile Application- EmailPage_   
 
 This page is the Reply Page(Figure 24). You can reply an email by typing in the sender’s email address, message subject and the message content with send button.
 
-![Figure 24: Mobile Application- Email-Reply Page](https://i.imgur.com/lUPl6Bp.png)    
+![Figure 24: Mobile Application- Email-Reply Page](https://image.ibb.co/i1jtVo/mobile5_2.png)    
 _Figure 24: Mobile Application- Email-Reply Page_   
 
 
