@@ -240,12 +240,27 @@ Teachers can logout from the system by clicking logout button.
 
 ### 5.1.2 Test Cases
 
-![](https://image.ibb.co/eRpk9c/1.png)
-![](https://image.ibb.co/g0EfaH/Ekran_Al_nt_s2.png)
-![](https://image.ibb.co/h53TUc/Ekran_Al_nt_s_3.png)
-![](https://image.ibb.co/fFByUc/Ekran_Al_nt_s4.png)
-![](https://image.ibb.co/fOH59c/Ekran_Al_nt5_s.png)
-
+![](https://imgur.com/a/WcD0Zqt)
+![](https://i.imgur.com/2EmgN72.png)
+![](https://i.imgur.com/uHxuMrB.png)
+![](https://i.imgur.com/fxC2XKr.png)
+![](https://i.imgur.com/xoT9DBh.png)
+![](https://i.imgur.com/ZARPM8d.png)
+![](https://i.imgur.com/1556WjM.png)
+![](https://i.imgur.com/CSS6UqX.png)
+![](https://i.imgur.com/o2HPVb9.png)
+![](https://i.imgur.com/zcwKWrD.png)
+![](https://i.imgur.com/NZsM4Vo.png)
+![](https://i.imgur.com/IIgavqF.png)
+![](https://i.imgur.com/vdxkYE8.png)
+![](https://i.imgur.com/HK1TsWA.png)
+![](https://i.imgur.com/eeVG8jp.png)
+![](https://i.imgur.com/8Zom5CN.png)
+![](https://i.imgur.com/6xaU57n.png)
+![](https://i.imgur.com/RqhjcGp.png)
+![](https://i.imgur.com/Mmp4Efh.png)
+![](https://i.imgur.com/5b9XhU2.png)
+![](https://i.imgur.com/dqNapba.png)
 ## 5.2 	Mobile Application (MA) 
 ### 5.2.1 Sub Features to be Tested
 #### 5.2.1.1	Login (MA.LGN)
