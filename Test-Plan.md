@@ -462,7 +462,6 @@ When someone chooses to send an email to the teacher, the camera will take the p
 ![](https://i.imgur.com/5mFHYE2.png)
 ## 6.38 	GUI.TP_ADD_BTN_WS.03
 ![](https://i.imgur.com/m9cb3VS.png)
-
 ## 6.39 	GUI.TP_ADD_BTN_WS.04
 ![](https://image.ibb.co/kLmJfo/60.png)
 ## 6.40 	GUI.TP_RES_BTN_WS.01
@@ -484,7 +483,7 @@ When someone chooses to send an email to the teacher, the camera will take the p
 ## 6.48 	GUI.EP_REP_BTN_MA.01
 ![](https://image.ibb.co/neNoD8/69.png)
 ## 6.49 	GUI.A_BTN_MA.01
-![]()
+![](https://image.ibb.co/eKkQt8/70.png)
 ## 6.50 	GUI.A_PA_BTN_MA.01
 ![](https://image.ibb.co/daSYfo/71.png)
 ## 6.51 	GUI.PA_P_BTN_MA.01
