@@ -16,7 +16,7 @@ This page is the Announcement Page (Figure 4). You can see all the published ann
  
 ![Figure 4: Website- Announcement](https://i.imgur.com/O5pOVog.png)
 _Figure 4: Website-Announcement_   
-You can go to edit announcements page by clicking the edit announcement button. This page is the Edit Announcements Page (Figure 5). You can select any announcement to perform actions by clicking the select button appearing on the gridview. After clicking the select button, you can update your announcement content via textboxes and by clicking the update announcements button. After clicking the select button, the you can choose not to perform any action by clicking the exit button appearing on the gridview. You can remove an announcement by clicking the remove button appearing on the gridview.   
+You can go to edit announcements page by clicking the edit announcement button. This page is the Edit Announcements Page (Figure 5). You can select any announcement to perform actions by clicking the select button appearing on the gridview. After clicking the select button, you can update your announcement content via textboxes and by clicking the update announcements button. After clicking the select button, you can choose not to perform any action by clicking the exit button appearing on the gridview. You can remove an announcement by clicking the remove button appearing on the gridview.   
 
 ![Figure 5: Website- EditAnnouncement](https://i.imgur.com/3fGzeA9.png)
 _Figure 5: Website-EditAnnouncement_   
