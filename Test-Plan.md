@@ -64,101 +64,100 @@ Utku KILAVUZ c1411031@student.cankaya.edu.tr
 
 6.[DETAIL TEST CASES](#5-detailed-test-cases)
 
-6.1	[GUI.R_BTN.01](#61-gui-.-r-_-btn-.-01)
-6.1	[GUI.R_BTN.01]
-6.2	GUI.L_BTN.01	23
-6.3	GUI.TP_TS.01	23
-6.4	GUI.EP_TS.01	24
-6.5	GUI.EP_TS.02	24
-6.6	GUI.EP_TS.03	24
-6.7	GUI.EP_NP_TS.01	25
-6.8	GUI.EP_NP_TS.02	25
-6.9	GUI.EP_NP_DB_TS.01	25
-6.10	GUI.EP_NP_DB_TS.02	26
-6.11	GUI.EP_NP_RB_TS.01	26
-6.12	GUI.EP_NP_RB_TS.02	27
-6.13	GUI.EP_TB_TS.01	27
-6.14	GUI.EP_TB_TS.02	28
-6.15	GUI.AP_TS.01	28
-6.16	GUI. LGN_BTN_WS.01	29
-6.17	GUI. EM_BTN_WS.01	29
-6.18	GUI.EM_INB_BTN_WS.01	29
-6.19	GUI.IP_SLC_BTN_WS.01	30
-6.20	GUI.IP_REP_BTN_WS.01	31
-6.21	GUI.IP_SND_BTN_WS.01	31
-6.22	GUI.IP_SND_BTN_WS.02	32
-6.23	GUI.IP_SND_BTN_WS.03	32
-6.24	GUI.IP_EXT_BTN_WS.01	33
-6.25	GUI.IP_DEL_BTN_WS.01	33
-6.26	GUI.IP_DEL_BTN_WS.02	34
-6.27	GUI.EM_SM_BTN_WS.01	34
-6.28	GUI.SM_DEL_BTN_WS.01	35
-6.29	GUI.SM_DEL_BTN_WS.02	35
-6.30	GUI.EM_TRS_BTN_WS.01	36
-6.31	GUI.TRS_DEL_BTN_WS.01	36
-6.32	GUI.TRS_DEL_BTN_WS.02	37
-6.33	GUI.EM_WBM_BTN_WS.01	37
-6.34	GUI.A_BTN_WS.01	38
-6.35	GUI. T_BTN_WS.01	38
-6.36	GUI.TP_ADD_BTN_WS.01	39
-6.37	GUI.TP_ADD_BTN_WS.02	39
-6.38	GUI.TP_ADD_BTN_WS.03	40
-6.39	GUI.TP_ADD_BTN_WS.04	40
-6.40	GUI.TP_RES_BTN_WS.01	41
-6.41	GUI. LG_BTN_WS.01	41
-6.42	GUI. VD_BTN_WS.01	41
-6.43	GUI.VD_V_BTN_WS.01	42
-6.44	GUI. AT_BTN_WS.01	42
-6.45	GUI.AT_M_BTN_WS.01	43
-6.46	GUI. LGN_BTN_MA.01	43
-6.47	GUI. EM_BTN_MA.01	44
-6.48	GUI.EP_REP_BTN_MA.01	44
-6.49	GUI. A_BTN_MA.01--70	45
-6.50	GUI.A_PA_BTN_MA.01	45
-6.51	GUI.PA_P_BTN_MA.01--72	46
-6.52	GUI.A_EDT_BTN_MA.01	46
-6.53	GUI.EA_U_BTN_MA.01	47
-6.54	GUI.EA_DEL_BTN_MA.01	47
-6.55	GUI. T_BTN_MA.01--76	48
-6.56	GUI.TP_T_BTN_MA.01	48
-6.57	GUI.TP_W_BTN_MA.01	48
-6.58	GUI.TP_TH_BTN_MA.01	49
-6.59	GUI.TP_F_BTN_MA.01--80	49
-6.60	GUI.TP_ADD_BTN_MA.01	50
-6.61	GUI.TP_ADD_BTN_MA.02	50
-6.62	GUI.TP_ADD_BTN_MA.03	51
-6.63	GUI.TP_ADD_BTN_MA.04	51
-6.64	GUI. LG_BTN_MA.01	51
-6.65	MA.LGN.01	52
-6.66	MA.LGN.02	52
-6.67	MA.LGN.03	53
-6.68	MA.LGN.04	53
-6.69	MA.EM.01	53
-6.70	MA.AN.01	54
-6.71	MA.AN.02	54
-6.72	MA.TT.01	55
-6.73	MA.TT.02	55
-6.74	WS.LGN.01	55
-6.75	WS.LGN 02	56
-6.76	WS.LGN.03	56
-6.77	WS.LGN.04	57
-6.78	WS.EM.01	57
-6.79	WS.AN.01	57
-6.80	WS.AN.02	58
-6.81	WS.TT.01	58
-6.82	WS.TT.02	59
-6.83	WS.AT.01	59
-6.84	WS.VD.01	60
-6.85	CNC.DB.01	60
-6.86	CNC.DB.02	60
-6.87	CNC.WSVR.01	61
-6.88	CNC.WSVR.02	61
-6.89	EQ.MS.01	61
-6.90	EQ.MS.02	62
-6.91	EQ.MS.03	62
-6.92	EQ.MS.04	62
-6.93	EQ.CMR.01	63
-6.94	EQ.CMR.02	63
+6.1	[GUI.R_BTN.01](#61-gui-.-r-_-btn-.-01)      
+6.2	[GUI.L_BTN.01](#61-gui-.-r-_-btn-.-01)   
+6.3	[GUI.TP_TS.01](#61-gui-.-r-_-btn-.-01)   
+6.4	[GUI.EP_TS.01](#61-gui-.-r-_-btn-.-01)   
+6.5	[GUI.EP_TS.02](#61-gui-.-r-_-btn-.-01)   
+6.6	[GUI.EP_TS.03](#61-gui-.-r-_-btn-.-01)   
+6.7	[GUI.EP_NP_TS.01](#61-gui-.-r-_-btn-.-01)   
+6.8	[GUI.EP_NP_TS.02](#61-gui-.-r-_-btn-.-01)   
+6.9	[GUI.EP_NP_DB_TS.01](#61-gui-.-r-_-btn-.-01)   
+6.10	[GUI.EP_NP_DB_TS.02](#61-gui-.-r-_-btn-.-01)   
+6.11	[GUI.EP_NP_RB_TS.01](#61-gui-.-r-_-btn-.-01)   
+6.12	[GUI.EP_NP_RB_TS.02](#61-gui-.-r-_-btn-.-01)   
+6.13	[GUI.EP_TB_TS.01](#61-gui-.-r-_-btn-.-01)   
+6.14	[GUI.EP_TB_TS.02](#61-gui-.-r-_-btn-.-01)   
+6.15	[GUI.AP_TS.01](#61-gui-.-r-_-btn-.-01)   
+6.16	[GUI. LGN_BTN_WS.01](#61-gui-.-r-_-btn-.-01)   
+6.17	[GUI. EM_BTN_WS.01](#61-gui-.-r-_-btn-.-01)   
+6.18	[GUI.EM_INB_BTN_WS.01](#61-gui-.-r-_-btn-.-01)   
+6.19	[GUI.IP_SLC_BTN_WS.01](#61-gui-.-r-_-btn-.-01)   
+6.20	[GUI.IP_REP_BTN_WS.01](#61-gui-.-r-_-btn-.-01)   
+6.21	[GUI.IP_SND_BTN_WS.01](#61-gui-.-r-_-btn-.-01)   
+6.22	[GUI.IP_SND_BTN_WS.02](#61-gui-.-r-_-btn-.-01)   
+6.23	[GUI.IP_SND_BTN_WS.03](#61-gui-.-r-_-btn-.-01)   
+6.24	[GUI.IP_EXT_BTN_WS.01](#61-gui-.-r-_-btn-.-01)   
+6.25	[GUI.IP_DEL_BTN_WS.01](#61-gui-.-r-_-btn-.-01)   
+6.26	[GUI.IP_DEL_BTN_WS.02](#61-gui-.-r-_-btn-.-01)   
+6.27	[GUI.EM_SM_BTN_WS.01](#61-gui-.-r-_-btn-.-01)   
+6.28	[GUI.SM_DEL_BTN_WS.01](#61-gui-.-r-_-btn-.-01)   
+6.29	[GUI.SM_DEL_BTN_WS.02](#61-gui-.-r-_-btn-.-01)   
+6.30	[GUI.EM_TRS_BTN_WS.01](#61-gui-.-r-_-btn-.-01)   
+6.31	[GUI.TRS_DEL_BTN_WS.01](#61-gui-.-r-_-btn-.-01)   
+6.32	[GUI.TRS_DEL_BTN_WS.02](#61-gui-.-r-_-btn-.-01)   
+6.33	[GUI.EM_WBM_BTN_WS.01](#61-gui-.-r-_-btn-.-01)   
+6.34	[GUI.A_BTN_WS.01](#61-gui-.-r-_-btn-.-01)   
+6.35	[GUI. T_BTN_WS.01](#61-gui-.-r-_-btn-.-01)   
+6.36	[GUI.TP_ADD_BTN_WS.01](#61-gui-.-r-_-btn-.-01)   
+6.37	[GUI.TP_ADD_BTN_WS.02](#61-gui-.-r-_-btn-.-01)   
+6.38	[GUI.TP_ADD_BTN_WS.03](#61-gui-.-r-_-btn-.-01)   
+6.39	[GUI.TP_ADD_BTN_WS.04](#61-gui-.-r-_-btn-.-01)   
+6.40	[GUI.TP_RES_BTN_WS.01](#61-gui-.-r-_-btn-.-01)   
+6.41	[GUI. LG_BTN_WS.01](#61-gui-.-r-_-btn-.-01)   
+6.42	[GUI. VD_BTN_WS.01](#61-gui-.-r-_-btn-.-01)   
+6.43	[GUI.VD_V_BTN_WS.01](#61-gui-.-r-_-btn-.-01)   
+6.44	[GUI. AT_BTN_WS.01](#61-gui-.-r-_-btn-.-01)   
+6.45	[GUI.AT_M_BTN_WS.01](#61-gui-.-r-_-btn-.-01)   
+6.46	[GUI. LGN_BTN_MA.01](#61-gui-.-r-_-btn-.-01)   
+6.47	[GUI. EM_BTN_MA.01](#61-gui-.-r-_-btn-.-01)   
+6.48	[GUI.EP_REP_BTN_MA.01](#61-gui-.-r-_-btn-.-01)   
+6.49	[GUI. A_BTN_MA.01](#61-gui-.-r-_-btn-.-01)   
+6.50	[GUI.A_PA_BTN_MA.01](#61-gui-.-r-_-btn-.-01)   
+6.51	[GUI.PA_P_BTN_MA.01](#61-gui-.-r-_-btn-.-01)   
+6.52	[GUI.A_EDT_BTN_MA.01](#61-gui-.-r-_-btn-.-01)   
+6.53	[GUI.EA_U_BTN_MA.01](#61-gui-.-r-_-btn-.-01)   
+6.54	[GUI.EA_DEL_BTN_MA.01](#61-gui-.-r-_-btn-.-01)   
+6.55	[GUI. T_BTN_MA.01](#61-gui-.-r-_-btn-.-01)   
+6.56	[GUI.TP_T_BTN_MA.01](#61-gui-.-r-_-btn-.-01)   
+6.57	[GUI.TP_W_BTN_MA.01](#61-gui-.-r-_-btn-.-01)   
+6.58	[GUI.TP_TH_BTN_MA.01](#61-gui-.-r-_-btn-.-01)   
+6.59	[GUI.TP_F_BTN_MA.01](#61-gui-.-r-_-btn-.-01)   
+6.60	[GUI.TP_ADD_BTN_MA.01](#61-gui-.-r-_-btn-.-01)   
+6.61	[GUI.TP_ADD_BTN_MA.02](#61-gui-.-r-_-btn-.-01)   
+6.62	[GUI.TP_ADD_BTN_MA.03](#61-gui-.-r-_-btn-.-01)   
+6.63	[GUI.TP_ADD_BTN_MA.04](#61-gui-.-r-_-btn-.-01)   
+6.64	[GUI. LG_BTN_MA.01](#61-gui-.-r-_-btn-.-01)   
+6.65	[MA.LGN.01](#61-gui-.-r-_-btn-.-01)   
+6.66	[MA.LGN.02](#61-gui-.-r-_-btn-.-01)   
+6.67	[MA.LGN.03](#61-gui-.-r-_-btn-.-01)   
+6.68	[MA.LGN.04](#61-gui-.-r-_-btn-.-01)   
+6.69	[MA.EM.01](#61-gui-.-r-_-btn-.-01)   
+6.70	[MA.AN.01](#61-gui-.-r-_-btn-.-01)   
+6.71	[MA.AN.02](#61-gui-.-r-_-btn-.-01)   
+6.72	[MA.TT.01](#61-gui-.-r-_-btn-.-01)   
+6.73	[MA.TT.02](#61-gui-.-r-_-btn-.-01)   
+6.74	[WS.LGN.01](#61-gui-.-r-_-btn-.-01)   
+6.75	[WS.LGN 02](#61-gui-.-r-_-btn-.-01)   
+6.76	[WS.LGN.03](#61-gui-.-r-_-btn-.-01)   
+6.77	[WS.LGN.04](#61-gui-.-r-_-btn-.-01)   
+6.78	[WS.EM.01](#61-gui-.-r-_-btn-.-01)   
+6.79	[WS.AN.01](#61-gui-.-r-_-btn-.-01)   
+6.80	[WS.AN.02](#61-gui-.-r-_-btn-.-01)   
+6.81	[WS.TT.01](#61-gui-.-r-_-btn-.-01)   
+6.82	[WS.TT.02](#61-gui-.-r-_-btn-.-01)   
+6.83	[WS.AT.01](#61-gui-.-r-_-btn-.-01)   
+6.84	[WS.VD.01](#61-gui-.-r-_-btn-.-01)   
+6.85	[CNC.DB.01](#61-gui-.-r-_-btn-.-01)   
+6.86	[CNC.DB.02](#61-gui-.-r-_-btn-.-01)   
+6.87	[CNC.WSVR.01](#61-gui-.-r-_-btn-.-01)   
+6.88	[CNC.WSVR.02](#61-gui-.-r-_-btn-.-01)   
+6.89	[EQ.MS.01](#61-gui-.-r-_-btn-.-01)   
+6.90	[EQ.MS.02](#61-gui-.-r-_-btn-.-01)   
+6.91	[EQ.MS.03](#61-gui-.-r-_-btn-.-01)   
+6.92	[EQ.MS.04](#61-gui-.-r-_-btn-.-01)   
+6.93	[EQ.CMR.01](#61-gui-.-r-_-btn-.-01)   
+6.94	[EQ.CMR.02](#61-gui-.-r-_-btn-.-01)   
 
 # 1.	INTRODUCTION
 ## 1.1 	Version Control
