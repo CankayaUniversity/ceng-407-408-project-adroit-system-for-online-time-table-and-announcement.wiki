@@ -483,10 +483,99 @@ When someone chooses to send an email to the teacher, the camera will take the p
 ## 6.46 	GUI.LGN_BTN_MA.01
 ![](https://image.ibb.co/k4eh6T/67.png)
 ## 6.47 	GUI.EM_BTN_MA.01
-![]()
+![](https://image.ibb.co/iwSoD8/68.png)
 ## 6.48 	GUI.EP_REP_BTN_MA.01
-![]()
+![](https://image.ibb.co/neNoD8/69.png)
 ## 6.49 	GUI.A_BTN_MA.01
 ![]()
 ## 6.50 	GUI.A_PA_BTN_MA.01
+![](https://image.ibb.co/daSYfo/71.png)
+
+## 6.51 	GUI.PA_P_BTN_MA.01
 ![]()
+## 6.52 	GUI.A_EDT_BTN_MA.01
+![](https://image.ibb.co/kyaKLo/73.png)
+## 6.53 	GUI.EA_U_BTN_MA.01
+![](https://image.ibb.co/bz0VRT/74.png)
+## 6.54 	GUI.EA_DEL_BTN_MA.01
+![](https://image.ibb.co/hAEeLo/75.png)
+## 6.55 	GUI. ET_BTN_MA.01
+![]()
+## 6.56 	GUI.TP_T_BTN_MA.01
+![](https://image.ibb.co/mf6Ft8/77.png)
+## 6.57 	GUI.TP_W_BTN_MA.01
+![](https://image.ibb.co/hTyTD8/78.png)
+## 6.58 	GUI.TP_T_BTN_MA.01
+![](https://image.ibb.co/kJVx6T/79.png)
+## 6.59 	GUI.TP_T_BTN_MA.01
+![](https://image.ibb.co/iGaat8/80.png)
+## 6.60 	GUI.TP_ADD_BTN_MA.01
+![](https://image.ibb.co/f2uDfo/81.png)
+## 6.61 	GUI.TP_ADD_BTN_MA.02
+![](https://image.ibb.co/hjkKLo/82.png)
+## 6.62 	GUI.TP_ADD_BTN_MA.03
+![](https://image.ibb.co/eACMY8/83.png)
+## 6.63 	GUI.TP_ADD_BTN_MA.04
+![](https://image.ibb.co/kqU1Y8/84.png)
+## 6.64 	GUI. LG_BTN_MA.01
+![](https://image.ibb.co/epSzLo/85.png)
+## 6.65 	MA.LGN.01
+![](https://image.ibb.co/d4vVRT/86.png)
+## 6.66 	MA.LGN.02
+![](https://image.ibb.co/mofat8/87.png)
+## 6.67 	MA.LGN.03
+![](https://image.ibb.co/iryjmT/88.png)
+## 6.68 	MA.LGN.04
+![](https://image.ibb.co/ibJ60o/89.png)	
+## 6.69 	MA.EM.01
+![](https://image.ibb.co/ikZeLo/90.png)
+## 6.70 	MA.AN.01
+![](https://image.ibb.co/gaAat8/91.png)
+## 6.71 	MA.AN.02
+![](https://image.ibb.co/f8s5t8/92.png)
+## 6.72 	MA.TT.01
+![](https://image.ibb.co/fVFfRT/93.png)
+## 6.73 	MA.TT.02
+![](https://image.ibb.co/ib1yD8/94.png)
+## 6.74 	WS.LGN.01
+![](https://image.ibb.co/bRQ3fo/95.png)
+## 6.75 	WS.LGN 02
+![](https://image.ibb.co/ds4w0o/96.png)
+## 6.76 	WS.LGN.03
+ ![](https://image.ibb.co/mVpkt8/97.png)
+## 6.77 	WS.LGN.04
+![](https://image.ibb.co/m7R9Lo/98.png)	
+## 6.78 	WS.EM.01
+![](https://image.ibb.co/hmsifo/99.png)
+## 6.79 	WS.AN.01
+![](https://image.ibb.co/m94qRT/100.png)
+## 6.80 	WS.AN.02
+![](https://image.ibb.co/jrxoD8/101.png)
+## 6.81 	WS.TT.01
+![](https://image.ibb.co/cZdvt8/102.png)
+## 6.82 	WS.TT.02
+![](https://image.ibb.co/bQxYfo/103.png)
+## 6.83 	WS.AT.01
+![](https://image.ibb.co/n0rb0o/104.png)
+## 6.84 	WS.VD.01
+![](https://image.ibb.co/diWyD8/105.png)
+## 6.85 	CNC.DB.01
+![](https://image.ibb.co/ntuw0o/106.png)
+## 6.86 	CNC.DB.02
+![](https://image.ibb.co/jgm9Lo/107.png)
+## 6.87 	CNC.WSVR.01
+![](https://image.ibb.co/f5UULo/108.png)
+## 6.88 	CNC.WSVR.02
+![](https://image.ibb.co/kzTOfo/109.png)
+## 6.89 	EQ.MS.01
+![](https://image.ibb.co/cmVfRT/110.png)
+## 6.90 	EQ.MS.02
+![](https://image.ibb.co/eyRLRT/111.png)
+## 6.91 	EQ.MS.03
+![](https://image.ibb.co/gvx5t8/112.png)
+## 6.92 	EQ.MS.04
+![](https://image.ibb.co/mgD0RT/113.png)
+## 6.93 	EQ.CMR.01
+![](https://image.ibb.co/juypLo/114.png)
+## 6.94 	EQ.CMR.02
+![](https://image.ibb.co/mMLQt8/115.png)
