@@ -8,7 +8,7 @@ If you are a teacher, you will see and use this homepage (Figure 2). There are f
 
 ![Figure 2: Website-TeacherHomepage ](https://i.imgur.com/6TrxkzO.png)   
 _Figure 2: Website-TeacherHomepage_     
-This page is the Timetable Page (Figure 3). You can add extra hours into your timetable by selecting day, hour and content. Also, you can delete all the edit extra hours in Timetable page. By clicking homepage button, you come back to Teacher Homepage (Figure 2).   
+This page is the Timetable Page (Figure 3). You can add extra hours into your timetable by selecting day, hour and content. Also, you can delete all the added extra hours in Timetable page. By clicking homepage button, you come back to Teacher Homepage (Figure 2).   
 
 ![Figure 3: Website-Timetable ](https://i.imgur.com/IFYNq42.png)
 _Figure 3: Website-Timetable_   
