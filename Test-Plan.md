@@ -164,7 +164,7 @@ Utku KILAVUZ c1411031@student.cankaya.edu.tr
 
 # 1.	INTRODUCTION
 ## 1.1 	Version Control
-![](https://image.ibb.co/faYbhx/00.png)
+![](https://i.imgur.com/QZxAFSE.png)
 		
 ## 1.2 	Overview
 The functions of Adroit System for Online Time Table and Announcement Project’s users which are admins, teachers and students will be tested. These functions have already been determined in the software requirements specification document.
@@ -211,31 +211,109 @@ Students can navigate between the pages by using left arrow button.
 Timetable of the teacher will be displayed to the students on the main page of the touchscreen. 
 #### 5.1.1.4	Email Panel on Touchscreen (GUI.EP_TS)
 Students can send an email to the teacher by selecting a template message and typing in their email address.
-#### 5.1.1.5	Announcement Panel on Touchscreen (GUI.AP_TS)
+#### 5.1.1.5	Template Button on Email Panel (GUI.EP_TB_TS)
+Students can select one of four template messages by clicking on the selected one.
+#### 5.1.1.6	Numpad on Email Panel (GUI.EP_NP_TS)
+Students can enter their student numbers by clicking the numbers on the numpad.
+#### 5.1.1.7	Del Button on Numpad on Email Panel (GUI.EP_NP_DB_TS)
+Students can delete a number they entered by clicking the del button.
+#### 5.1.1.8	Res Button on Numpad on Email Panel (GUI.EP_NP_RB_TS)
+Students can delete all the entered numbers by clicking the res button.
+#### 5.1.1.9	Announcement Panel on Touchscreen (GUI.AP_TS)
 Announcements published by the teacher will be displayed to the students on announcement panel.
-#### 5.1.1.6	Login Button on Website (GUI.LGN_BTN_WS)
+#### 5.1.1.10	Login Button on Website (GUI.LGN_BTN_WS)
 Admins and teachers have to login to the system by entering email and password for performing various actions by clicking login button.
-#### 5.1.1.7	Email Button on Website (GUI.EM_BTN_WS)
+#### 5.1.1.11	Email Button on Website (GUI.EM_BTN_WS)
 Teachers can go to emails page by clicking the email button.
-#### 5.1.1.8	Announcement Button on Website (GUI.PA_BTN_WS)
-Teachers can go to announcement page by clicking announcement button.
-#### 5.1.1.9	Timetable Button on Website (GUI.ET_BTN_WS)
+#### 5.1.1.12	Inbox Button on Email Page (GUI.EM_INB_BTN_WS)
+Teachers can see the received emails by clicking the inbox button on the email page.
+#### 5.1.1.13	Select Button on Inbox Page (GUI.IP_SLC_BTN_WS)
+Teachers can select any emails to perform actions by clicking the select button appearing on the gridview.
+#### 5.1.1.14	Reply Button on Inbox Page (GUI.IP_REP_BTN_WS)
+After clicking on the select button, teachers can reply an email by clicking the reply button appearing on the gridview.
+#### 5.1.1.15	Send Button on Inbox Page (GUI.IP_SND_BTN_WS)
+After clicking the reply button, the teachers can send replies to the students by writing an email content and clicking the send button.
+#### 5.1.1.16	Exit Button on Inbox Page (GUI.IP_EXT_BTN_WS)
+After clicking the select button, the teacher can choose not to perform any action by clicking the exit button appearing on the gridview.
+#### 5.1.1.17	Delete Button on Inbox Page (GUI.IP_DEL_BTN_WS)
+After selecting emails by clicking on the checkboxes, the teachers can delete the selected emails by clicking the delete button.
+#### 5.1.1.18	Sent Mail Button on Email Page (GUI.EM_SM_BTN_WS)
+Teachers can see the emails sent to the students by clicking the sent mail button.
+#### 5.1.1.19	Delete Button on Sent Mail Page (GUI.SM_DEL_BTN_WS)
+After selecting emails by clicking on the checkboxes, the teachers can delete the selected emails by clicking the delete button.
+#### 5.1.1.20	Trash Button on Email Page (GUI.EM_TRS_BTN_WS)
+Teachers can see the deleted emails by clicking the trash button.
+#### 5.1.1.21	Delete Button on Trash Page (GUI.TRS_DEL_BTN_WS)
+After selecting emails by clicking on the checkboxes, the teachers can delete the selected emails permanently by clicking the delete button.
+#### 5.1.1.22	Webmail Button on Email Page (GUI.EM_WBM_BTN_WS)
+Teachers can go to Çankaya University Webmail service by clicking the webmail button.
+#### 5.1.1.23	Announcements Button on Website (GUI.A_BTN_WS)
+Teachers can go to announcement page by clicking announcements button.
+#### 5.1.1.24	All Announcements Button on Announcements Page (GUI.A_AA_BTN_WS)
+Teachers can see all the published announcements by clicking the all announcements button.
+#### 5.1.1.25	Edit Announcements Button on Announcements Page (GUI.A_EA_BTN_WS)
+Teachers can go to edit announcements page by clicking the edit announcement button.
+#### 5.1.1.26	Select Button on Edit Announcements Page (GUI.EA_SLC_BTN_WS)
+Teachers can select any announcement to perform actions by clicking the select button appearing on the grid view.
+#### 5.1.1.27	Update Announcement Button on Edit Announcements Page (GUI.EA_UA_BTN_WS)
+After clicking the select button, teachers can update their announcement content via textboxes and by clicking the update announcements button.
+#### 5.1.1.28	Exit Button on Edit Announcements Page (GUI.EA_EXT_BTN_WS)
+After clicking the select button, the teacher can choose not to perform any action by clicking the exit button appearing on the gridview.
+#### 5.1.1.29	Remove Button on Edit Announcements Page (GUI.EA_RM_BTN_WS)
+Teachers can remove an announcement by clicking the remove button appearing on the gridview.
+#### 5.1.1.30	New Announcement Button on Announcements Page (GUI.A_NA_BTN_WS)
+Teachers can go to publish announcements page by clicking the new announcement button.
+#### 5.1.1.31	Publish Button on New Announcement Page (GUI.NA_PBL_BTN_WS)
+Teachers can publish a new announcement after filling the content textbox, selecting an expire date and clicking the publish button.
+#### 5.1.1.32	Timetable Button on Website (GUI.T_BTN_WS)
 Teachers can go to timetable page by clicking timetable button.
-#### 5.1.1.10	Logout Button on Website (GUI.LG_BTN_WS)
+#### 5.1.1.33	Add Button on Timetable Page (GUI.TP_ADD_BTN_WS)
+Teachers can add extra hours to their timetables by selecting the day, hour and the extra item from the drop-down lists and clicking on the add button.
+#### 5.1.1.34	Reset Button on Timetable Page (GUI.TP_RES_BTN_WS)
+Teachers can delete all the added extra hours by clicking the reset button.
+#### 5.1.1.35	Logout Button on Website (GUI.LG_BTN_WS)
 Admins and Teachers can logout from the system by clicking logout button.
-#### 5.1.1.11	Verify the Device Button on Website (GUI.VD_BTN_WS)
+#### 5.1.1.36	Verify the Device Button on Website (GUI.VD_BTN_WS)
 Admins can go to verify the device page by clicking verify the device button.
-#### 5.1.1.12	Add a Teacher Button on Website (GUI.AT_BTN_WS)
+#### 5.1.1.37	Verify Button on Verify the Device Page (GUI.VD_V_BTN_WS)
+Admins can verify a device by typing in a code for the device by clicking the verify button.
+#### 5.1.1.38	Add a Teacher Button on Website (GUI.AT_BTN_WS)
 Admins can go to add a teacher page by clicking add a teacher button.
-#### 5.1.1.13	Login Button on Mobile Application (GUI.LGN_BTN_MA)
+#### 5.1.1.39	Match Button on Add a Teacher Page (GUI.AT_M_BTN_WS)
+Admins can match available teachers and devices by selecting a teacher and a device from dropdown lists and clicking the match button.
+#### 5.1.1.40	Homepage Button on Website (GUI.HP_BTN_WS)
+Teachers and admins can go to their respective homepages by clicking the homepage button.
+#### 5.1.1.41	Login Button on Mobile Application (GUI.LGN_BTN_MA)
 Teachers have to login to the system by entering email and password for performing various actions by clicking login button.
-#### 5.1.1.14	Check Email Button on Mobile Application (GUI.EM_BTN_MA)
+#### 5.1.1.42	Check Email Button on Mobile Application (GUI.EM_BTN_MA)
 Teachers can go to check email page by clicking the check email button.
-#### 5.1.1.15	Publish Announcement Button on Mobile Application (GUI.PA_BTN_MA)
-Teachers can go to publish announcement page by clicking publish announcement button.
-#### 5.1.1.16	Edit Timetable Button on Mobile Application (GUI.CT_BTN_MA)
-Teachers can edit timetable page by clicking edit timetable button.
-#### 5.1.1.17	Logout Button on Mobile Application (GUI.LG_BTN_MA)
+#### 5.1.1.43	Reply Button on Email Page (GUI.EP_REP_BTN_MA)
+Teachers can reply an email by typing in the sender’s email address and the message content.
+#### 5.1.1.44	Announcements Button on Mobile Application (GUI.A_BTN_MA)
+Teachers can go to announcements page by clicking announcements button.
+#### 5.1.1.45	Publish an Announcement Button on Announcement Page (GUI.A_PA_BTN_MA)
+Teachers can go to publish an announcement page by clicking publish an announcement button.
+#### 5.1.1.46	Publish Button on Publish an Announcement Page (GUI.PA_P_BTN_MA)
+Teachers can publish a new announcement after entering a content, selecting an expiry date and clicking the publish button.
+#### 5.1.1.47	Edit Announcement Button on Announcement Page (GUI.A_EDT_BTN_MA)
+Teachers can go to edit announcement page by clicking edit announcement button.
+#### 5.1.1.48	Update Button on Edit Announcement Page (GUI.EA_U_BTN_MA)
+Teachers can update a selected announcement by entering a new content and clicking on the update button.
+#### 5.1.1.49	Delete Button on Edit Announcement Page (GUI.EA_DEL_BTN_MA)
+Teachers can delete a selected announcement by clicking on the delete button.
+#### 5.1.1.50	Timetable Button on Mobile Application (GUI.T_BTN_MA)
+Teachers can go to timetable page by clicking timetable button.
+#### 5.1.1.51	Tuesday Button on Timetable Page (GUI.TP_T_BTN_MA)
+Teachers can see their timetable for Tuesday by clicking the Tuesday button.
+#### 5.1.1.52	Wednesday Button on Timetable Page (GUI.TP_W_BTN_MA)
+Teachers can see their timetable for Wednesday by clicking the Wednesday button.
+#### 5.1.1.53	Thursday Button on Timetable Page (GUI.TP_TH_BTN_MA)
+Teachers can see their timetable for Thursday by clicking the Thursday button.
+#### 5.1.1.54	Friday Button on Timetable Page (GUI.TP_F_BTN_MA)
+Teachers can see their timetable for Friday by clicking the Friday button.
+#### 5.1.1.55	Add Button on Timetable Page (GUI.TP_ADD_BTN_MA)
+Teachers can add extra hours to their timetables by selecting the day, hour and the extra item from the drop-down lists and clicking on the add button.
+#### 5.1.1.56	Logout Button on Mobile Application (GUI.LG_BTN_MA)
 Teachers can logout from the system by clicking logout button.
 
 ### 5.1.2 Test Cases
@@ -323,22 +401,54 @@ When someone chooses to send an email to the teacher, the camera will take the p
 ![](https://image.ibb.co/jom7pc/17.png)
 ## 6.6 	GUI.EP_TS.03
 ![](https://image.ibb.co/eTjGhx/18.png)
-## 6.7 	GUI.AP_TS.01
-![](https://image.ibb.co/kOme2x/19.png)
-## 6.8 	GUI. LGN_BTN_WS.01
-![](https://image.ibb.co/fObOUc/20.png)
-## 6.9 	GUI. EM_BTN_WS.01
-![](https://image.ibb.co/k19MFH/21.png)
-## 6.10 	GUI.PA_BTN_WS.01
-![](https://image.ibb.co/c6jKkH/22.png)
-## 6.11 	GUI. ET_BTN_WS.01
-![](https://image.ibb.co/feHGXx/23.png)
-## 6.12 	GUI. LG_BTN_WS.01
-![](https://image.ibb.co/dQDqsx/24.png)
-## 6.13 	GUI. VD_BTN_WS.01
-![](https://image.ibb.co/mdA9kH/25.png)
-## 6.14 	GUI. AT_BTN_WS.01
-![](https://image.ibb.co/iEtjKc/26.png)
+## 6.7 GUI.EP_NP_TS.01
+![](https://i.imgur.com/KDMLtEA.png)
+## 6.8 	GUI.EP_NP_TS.02
+![](https://i.imgur.com/tsxJdj9.png)
+## 6.9 	GUI.EP_NP_DB_TS.01
+![](https://i.imgur.com/xtDM9qU.png)
+## 6.10 	GUI.EP_NP_DB_TS.02
+![](https://i.imgur.com/ZWAly1b.png)
+## 6.11 	GUI.EP_NP_RB_TS.01
+![](https://i.imgur.com/F2HMDZ3.png)
+## 6.12 	GUI.EP_NP_RB_TS.02
+![](https://i.imgur.com/gWYFBM0.png)
+## 6.13 	GUI.EP_TB_TS.01
+![](https://i.imgur.com/x6nJBFt.png)
+## 6.14 	GUI.EP_TB_TS.02
+![](https://i.imgur.com/lgnjDhR.png)
+## 6.15 	GUI.AP_TS.01
+![](https://i.imgur.com/jECjQFw.png) 
+## 6.16 	GUI. LGN_BTN_WS.01
+![](https://i.imgur.com/sb70MkG.png)
+## 6.17 	GUI. EM_BTN_WS.01
+![](https://i.imgur.com/sOsmKOP.png)
+## 6.18 	GUI.EM_INB_BTN_WS.01
+![](https://i.imgur.com/1reYAKf.png)
+## 6.19 	GUI.IP_SLC_BTN_WS.01
+![](https://i.imgur.com/hB8WdUj.png)
+## 6.20 	GUI.IP_REP_BTN_WS.01
+![](https://i.imgur.com/4v7yAPm.png)
+## 6.21 	GUI.IP_SND_BTN_WS.01
+![](https://i.imgur.com/iE2Ctil.png)
+## 6.22 	GUI.IP_SND_BTN_WS.02
+![](https://i.imgur.com/BHYXtk8.png)
+
+
+## 6.23 	GUI.IP_SND_BTN_WS.03
+![]()
+## 6.24 	GUI.IP_EXT_BTN_WS.01
+![]()
+## 6.25 	GUI.IP_DEL_BTN_WS.01
+![]()
+## 6.26 	GUI.IP_DEL_BTN_WS.02
+![]()
+## 6.27 	GUI.EM_SM_BTN_WS.01
+![]() 
+## 6.28 	GUI.SM_DEL_BTN_WS.01
+![]()
+## 6.29 	GUI.SM_DEL_BTN_WS.02
+![]()
 ## 6.15 	GUI. LGN_BTN_MA.01
 ![](https://image.ibb.co/fn5Lsx/27.png)
 ## 6.16 	GUI. EM_BTN_MA.01
