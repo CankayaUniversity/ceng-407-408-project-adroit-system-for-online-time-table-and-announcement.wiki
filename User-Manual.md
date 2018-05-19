@@ -33,7 +33,7 @@ After clicking on the select button, you can reply an email by clicking the repl
 
 ![Figure 8: Website- ReplyEmail](https://i.imgur.com/AbRPipJ.png)
 _Figure 8: Website-ReplyEmail_   
-You can see the emails sent to the students by clicking the sent mail button. This is the Sent Mail Page (Figure 9). After selecting emails by clicking on the checkboxes, the you can delete the selected emails by clicking the delete button.   
+You can see the emails sent to the students by clicking the sent mail button. This is the Sent Mail Page (Figure 9). After selecting emails by clicking on the checkboxes, you can delete the selected emails by clicking the delete button.   
 
 ![Figure 9: Website- SentEmail](https://i.imgur.com/mSk1oSw.png)
 _Figure 9: Website-SentEmail_   
