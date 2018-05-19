@@ -255,12 +255,8 @@ Teachers can logout from the system by clicking logout button.
 ![](https://i.imgur.com/vdxkYE8.png)
 ![](https://i.imgur.com/HK1TsWA.png)
 ![](https://i.imgur.com/eeVG8jp.png)
-![](https://i.imgur.com/8Zom5CN.png)
-![](https://i.imgur.com/6xaU57n.png)
-![](https://i.imgur.com/RqhjcGp.png)
-![](https://i.imgur.com/Mmp4Efh.png)
-![](https://i.imgur.com/5b9XhU2.png)
-![](https://i.imgur.com/dqNapba.png)
+
+
 ## 5.2 	Mobile Application (MA) 
 ### 5.2.1 Sub Features to be Tested
 #### 5.2.1.1	Login (MA.LGN)
@@ -273,8 +269,8 @@ Teachers can see all the announcements publish before and publish a new one.
 Teachers can see their current time table and make changes on it.
 ### 5.2.2 Test Cases
 
-![](https://image.ibb.co/b5G42x/6.png)
-![](https://image.ibb.co/dtk8Uc/7.png)
+![](https://i.imgur.com/8Zom5CN.png)
+![](https://i.imgur.com/6xaU57n.png)
 
 ## 5.3 	Website (WS)
 ### 5.3.1 Sub Features to be Tested
@@ -293,8 +289,8 @@ Admins can verify a newly registered device.
 
 ### 5.3.2 Test Cases
 
-![](https://image.ibb.co/f5T6FH/8.png)
-![](https://image.ibb.co/kObtvH/9.png)
+![](https://i.imgur.com/RqhjcGp.png)
+![](https://i.imgur.com/Mmp4Efh.png)
 
 ## 5.4 	Connection (CNC)
 ### 5.4.1 Sub Features to be Tested
@@ -303,7 +299,7 @@ To get certain information, database connection must be enabled.
 #### 5.4.1.2	Web Server (CNC.WSVR)
 To enable real time communication, connection to a web server with a protocol must be enabled.
 
-![](https://image.ibb.co/kc92pc/10.png)
+![](https://i.imgur.com/5b9XhU2.png)
 
 ## 5.5 	Equipment (EQ)
 ### 5.5.1 Sub features to be tested
@@ -312,7 +308,7 @@ The device will get into sleep mode when there is no one in front of it and it w
 #### 5.5.1.2	Camera (EQ.CMR)
 When someone chooses to send an email to the teacher, the camera will take the picture of him/her.
 
-![](https://image.ibb.co/e68v9c/12.png)
+![](https://i.imgur.com/dqNapba.png)
 # 6.	DETAIL TEST CASES
 ## 6.1 	GUI.R_BTN.01
 ![](https://image.ibb.co/fyWU2x/13.png)
