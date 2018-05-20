@@ -215,70 +215,74 @@ _Figure 6:_ Announcements Screen and Panel
 In the website, Teacher Pages include specific designs for teachers to login, check, publish and edit announcements, check the received e-mails and reply them, edit his/her timetable and logout. Admin Pages include specific designs for admins to login, add a teacher to the database and verify a newly registered device.
 
 ![Figure 7: Login Page in Website](https://preview.ibb.co/kfsGko/weblog.png)   
-_Figure 7: Login Page in Website
+_Figure 7:_ Login Page in Website
 
 All users have to login to the system by entering email and password for performing various actions by clicking login button (Figure 7). If user clicks on the remember me box, the user name will be automatically written on the next login. 
 
 ![figure8](https://image.ibb.co/e4xDy8/webthom.png)   
-_Figure 8: Teacher Home Page
+_Figure 8:_ Teacher Home Page
 
 There are four buttons on the teacher home page (Figure 8). You can go to timetable page by clicking timetable button. You can go to announcement page by clicking announcement button. You can go to emails page by clicking the email button. You can logout from the system by clicking logout button.
 
 ![figure9](https://image.ibb.co/dO0oWT/webtimet.png)      
-_Figure 9: Timetable Page
+_Figure 9:_ Timetable Page
 
 This page is the Timetable Page (Figure 9). You can add extra hours into your timetable by selecting day, hour and content. Also, you can delete all the added extra hours in Timetable page. 
 
 ![figure10](https://preview.ibb.co/e2a5BT/webann.png)    
-_Figure 10: Announcements Page
+_Figure 10:_ Announcements Page
 
 This page is the Announcement Page (Figure 10). You can see all the published announcements with their published date by clicking the all announcements button. If the ‘Last Day’ warning it appears for any announcement, it is the last day for this announcement before it expires.
 
 ![figure11](https://preview.ibb.co/dj7P5o/webupann.png)       
-_Figure 11: Edit Announcements Page
+_Figure 11:_ Edit Announcements Page
 
 This page is the Edit Announcements Page (Figure 11). You can select any announcement to perform actions by clicking the select button appearing on the gridview. After clicking the select button, you can update your announcement content via textboxes and by clicking the update announcements button. After clicking the select button, you can choose not to perform any action by clicking the exit button appearing on the gridview. You can remove an announcement by clicking the remove button appearing on the gridview.
 
 ![figure12](https://image.ibb.co/mMG6J8/webnewann.png)       
-_Figure 12: New Announcement Page
+_Figure 12:_ New Announcement Page
 
 This page is the New Announcement Page (Figure 12). You can publish a new announcement after filling the content textbox, selecting an expiry date and clicking the publish button.
 
 ![figure13](https://preview.ibb.co/iuVcQo/webemail.png)      
-_Figure 13: Inbox Page
+_Figure 13:_ Inbox Page
 
 This is the Inbox Page (Figure 13). You can select any emails to perform actions by clicking the select button appearing on the gridview. You can go to Çankaya University Webmail service by clicking the webmail button.
 
 ![figure14](https://preview.ibb.co/nC0fBT/webemailreply.png)     
-_Figure 14: Reply Page
+_Figure 14:_ Reply Page
 
 After clicking on the select button, you can reply an email by clicking the reply button appearing on the gridview. After clicking the reply button, you can send replies to the students by writing an email content and clicking the send button. After clicking the select button, you can choose not to perform any action by clicking the exit button appearing on the gridview. After selecting emails by clicking on the checkboxes, you can delete the selected emails by clicking the delete button (Figure 14).
 
 ![figure15](https://preview.ibb.co/nO7Gko/websent.png)      
-_Figure 15: Sent Email Page
+_Figure 15:_ Sent Email Page
 
 This is the Sent Mail Page (Figure 15). After selecting emails by clicking on the checkboxes, you can delete the selected emails by clicking the delete button.
 
 ![figure16](https://preview.ibb.co/hOkad8/webtrash.png)        
-_Figure 16: Trash Page
+_Figure 16:_ Trash Page
 
 This is the Trash Page (Figure 16). After selecting emails by clicking on the checkboxes, you can delete the selected emails permanently by clicking the delete button.
 
 ![figure17](https://preview.ibb.co/niLmko/webadmin.png)        
-_Figure 17: Admin Home Page
+_Figure 17:_ Admin Home Page
 
 This is the admin homepage (Figure 17). There are three buttons; Verify the Device button, Add a Teacher button and Logout button. You can go to Verify the Device page by clicking Verify the Device button. You can go to Add a Teacher page by clicking Add a Teacher button.
 
 ![figure18](https://image.ibb.co/eazJy8/webverify.png)        
-_Figure 18: Verify Device Page
+_Figure 18:_ Verify Device Page
 
 This is the Verify the Device Page (Figure 18). Device Id automatically comes up. You cannot change the Device Id. You can write new code for the device.
 
 ![figure19](https://preview.ibb.co/frm3WT/webadd.png)       
-_Figure 19: Add a Teacher Page
+_Figure 19:_ Add a Teacher Page
 
 This is the Add a Teacher Page (Figure 19). You can select a teacher and a device that are available. After these selections, by clicking the match button, you can match them.
 
+In the Mobile Application, Teacher Pages include specific designs for teachers to login, check, publish and edit announcements, check the received e-mails and reply them, edit his/her timetable and logout.
+
+![figure20](https://ibb.co/mXwj5o)
+_Figure 20:_ Login Page on Mobile Application
 
 # 5. REFERENCES
   
