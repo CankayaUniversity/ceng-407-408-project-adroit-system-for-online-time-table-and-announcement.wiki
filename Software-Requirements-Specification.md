@@ -118,7 +118,7 @@ This project will run on Raspberry Pi and a touchscreen which will be connected 
 
 # 3. External Interface Requirements
 ## 3.1. User Interfaces
-The interface of the touchscreen will include teacher’s time table, buttons and menu transitions which the student will be able to navigate through. There will be buttons such as “Send a Message”, “View Exam Notes”.
+The interface of the touchscreen will include teacher’s time table, buttons and menu transitions which the student will be able to navigate through.
 ## 3.2. Hardware Interfaces 
 The project requires a Raspberry Pi and touchscreen. It also requires necessary cable connections between Raspberry Pi and touchscreen to enable visualization.
 ## 3.3. Software Interfaces 
@@ -321,15 +321,17 @@ _Figure 2:_ Mobile Application Use Case
 
 
 #### 4.1.3.1. Diagram
-![](https://image.ibb.co/guuGeb/Touch_Screen_Use_Case.png)
+![](https://image.ibb.co/iaPemT/Touchscreen.jpg)
 
 _Figure 3:_ Touchscreen Use Case
 
 #### 4.1.3.2. Brief Description
 
 * Check Announcements: Students can check published announcements by the teacher.
-* Fill the Email Address: To be able to send a message, the student must enter his/her e-mail address.
+* Fill the Email Address: To be able to send a message, the student must enter his/her e- mail address.
+* Check the Teacher’s Timetable: Student can check teacher’s timetable.
 * Send an Email: Students can send messages to teachers using already determined message templates.
+* Take a Picture: After filling the email address, the student must confirm to take his/her photograph for sending an email.
 * Navigate Between the Menus: The student can navigate between different menus to perform different actions.
 
 #### 4.1.3.3. Initial Step by Step Description
@@ -344,17 +346,27 @@ _Figure 3:_ Touchscreen Use Case
 
 2.1. Student shall fill the textbox placed in the top-left corner of the screen with his/her email address.
 
-**3. Send an Email**
+**3. Check the Teacher’s Timetable**
+ 
+3.1.	Student shall check teacher’s timetable.
 
-3.1. Student shall send a message to the teacher.
+**4. Send an Email**
 
-3.1.1. If the filled email address is invalid, an error message will be displayed under the textbox for 5 seconds.
+4.1. Student shall send a message to the teacher.
 
-3.1.2. The student shall choose one of the already determined message templates to send it to the teacher.
+4.1.1. If the filled email address is invalid, an error message will be displayed under the textbox for 5 seconds.
 
-**4. Navigate Between the Menus**
+4.1.2. The student shall choose one of the already determined message templates to send it to the teacher.
 
-4.1. Student shall change the pages by using the right and left arrows placed on the right and left-hand sides of the screen.
+**5. Take a Picture**
+
+5.1.	Student shall take a picture in front of touchscreen.
+
+5.1.1.	After filling the email address, the student must confirm to take his/her photograph for sending an email in 
+
+**6. Navigate Between the Menus**
+
+6.1. Student shall change the pages by using the right and left arrows placed on the right and left-hand sides of the screen.
 
 ## 4.2. Performance Requirement
 The touchscreen’s response time must be immediate to increase usability. Also, the connections between Raspberry Pi, touchscreen, database server, webpage and web servers must be smooth without any latency to prevent the loss of data and keep the flow of usage going.
@@ -375,10 +387,10 @@ Since there will be three different roles for this project, the system will adap
 * There are 3 different user roles that can use this system.
 
 * Teachers have 3 different actions to perform which requires a login operation.
-
+     
+     o	Edit Timetable.
+     
      o	Publish announcements.
-
-     o	Publish grades.
 
      o	Check received messages.
 
