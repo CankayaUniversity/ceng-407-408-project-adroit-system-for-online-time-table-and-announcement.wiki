@@ -62,22 +62,27 @@ Utku KILAVUZ c1411031@student.cankaya.edu.tr
 * Figure 4: Main Page with Timetable Panel
 * Figure 5: E-Mail Screen and Panel
 * Figure 6: Announcements Screen and Panel
-* Figure 6: Announcements Screen and Panel
-* Figure 6: Announcements Screen and Panel
-* Figure 6: Announcements Screen and Panel
-* Figure 6: Announcements Screen and Panel
-* Figure 6: Announcements Screen and Panel
-* Figure 6: Announcements Screen and Panel
-* Figure 6: Announcements Screen and Panel
-* Figure 6: Announcements Screen and Panel
-* Figure 6: Announcements Screen and Panel
-* Figure 6: Announcements Screen and Panel
-* Figure 6: Announcements Screen and Panel
-* Figure 6: Announcements Screen and Panel
-* Figure 6: Announcements Screen and Panel
-* Figure 6: Announcements Screen and Panel
-* Figure 6: Announcements Screen and Panel
-* Figure 6: Announcements Screen and Panel
+* Figure 7: Login Page in Websitw
+* Figure 8: Teacher Home Page
+* Figure 9: Timetable Page
+* Figure 10: Announcements Page
+* Figure 11: Edit Announcements Page
+* Figure 12: New Announcement Page
+* Figure 13: Inbox Page
+* Figure 14: Reply Page
+* Figure 15: Sent Mail Page
+* Figure 16: Trash Page
+* Figure 17: Admin Home Page
+* Figure 18: Verify the Device Page
+* Figure 19: Add a Teacher Page
+* Figure 20: Login Page in Mobile Application
+* Figure 21: Teacher Home Page
+* Figure 22: Timetable Page
+* Figure 23: Announcement Home Page
+* Figure 24: Publish Announcement Page
+* Figure 25: Edit Announcement Page
+* Figure 26: Email Page
+* Figure 27: Email-Reply Page
  
 # 1.	INTRODUCTION
 ## 1.1	Purpose
@@ -271,7 +276,7 @@ _Figure 14:_ Reply Page
 After clicking on the select button, you can reply an email by clicking the reply button appearing on the gridview. After clicking the reply button, you can send replies to the students by writing an email content and clicking the send button. After clicking the select button, you can choose not to perform any action by clicking the exit button appearing on the gridview. After selecting emails by clicking on the checkboxes, you can delete the selected emails by clicking the delete button (Figure 14).
 
 ![figure15](https://preview.ibb.co/nO7Gko/websent.png)      
-_Figure 15:_ Sent Email Page
+_Figure 15:_ Sent Mail Page
 
 This is the Sent Mail Page (Figure 15). After selecting emails by clicking on the checkboxes, you can delete the selected emails by clicking the delete button.
 
