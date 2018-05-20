@@ -281,8 +281,46 @@ This is the Add a Teacher Page (Figure 19). You can select a teacher and a devic
 
 In the Mobile Application, Teacher Pages include specific designs for teachers to login, check, publish and edit announcements, check the received e-mails and reply them, edit his/her timetable and logout.
 
-![figure20](https://ibb.co/mXwj5o)
+![figure20](https://image.ibb.co/hmR6J8/mobile1_1.png)
 _Figure 20:_ Login Page on Mobile Application
+
+
+You have to login to the system by entering email and password for performing various actions by clicking login button (Figure 20).
+
+![figure21](https://image.ibb.co/dH6Uo8/mobile2_1.png)
+_Figure 21:_ Teacher Home Page
+
+There are four buttons; timetable button, announcements button, email button and logout button. You can go to timetable page by clicking timetable button. You can go to announcement page by clicking announcement button. You can go to emails page by clicking the email button. You can logout from the system by clicking logout button (Figure 21).
+
+![figure22](https://image.ibb.co/jOh8gT/mobile3_1.png)
+_Figure 22:_ Timetable Page
+
+This page is the Timetable Page (Figure 22). You can add extra hours into your timetable by selecting day, hour and content. Also, you can delete all the edit extra hours in Timetable page. You can see your timetable for Tuesday by clicking the Tuesday button. You can see your timetable for Wednesday by clicking the Wednesday button. You can see your timetable for Thursday by clicking the Thursday button. You can see your timetable for Friday by clicking the Friday button.
+
+![figure23](https://image.ibb.co/jsrjMT/mobile4_1.png)
+_Figure 23:_ Announcement Home Page
+
+This is the Announcement Homepage (Figure 23). There are two buttons; Publish an Announcement button and Edit Announcement button.
+
+![figure24](https://image.ibb.co/c7Xxao/mobile4_2.png)
+_Figure 24:_ Publish Announcement Page
+
+This is the Publish Announcement Page (Figure 24). You can publish a new announcement after entering a content, selecting an expiry date and clicking the publish button.
+
+![figure25](https://image.ibb.co/bMr11T/mobile4_3.png)
+_Figure 25:_ Edit Announcement Page
+
+This is the Edit Announcement Page (Figure 25). You can update a selected announcement by entering a new content and clicking on the update button. You can delete a selected announcement by clicking on the delete button. 
+
+![figure26](https://image.ibb.co/hUvpo8/mobile5_1.png)
+_Figure 26:_ Email Page
+
+This page is the Email Page (Figure 26). You can see all emails in this page. Also, you can send a message with reply button.
+
+![figure27](https://image.ibb.co/fPJQT8/mobile5_2.png)
+_Figure 27:_ Login Page on Mobile Application
+
+This page is the Email Reply Page (Figure 27). You can reply an email by typing in the sender’s email address, message subject and the message content with send button.
 
 # 5. REFERENCES
   
