@@ -62,6 +62,22 @@ Utku KILAVUZ c1411031@student.cankaya.edu.tr
 * Figure 4: Main Page with Timetable Panel
 * Figure 5: E-Mail Screen and Panel
 * Figure 6: Announcements Screen and Panel
+* Figure 6: Announcements Screen and Panel
+* Figure 6: Announcements Screen and Panel
+* Figure 6: Announcements Screen and Panel
+* Figure 6: Announcements Screen and Panel
+* Figure 6: Announcements Screen and Panel
+* Figure 6: Announcements Screen and Panel
+* Figure 6: Announcements Screen and Panel
+* Figure 6: Announcements Screen and Panel
+* Figure 6: Announcements Screen and Panel
+* Figure 6: Announcements Screen and Panel
+* Figure 6: Announcements Screen and Panel
+* Figure 6: Announcements Screen and Panel
+* Figure 6: Announcements Screen and Panel
+* Figure 6: Announcements Screen and Panel
+* Figure 6: Announcements Screen and Panel
+* Figure 6: Announcements Screen and Panel
  
 # 1.	INTRODUCTION
 ## 1.1	Purpose
