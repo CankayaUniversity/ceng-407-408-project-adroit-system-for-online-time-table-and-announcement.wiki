@@ -85,9 +85,9 @@ For the use of admins, a website will be implemented to allow admins to perform 
 ## 2.1. Product Perspective
 Adroit System for Online Time Table and Announcement is a real-time communication and an informative project that aims to replace the current paper-based announcement and time table methods. Another objective is to ease the communication between the teachers and students by using real-time communication. There will be different interfaces for students and teachers.
 
-On students’ side, they will only be able to interact with the touchscreen. They will be able to send messages to the teacher by using already determined message templates to avoid objectionable content, see the teacher’s time table, announcements and if published, exam grades.
+On students’ side, they will only be able to interact with the touchscreen. They will be able to send messages to the teacher by using already determined message templates to avoid objectionable content, see the teacher’s time table, announcements and if published.
 
-On teachers’ side, by using the Wi-Fi connection between Raspberry Pi and their PC or mobile application, they will be able to make changes to their time table such as adding meetings, office hours, rendezvous for meeting students, publishing new announcements or exam grades. To be able to do all these actions, teachers must login to their pre-determined accounts. These accounts will be created to prevent students using those abilities.
+On teachers’ side, by using the Wi-Fi connection between Raspberry Pi and their PC or mobile application, they will be able to make changes to their time table such as adding meetings, office hours, rendezvous for meeting students, publishing new announcements. To be able to do all these actions, teachers must login to their pre-determined accounts. These accounts will be created to prevent students using those abilities.
 
 ## 2.2. User Classes and Characteristics
 ### 2.2.1. Student
