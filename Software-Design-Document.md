@@ -107,7 +107,7 @@ Section 4 is Human Interface Design. In this section, we have shown user interfa
 
 ## 1.5	Motivation
 
-We are a group of students in computer engineering department who are interested in microcomputers, embedded systems, software design and implementation. We all have taken the course of microprocessors, software engineering, database management system, object oriented programming and web development. We aim to ease the communication between teachers and students when teachers out of office, provide a better, faster and more reliable source for announcements and grades. We have chosen Raspberry Pi as our microcontroller. With the intention of increasing our knowledge on embedded systems, we will learn how to connect to web and database servers. For the visualization of our project we will use a touchscreen which will be connected to Raspberry Pi. 
+We are a group of students in computer engineering department who are interested in microcomputers, embedded systems, software design and implementation. We all have taken the course of microprocessors, software engineering, database management system, object oriented programming and web development. We aim to ease the communication between teachers and students when teachers out of office, provide a better, faster and more reliable source for announcements. We have chosen Raspberry Pi as our microcontroller. With the intention of increasing our knowledge on embedded systems, we will learn how to connect to web and database servers. For the visualization of our project we will use a touchscreen which will be connected to Raspberry Pi. 
 
 # 2.	ARCHITECTURE DESIGN
 
@@ -140,7 +140,7 @@ Figure 1 displays information about connections between the systems within the p
 
 **Exception:** Database connection can be failed.
 
-**Post Conditions:** Changes made by the admin will be saved to the related tables. Published grades and announcements will appear on the related screens on the touchscreen.
+**Post Conditions:** Changes made by the admin will be saved to the related tables. Published announcements will appear on the related screens on the touchscreen.
 
 **Priority:** High
 
@@ -207,7 +207,7 @@ When the right arrow button is pressed, e-mail page is opened and e-mail panel a
 ![email](https://image.ibb.co/btVBGT/touch2.png)   
 _Figure 5:_ E-Mail Screen and Panel  
 
-If the right arrow is pressed again in this page, announcement page is opened and both announcements and grades panels appear on the screen (Figure 6). Student can check published grades or announcements. Moreover, if the left arrow button is pressed while the system is on the main page, announcements page is opened. If again the left arrow is pressed on the announcements page, e-mail page is opened.
+If the right arrow is pressed again in this page, announcement page is opened and both announcements panels appear on the screen (Figure 6). Student can check published announcements. Moreover, if the left arrow button is pressed while the system is on the main page, announcements page is opened. If again the left arrow is pressed on the announcements page, e-mail page is opened.
 
 ![announcement](https://image.ibb.co/khuMGT/touch3.png)   
 _Figure 6:_ Announcements Screen and Panel  
