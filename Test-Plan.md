@@ -70,93 +70,87 @@ Utku KILAVUZ c1411031@student.cankaya.edu.tr
 6.4	[GUI.EP_TS.01](#61-gui-.-r-_-btn-.-01)   
 6.5	[GUI.EP_TS.02](#61-gui-.-r-_-btn-.-01)   
 6.6	[GUI.EP_TS.03](#61-gui-.-r-_-btn-.-01)   
-6.7	[GUI.EP_NP_TS.01](#61-gui-.-r-_-btn-.-01)   
-6.8	[GUI.EP_NP_TS.02](#61-gui-.-r-_-btn-.-01)   
-6.9	[GUI.EP_NP_DB_TS.01](#61-gui-.-r-_-btn-.-01)   
-6.10	[GUI.EP_NP_DB_TS.02](#61-gui-.-r-_-btn-.-01)   
-6.11	[GUI.EP_NP_RB_TS.01](#61-gui-.-r-_-btn-.-01)   
-6.12	[GUI.EP_NP_RB_TS.02](#61-gui-.-r-_-btn-.-01)   
-6.13	[GUI.EP_TB_TS.01](#61-gui-.-r-_-btn-.-01)   
-6.14	[GUI.EP_TB_TS.02](#61-gui-.-r-_-btn-.-01)   
-6.15	[GUI.AP_TS.01](#61-gui-.-r-_-btn-.-01)   
-6.16	[GUI. LGN_BTN_WS.01](#61-gui-.-r-_-btn-.-01)   
-6.17	[GUI. EM_BTN_WS.01](#61-gui-.-r-_-btn-.-01)   
-6.18	[GUI.EM_INB_BTN_WS.01](#61-gui-.-r-_-btn-.-01)   
-6.19	[GUI.IP_SLC_BTN_WS.01](#61-gui-.-r-_-btn-.-01)   
-6.20	[GUI.IP_REP_BTN_WS.01](#61-gui-.-r-_-btn-.-01)   
-6.21	[GUI.IP_SND_BTN_WS.01](#61-gui-.-r-_-btn-.-01)   
-6.22	[GUI.IP_SND_BTN_WS.02](#61-gui-.-r-_-btn-.-01)   
-6.23	[GUI.IP_SND_BTN_WS.03](#61-gui-.-r-_-btn-.-01)   
-6.24	[GUI.IP_EXT_BTN_WS.01](#61-gui-.-r-_-btn-.-01)   
-6.25	[GUI.IP_DEL_BTN_WS.01](#61-gui-.-r-_-btn-.-01)   
-6.26	[GUI.IP_DEL_BTN_WS.02](#61-gui-.-r-_-btn-.-01)   
-6.27	[GUI.EM_SM_BTN_WS.01](#61-gui-.-r-_-btn-.-01)   
-6.28	[GUI.SM_DEL_BTN_WS.01](#61-gui-.-r-_-btn-.-01)   
-6.29	[GUI.SM_DEL_BTN_WS.02](#61-gui-.-r-_-btn-.-01)   
-6.30	[GUI.EM_TRS_BTN_WS.01](#61-gui-.-r-_-btn-.-01)   
-6.31	[GUI.TRS_DEL_BTN_WS.01](#61-gui-.-r-_-btn-.-01)   
+6.7	[GUI.EP_NP_TS.01](#61-gui-.-r-_-btn-.-01)    
+6.8	[GUI.EP_NP_DB_TS.01](#61-gui-.-r-_-btn-.-01)     
+6.9	[GUI.EP_NP_RB_TS.01](#61-gui-.-r-_-btn-.-01)   
+6.10	[GUI.EP_TB_TS.01](#61-gui-.-r-_-btn-.-01)   
+6.11	[GUI.AP_TS.01](#61-gui-.-r-_-btn-.-01)   
+6.12	[GUI. LGN_BTN_WS.01](#61-gui-.-r-_-btn-.-01)   
+6.13	[GUI. EM_BTN_WS.01](#61-gui-.-r-_-btn-.-01)   
+6.14	[GUI.EM_INB_BTN_WS.01](#61-gui-.-r-_-btn-.-01)   
+6.15	[GUI.IP_SLC_BTN_WS.01](#61-gui-.-r-_-btn-.-01)   
+6.16	[GUI.IP_REP_BTN_WS.01](#61-gui-.-r-_-btn-.-01)   
+6.17	[GUI.IP_SND_BTN_WS.01](#61-gui-.-r-_-btn-.-01)   
+6.18	[GUI.IP_SND_BTN_WS.02](#61-gui-.-r-_-btn-.-01)   
+6.19	[GUI.IP_SND_BTN_WS.03](#61-gui-.-r-_-btn-.-01)   
+6.20	[GUI.IP_EXT_BTN_WS.01](#61-gui-.-r-_-btn-.-01)   
+6.21	[GUI.IP_DEL_BTN_WS.01](#61-gui-.-r-_-btn-.-01)   
 
-6.33	[GUI.EM_WBM_BTN_WS.01](#61-gui-.-r-_-btn-.-01)   
-6.34	[GUI.A_BTN_WS.01](#61-gui-.-r-_-btn-.-01)   
-6.35	[GUI. T_BTN_WS.01](#61-gui-.-r-_-btn-.-01)   
-6.36	[GUI.TP_ADD_BTN_WS.01](#61-gui-.-r-_-btn-.-01)   
-6.37	[GUI.TP_ADD_BTN_WS.02](#61-gui-.-r-_-btn-.-01)   
-6.38	[GUI.TP_ADD_BTN_WS.03](#61-gui-.-r-_-btn-.-01)   
-6.39	[GUI.TP_ADD_BTN_WS.04](#61-gui-.-r-_-btn-.-01)   
-6.40	[GUI.TP_RES_BTN_WS.01](#61-gui-.-r-_-btn-.-01)   
-6.41	[GUI. LG_BTN_WS.01](#61-gui-.-r-_-btn-.-01)   
-6.42	[GUI. VD_BTN_WS.01](#61-gui-.-r-_-btn-.-01)   
-6.43	[GUI.VD_V_BTN_WS.01](#61-gui-.-r-_-btn-.-01)   
-6.44	[GUI. AT_BTN_WS.01](#61-gui-.-r-_-btn-.-01)   
-6.45	[GUI.AT_M_BTN_WS.01](#61-gui-.-r-_-btn-.-01)   
-6.46	[GUI. LGN_BTN_MA.01](#61-gui-.-r-_-btn-.-01)   
-6.47	[GUI. EM_BTN_MA.01](#61-gui-.-r-_-btn-.-01)   
-6.48	[GUI.EP_REP_BTN_MA.01](#61-gui-.-r-_-btn-.-01)   
-6.49	[GUI. A_BTN_MA.01](#61-gui-.-r-_-btn-.-01)   
-6.50	[GUI.A_PA_BTN_MA.01](#61-gui-.-r-_-btn-.-01)   
-6.51	[GUI.PA_P_BTN_MA.01](#61-gui-.-r-_-btn-.-01)   
-6.52	[GUI.A_EDT_BTN_MA.01](#61-gui-.-r-_-btn-.-01)   
-6.53	[GUI.EA_U_BTN_MA.01](#61-gui-.-r-_-btn-.-01)   
-6.54	[GUI.EA_DEL_BTN_MA.01](#61-gui-.-r-_-btn-.-01)   
-6.55	[GUI. T_BTN_MA.01](#61-gui-.-r-_-btn-.-01)   
-6.56	[GUI.TP_T_BTN_MA.01](#61-gui-.-r-_-btn-.-01)   
-6.57	[GUI.TP_W_BTN_MA.01](#61-gui-.-r-_-btn-.-01)   
-6.58	[GUI.TP_TH_BTN_MA.01](#61-gui-.-r-_-btn-.-01)   
-6.59	[GUI.TP_F_BTN_MA.01](#61-gui-.-r-_-btn-.-01)   
-6.60	[GUI.TP_ADD_BTN_MA.01](#61-gui-.-r-_-btn-.-01)   
-6.61	[GUI.TP_ADD_BTN_MA.02](#61-gui-.-r-_-btn-.-01)   
-6.62	[GUI.TP_ADD_BTN_MA.03](#61-gui-.-r-_-btn-.-01)   
-6.63	[GUI.TP_ADD_BTN_MA.04](#61-gui-.-r-_-btn-.-01)   
-6.64	[GUI. LG_BTN_MA.01](#61-gui-.-r-_-btn-.-01)   
-6.65	[MA.LGN.01](#61-gui-.-r-_-btn-.-01)   
-6.66	[MA.LGN.02](#61-gui-.-r-_-btn-.-01)   
-6.67	[MA.LGN.03](#61-gui-.-r-_-btn-.-01)   
-6.68	[MA.LGN.04](#61-gui-.-r-_-btn-.-01)   
-6.69	[MA.EM.01](#61-gui-.-r-_-btn-.-01)   
-6.70	[MA.AN.01](#61-gui-.-r-_-btn-.-01)   
-6.71	[MA.AN.02](#61-gui-.-r-_-btn-.-01)   
-6.72	[MA.TT.01](#61-gui-.-r-_-btn-.-01)   
-6.73	[MA.TT.02](#61-gui-.-r-_-btn-.-01)   
-6.74	[WS.LGN.01](#61-gui-.-r-_-btn-.-01)   
-6.75	[WS.LGN 02](#61-gui-.-r-_-btn-.-01)   
-6.76	[WS.LGN.03](#61-gui-.-r-_-btn-.-01)   
-6.77	[WS.LGN.04](#61-gui-.-r-_-btn-.-01)   
-6.78	[WS.EM.01](#61-gui-.-r-_-btn-.-01)   
-6.79	[WS.AN.01](#61-gui-.-r-_-btn-.-01)   
-6.80	[WS.AN.02](#61-gui-.-r-_-btn-.-01)   
-6.81	[WS.TT.01](#61-gui-.-r-_-btn-.-01)   
-6.82	[WS.TT.02](#61-gui-.-r-_-btn-.-01)   
-6.83	[WS.AT.01](#61-gui-.-r-_-btn-.-01)   
-6.84	[WS.VD.01](#61-gui-.-r-_-btn-.-01)   
-6.85	[CNC.DB.01](#61-gui-.-r-_-btn-.-01)   
 
-6.87	[CNC.WSVR.01](#61-gui-.-r-_-btn-.-01)   
- 
-6.89	[EQ.MS.01](#61-gui-.-r-_-btn-.-01)   
+6.22	[GUI.EM_SM_BTN_WS.01](#61-gui-.-r-_-btn-.-01)   
+6.23	[GUI.SM_DEL_BTN_WS.01](#61-gui-.-r-_-btn-.-01)   
 
-6.91	[EQ.MS.03](#61-gui-.-r-_-btn-.-01)   
 
-6.93	[EQ.CMR.01](#61-gui-.-r-_-btn-.-01)   
+6.24	[GUI.EM_TRS_BTN_WS.01](#61-gui-.-r-_-btn-.-01)   
+6.25	[GUI.TRS_DEL_BTN_WS.01](#61-gui-.-r-_-btn-.-01)   
+
+6.26	[GUI.EM_WBM_BTN_WS.01](#61-gui-.-r-_-btn-.-01)   
+6.27	[GUI.A_BTN_WS.01](#61-gui-.-r-_-btn-.-01)   
+6.28	[GUI. T_BTN_WS.01](#61-gui-.-r-_-btn-.-01)   
+6.29	[GUI.TP_ADD_BTN_WS.01](#61-gui-.-r-_-btn-.-01)   
+6.30	[GUI.TP_ADD_BTN_WS.02](#61-gui-.-r-_-btn-.-01)   
+6.31	[GUI.TP_ADD_BTN_WS.03](#61-gui-.-r-_-btn-.-01)   
+6.32	[GUI.TP_ADD_BTN_WS.04](#61-gui-.-r-_-btn-.-01)   
+6.33	[GUI.TP_RES_BTN_WS.01](#61-gui-.-r-_-btn-.-01)   
+6.34	[GUI. LG_BTN_WS.01](#61-gui-.-r-_-btn-.-01)   
+6.35	[GUI. VD_BTN_WS.01](#61-gui-.-r-_-btn-.-01)   
+6.36	[GUI.VD_V_BTN_WS.01](#61-gui-.-r-_-btn-.-01)   
+6.37	[GUI. AT_BTN_WS.01](#61-gui-.-r-_-btn-.-01)   
+6.38	[GUI.AT_M_BTN_WS.01](#61-gui-.-r-_-btn-.-01)   
+6.39	[GUI. LGN_BTN_MA.01](#61-gui-.-r-_-btn-.-01)   
+6.40	[GUI. EM_BTN_MA.01](#61-gui-.-r-_-btn-.-01)   
+6.41	[GUI.EP_REP_BTN_MA.01](#61-gui-.-r-_-btn-.-01)   
+6.42	[GUI. A_BTN_MA.01](#61-gui-.-r-_-btn-.-01)   
+6.43	[GUI.A_PA_BTN_MA.01](#61-gui-.-r-_-btn-.-01)   
+6.44	[GUI.PA_P_BTN_MA.01](#61-gui-.-r-_-btn-.-01)   
+6.45	[GUI.A_EDT_BTN_MA.01](#61-gui-.-r-_-btn-.-01)   
+6.46	[GUI.EA_U_BTN_MA.01](#61-gui-.-r-_-btn-.-01)   
+6.47	[GUI.EA_DEL_BTN_MA.01](#61-gui-.-r-_-btn-.-01)   
+6.48	[GUI. T_BTN_MA.01](#61-gui-.-r-_-btn-.-01)   
+6.49	[GUI.TP_T_BTN_MA.01](#61-gui-.-r-_-btn-.-01)   
+6.50	[GUI.TP_W_BTN_MA.01](#61-gui-.-r-_-btn-.-01)   
+6.51	[GUI.TP_TH_BTN_MA.01](#61-gui-.-r-_-btn-.-01)   
+6.52	[GUI.TP_F_BTN_MA.01](#61-gui-.-r-_-btn-.-01)   
+6.53	[GUI.TP_ADD_BTN_MA.01](#61-gui-.-r-_-btn-.-01)   
+6.54	[GUI.TP_ADD_BTN_MA.02](#61-gui-.-r-_-btn-.-01)   
+6.55	[GUI.TP_ADD_BTN_MA.03](#61-gui-.-r-_-btn-.-01)   
+6.56	[GUI.TP_ADD_BTN_MA.04](#61-gui-.-r-_-btn-.-01)   
+6.57	[GUI. LG_BTN_MA.01](#61-gui-.-r-_-btn-.-01)   
+6.58	[MA.LGN.01](#61-gui-.-r-_-btn-.-01)   
+6.59	[MA.LGN.02](#61-gui-.-r-_-btn-.-01)   
+6.60	[MA.LGN.03](#61-gui-.-r-_-btn-.-01)   
+6.61	[MA.LGN.04](#61-gui-.-r-_-btn-.-01)   
+6.62	[MA.EM.01](#61-gui-.-r-_-btn-.-01)   
+6.63	[MA.AN.01](#61-gui-.-r-_-btn-.-01)   
+6.64	[MA.AN.02](#61-gui-.-r-_-btn-.-01)   
+6.65	[MA.TT.01](#61-gui-.-r-_-btn-.-01)   
+6.66	[MA.TT.02](#61-gui-.-r-_-btn-.-01)   
+6.67	[WS.LGN.01](#61-gui-.-r-_-btn-.-01)   
+6.68	[WS.LGN 02](#61-gui-.-r-_-btn-.-01)   
+6.69	[WS.LGN.03](#61-gui-.-r-_-btn-.-01)   
+6.70	[WS.LGN.04](#61-gui-.-r-_-btn-.-01)   
+6.71	[WS.EM.01](#61-gui-.-r-_-btn-.-01)   
+6.72	[WS.AN.01](#61-gui-.-r-_-btn-.-01)   
+6.73	[WS.AN.02](#61-gui-.-r-_-btn-.-01)   
+6.74	[WS.TT.01](#61-gui-.-r-_-btn-.-01)   
+6.75	[WS.TT.02](#61-gui-.-r-_-btn-.-01)   
+6.76	[WS.AT.01](#61-gui-.-r-_-btn-.-01)   
+6.77	[WS.VD.01](#61-gui-.-r-_-btn-.-01)   
+6.78	[CNC.DB.01](#61-gui-.-r-_-btn-.-01)   
+6.79	[CNC.WSVR.01](#61-gui-.-r-_-btn-.-01)   
+6.80	[EQ.MS.01](#61-gui-.-r-_-btn-.-01)   
+6.81	[EQ.MS.03](#61-gui-.-r-_-btn-.-01)   
+6.82	[EQ.CMR.01](#61-gui-.-r-_-btn-.-01)   
  
 
 # 1.	INTRODUCTION
@@ -387,7 +381,6 @@ When someone chooses to send an email to the teacher, the camera will take the p
 # 6.	DETAIL TEST CASES
 ## 6.1 	GUI.R_BTN.01
 ![](https://image.ibb.co/fyWU2x/13.png)
-
 ## 6.2 	GUI.L_BTN.01
 ![](https://image.ibb.co/gPF09c/14.png)
 ## 6.3 	GUI.TP_TS.01
@@ -400,173 +393,153 @@ When someone chooses to send an email to the teacher, the camera will take the p
 ![](https://image.ibb.co/eTjGhx/18.png)
 ## 6.7 GUI.EP_NP_TS.01
 ![](https://i.imgur.com/KDMLtEA.png)
-## 6.8 	GUI.EP_NP_TS.02
-![](https://i.imgur.com/tsxJdj9.png)
-## 6.9 	GUI.EP_NP_DB_TS.01
+## 6.8 	GUI.EP_NP_DB_TS.01
 ![](https://i.imgur.com/xtDM9qU.png)
-## 6.10 	GUI.EP_NP_DB_TS.02
-![](https://i.imgur.com/ZWAly1b.png)
-## 6.11 	GUI.EP_NP_RB_TS.01
+## 6.9 	GUI.EP_NP_RB_TS.01
 ![](https://i.imgur.com/F2HMDZ3.png)
-## 6.12 	GUI.EP_NP_RB_TS.02
-![](https://i.imgur.com/gWYFBM0.png)
-## 6.13 	GUI.EP_TB_TS.01
+## 6.10	GUI.EP_TB_TS.01
 ![](https://i.imgur.com/x6nJBFt.png)
-## 6.14 	GUI.EP_TB_TS.02
-![](https://i.imgur.com/lgnjDhR.png)
-## 6.15 	GUI.AP_TS.01
+## 6.11 	GUI.AP_TS.01
 ![](https://i.imgur.com/jECjQFw.png) 
-## 6.16 	GUI. LGN_BTN_WS.01
+## 6.12	GUI. LGN_BTN_WS.01
 ![](https://i.imgur.com/sb70MkG.png)
-## 6.17 	GUI. EM_BTN_WS.01
+## 6.13 	GUI. EM_BTN_WS.01
 ![](https://i.imgur.com/sOsmKOP.png)
-## 6.18 	GUI.EM_INB_BTN_WS.01
+## 6.14 	GUI.EM_INB_BTN_WS.01
 ![](https://i.imgur.com/1reYAKf.png)
-## 6.19 	GUI.IP_SLC_BTN_WS.01
+## 6.15 	GUI.IP_SLC_BTN_WS.01
 ![](https://i.imgur.com/hB8WdUj.png)
-## 6.20 	GUI.IP_REP_BTN_WS.01
+## 6.16 	GUI.IP_REP_BTN_WS.01
 ![](https://i.imgur.com/4v7yAPm.png)
-## 6.21 	GUI.IP_SND_BTN_WS.01
+## 6.17 	GUI.IP_SND_BTN_WS.01
 ![](https://i.imgur.com/iE2Ctil.png)
-## 6.22 	GUI.IP_SND_BTN_WS.02
+## 6.18 	GUI.IP_SND_BTN_WS.02
 ![](https://i.imgur.com/BHYXtk8.png)
-## 6.23 	GUI.IP_SND_BTN_WS.03
+## 6.19 	GUI.IP_SND_BTN_WS.03
 ![](https://i.imgur.com/DVP8dkI.png)
-## 6.24 	GUI.IP_EXT_BTN_WS.01
+## 6.20 	GUI.IP_EXT_BTN_WS.01
 ![](https://i.imgur.com/No7zMCM.png)
-## 6.25 	GUI.IP_DEL_BTN_WS.01
+## 6.21 	GUI.IP_DEL_BTN_WS.01
 ![](https://i.imgur.com/owyfXaP.png)
-## 6.26 	GUI.IP_DEL_BTN_WS.02
-![](https://i.imgur.com/LNKLQvE.png)
-## 6.27 	GUI.EM_SM_BTN_WS.01
+## 6.22 	GUI.EM_SM_BTN_WS.01
 ![](https://i.imgur.com/eVyCVlv.png) 
-## 6.28 	GUI.SM_DEL_BTN_WS.01
+## 6.23 	GUI.SM_DEL_BTN_WS.01
 ![](https://i.imgur.com/MJArW4V.png)
-## 6.29 	GUI.SM_DEL_BTN_WS.02
-![](https://i.imgur.com/OxU7GGA.png)
-## 6.30 	GUI.EM_TRS_BTN_WS.01
+## 6.24 	GUI.EM_TRS_BTN_WS.01
 ![](https://i.imgur.com/Ky7rc7g.png)
-## 6.31 	GUI.TRS_DEL_BTN_WS.01
+## 6.25 	GUI.TRS_DEL_BTN_WS.01
 ![](https://i.imgur.com/NL5H7rJ.png)
-
-
-## 6.33 	GUI.EM_WBM_BTN_WS.01
+## 6.26	GUI.EM_WBM_BTN_WS.01
 ![](https://i.imgur.com/Ni0XYkv.png)
-## 6.34 	GUI.A_BTN_WS.01
+## 6.27 	GUI.A_BTN_WS.01
 ![](https://i.imgur.com/Q7hSYrB.png)
-## 6.35 	GUI. T_BTN_WS.01
+## 6.28 	GUI. T_BTN_WS.01
 ![](https://i.imgur.com/oJtFS7m.png)
-## 6.36 	GUI.TP_ADD_BTN_WS.01
+## 6.29 	GUI.TP_ADD_BTN_WS.01
 ![](https://i.imgur.com/7bnTisL.png)
-## 6.37 	GUI.TP_ADD_BTN_WS.02
+## 6.30 	GUI.TP_ADD_BTN_WS.02
 ![](https://i.imgur.com/5mFHYE2.png)
-## 6.38 	GUI.TP_ADD_BTN_WS.03
+## 6.31 	GUI.TP_ADD_BTN_WS.03
 ![](https://i.imgur.com/m9cb3VS.png)
-## 6.39 	GUI.TP_ADD_BTN_WS.04
+## 6.32 	GUI.TP_ADD_BTN_WS.04
 ![](https://image.ibb.co/kLmJfo/60.png)
-## 6.40 	GUI.TP_RES_BTN_WS.01
+## 6.33 	GUI.TP_RES_BTN_WS.01
 ![](https://image.ibb.co/iQo9mT/61.png)
-## 6.41 	GUI. LG_BTN_WS.01
+## 6.34 	GUI. LG_BTN_WS.01
 ![](https://image.ibb.co/m0uh6T/62.png)
-## 6.42 	GUI. VD_BTN_WS.01
+## 6.35 	GUI. VD_BTN_WS.01
 ![](https://image.ibb.co/iomvRT/63.png)
-## 6.43 	GUI.VD_V_BTN_WS.01
+## 6.36 	GUI.VD_V_BTN_WS.01
 ![](https://image.ibb.co/eLHr0o/64.png)
-## 6.44 	GUI.AT_BTN_WS.01
+## 6.37 	GUI.AT_BTN_WS.01
 ![](https://image.ibb.co/iDJLt8/65.png)
-## 6.45 	GUI.AT_M_BTN_WS.01
+## 6.38 	GUI.AT_M_BTN_WS.01
 ![](https://image.ibb.co/f1AYD8/66.png)
-## 6.46 	GUI.LGN_BTN_MA.01
+## 6.39 	GUI.LGN_BTN_MA.01
 ![](https://image.ibb.co/k4eh6T/67.png)
-## 6.47 	GUI.EM_BTN_MA.01
+## 6.40 	GUI.EM_BTN_MA.01
 ![](https://image.ibb.co/iwSoD8/68.png)
-## 6.48 	GUI.EP_REP_BTN_MA.01
+## 6.41 	GUI.EP_REP_BTN_MA.01
 ![](https://image.ibb.co/neNoD8/69.png)
-## 6.49 	GUI.A_BTN_MA.01
+## 6.42 	GUI.A_BTN_MA.01
 ![](https://image.ibb.co/eKkQt8/70.png)
-## 6.50 	GUI.A_PA_BTN_MA.01
+## 6.43 	GUI.A_PA_BTN_MA.01
 ![](https://image.ibb.co/daSYfo/71.png)
-## 6.51 	GUI.PA_P_BTN_MA.01
+## 6.44 	GUI.PA_P_BTN_MA.01
 ![](https://image.ibb.co/j3WWY8/72.png)
-## 6.52 	GUI.A_EDT_BTN_MA.01
+## 6.45 	GUI.A_EDT_BTN_MA.01
 ![](https://image.ibb.co/kyaKLo/73.png)
-## 6.53 	GUI.EA_U_BTN_MA.01
+## 6.46 	GUI.EA_U_BTN_MA.01
 ![](https://image.ibb.co/bz0VRT/74.png)
-## 6.54 	GUI.EA_DEL_BTN_MA.01
+## 6.47 	GUI.EA_DEL_BTN_MA.01
 ![](https://image.ibb.co/hAEeLo/75.png)
-## 6.55 	GUI. T_BTN_MA.01
+## 6.48 	GUI. T_BTN_MA.01
 ![](https://image.ibb.co/kaAfRT/76.png)
-## 6.56 	GUI.TP_T_BTN_MA.01
+## 6.49 	GUI.TP_T_BTN_MA.01
 ![](https://image.ibb.co/mf6Ft8/77.png)
-## 6.57 	GUI.TP_W_BTN_MA.01
+## 6.50 	GUI.TP_W_BTN_MA.01
 ![](https://image.ibb.co/hTyTD8/78.png)
-## 6.58 	GUI.TP_TH_BTN_MA.01
+## 6.51 	GUI.TP_TH_BTN_MA.01
 ![](https://image.ibb.co/bN6LRT/79.png)
-## 6.59 	GUI.TP_F_BTN_MA.01
+## 6.52 	GUI.TP_F_BTN_MA.01
 ![](https://image.ibb.co/c1X5t8/80.png)
-## 6.60 	GUI.TP_ADD_BTN_MA.01
+## 6.53 	GUI.TP_ADD_BTN_MA.01
 ![](https://image.ibb.co/f2uDfo/81.png)
-## 6.61 	GUI.TP_ADD_BTN_MA.02
+## 6.54 	GUI.TP_ADD_BTN_MA.02
 ![](https://image.ibb.co/hjkKLo/82.png)
-## 6.62 	GUI.TP_ADD_BTN_MA.03
+## 6.55 	GUI.TP_ADD_BTN_MA.03
 ![](https://image.ibb.co/eACMY8/83.png)
-## 6.63 	GUI.TP_ADD_BTN_MA.04
+## 6.56 	GUI.TP_ADD_BTN_MA.04
 ![](https://image.ibb.co/kqU1Y8/84.png)
-## 6.64 	GUI. LG_BTN_MA.01
+## 6.57 	GUI. LG_BTN_MA.01
 ![](https://image.ibb.co/epSzLo/85.png)
-## 6.65 	MA.LGN.01
+## 6.58 	MA.LGN.01
 ![](https://image.ibb.co/d4vVRT/86.png)
-## 6.66 	MA.LGN.02
+## 6.59 	MA.LGN.02
 ![](https://image.ibb.co/mofat8/87.png)
-## 6.67 	MA.LGN.03
+## 6.60 	MA.LGN.03
 ![](https://image.ibb.co/iryjmT/88.png)
-## 6.68 	MA.LGN.04
+## 6.61 	MA.LGN.04
 ![](https://image.ibb.co/ibJ60o/89.png)	
-## 6.69 	MA.EM.01
+## 6.62 	MA.EM.01
 ![](https://image.ibb.co/ikZeLo/90.png)
-## 6.70 	MA.AN.01
+## 6.63 	MA.AN.01
 ![](https://image.ibb.co/gaAat8/91.png)
-## 6.71 	MA.AN.02
+## 6.64 	MA.AN.02
 ![](https://image.ibb.co/f8s5t8/92.png)
-## 6.72 	MA.TT.01
+## 6.65 	MA.TT.01
 ![](https://image.ibb.co/fVFfRT/93.png)
-## 6.73 	MA.TT.02
+## 6.66 	MA.TT.02
 ![](https://image.ibb.co/ib1yD8/94.png)
-## 6.74 	WS.LGN.01
+## 6.67 	WS.LGN.01
 ![](https://image.ibb.co/bRQ3fo/95.png)
-## 6.75 	WS.LGN 02
+## 6.68 	WS.LGN 02
 ![](https://image.ibb.co/ds4w0o/96.png)
-## 6.76 	WS.LGN.03
+## 6.69 	WS.LGN.03
  ![](https://image.ibb.co/mVpkt8/97.png)
-## 6.77 	WS.LGN.04
+## 6.70 	WS.LGN.04
 ![](https://image.ibb.co/m7R9Lo/98.png)	
-## 6.78 	WS.EM.01
+## 6.71	WS.EM.01
 ![](https://image.ibb.co/hmsifo/99.png)
-## 6.79 	WS.AN.01
+## 6.72 	WS.AN.01
 ![](https://image.ibb.co/m94qRT/100.png)
-## 6.80 	WS.AN.02
+## 6.73 	WS.AN.02
 ![](https://image.ibb.co/jrxoD8/101.png)
-## 6.81 	WS.TT.01
+## 6.74 	WS.TT.01
 ![](https://image.ibb.co/cZdvt8/102.png)
-## 6.82 	WS.TT.02
+## 6.75 	WS.TT.02
 ![](https://image.ibb.co/bQxYfo/103.png)
-## 6.83 	WS.AT.01
+## 6.76 	WS.AT.01
 ![](https://image.ibb.co/n0rb0o/104.png)
-## 6.84 	WS.VD.01
+## 6.77 	WS.VD.01
 ![](https://image.ibb.co/diWyD8/105.png)
-## 6.85 	CNC.DB.01
+## 6.78 	CNC.DB.01
 ![](https://image.ibb.co/ntuw0o/106.png)
-
-
-## 6.87 	CNC.WSVR.01
+## 6.79 	CNC.WSVR.01
 ![](https://image.ibb.co/f5UULo/108.png)
-
-
-## 6.89 	EQ.MS.01
+## 6.80 	EQ.MS.01
 ![](https://image.ibb.co/cmVfRT/110.png)
-
-## 6.91 	EQ.MS.02
+## 6.81	EQ.MS.02
 ![](https://i.imgur.com/cVtwJWk.png)
-
-## 6.93 	EQ.CMR.01
+## 6.82 	EQ.CMR.01
 ![](https://image.ibb.co/juypLo/114.png)
