@@ -95,7 +95,7 @@ Utku KILAVUZ c1411031@student.cankaya.edu.tr
 6.29	[GUI.SM_DEL_BTN_WS.02](#61-gui-.-r-_-btn-.-01)   
 6.30	[GUI.EM_TRS_BTN_WS.01](#61-gui-.-r-_-btn-.-01)   
 6.31	[GUI.TRS_DEL_BTN_WS.01](#61-gui-.-r-_-btn-.-01)   
-6.32	[GUI.TRS_DEL_BTN_WS.02](#61-gui-.-r-_-btn-.-01)   
+
 6.33	[GUI.EM_WBM_BTN_WS.01](#61-gui-.-r-_-btn-.-01)   
 6.34	[GUI.A_BTN_WS.01](#61-gui-.-r-_-btn-.-01)   
 6.35	[GUI. T_BTN_WS.01](#61-gui-.-r-_-btn-.-01)   
@@ -149,15 +149,15 @@ Utku KILAVUZ c1411031@student.cankaya.edu.tr
 6.83	[WS.AT.01](#61-gui-.-r-_-btn-.-01)   
 6.84	[WS.VD.01](#61-gui-.-r-_-btn-.-01)   
 6.85	[CNC.DB.01](#61-gui-.-r-_-btn-.-01)   
-6.86	[CNC.DB.02](#61-gui-.-r-_-btn-.-01)   
+
 6.87	[CNC.WSVR.01](#61-gui-.-r-_-btn-.-01)   
-6.88	[CNC.WSVR.02](#61-gui-.-r-_-btn-.-01)   
+ 
 6.89	[EQ.MS.01](#61-gui-.-r-_-btn-.-01)   
-6.90	[EQ.MS.02](#61-gui-.-r-_-btn-.-01)   
+
 6.91	[EQ.MS.03](#61-gui-.-r-_-btn-.-01)   
-6.92	[EQ.MS.04](#61-gui-.-r-_-btn-.-01)   
+
 6.93	[EQ.CMR.01](#61-gui-.-r-_-btn-.-01)   
-6.94	[EQ.CMR.02](#61-gui-.-r-_-btn-.-01)   
+ 
 
 # 1.	INTRODUCTION
 ## 1.1 	Version Control
@@ -448,8 +448,8 @@ When someone chooses to send an email to the teacher, the camera will take the p
 ![](https://i.imgur.com/Ky7rc7g.png)
 ## 6.31 	GUI.TRS_DEL_BTN_WS.01
 ![](https://i.imgur.com/NL5H7rJ.png)
-## 6.32 	GUI.TRS_DEL_BTN_WS.02
-![](https://i.imgur.com/AWk51d6.png)
+
+
 ## 6.33 	GUI.EM_WBM_BTN_WS.01
 ![](https://i.imgur.com/Ni0XYkv.png)
 ## 6.34 	GUI.A_BTN_WS.01
@@ -556,21 +556,17 @@ When someone chooses to send an email to the teacher, the camera will take the p
 ![](https://image.ibb.co/diWyD8/105.png)
 ## 6.85 	CNC.DB.01
 ![](https://image.ibb.co/ntuw0o/106.png)
-## 6.86 	CNC.DB.02
-![](https://image.ibb.co/jgm9Lo/107.png)
+
+
 ## 6.87 	CNC.WSVR.01
 ![](https://image.ibb.co/f5UULo/108.png)
-## 6.88 	CNC.WSVR.02
-![](https://image.ibb.co/kzTOfo/109.png)
+
+
 ## 6.89 	EQ.MS.01
 ![](https://image.ibb.co/cmVfRT/110.png)
-## 6.90 	EQ.MS.02
-![](https://image.ibb.co/eyRLRT/111.png)
-## 6.91 	EQ.MS.03
-![](https://image.ibb.co/gvx5t8/112.png)
-## 6.92 	EQ.MS.04
-![](https://image.ibb.co/mgD0RT/113.png)
+
+## 6.91 	EQ.MS.02
+![](https://i.imgur.com/cVtwJWk.png)
+
 ## 6.93 	EQ.CMR.01
 ![](https://image.ibb.co/juypLo/114.png)
-## 6.94 	EQ.CMR.02
-![](https://image.ibb.co/mMLQt8/115.png)
