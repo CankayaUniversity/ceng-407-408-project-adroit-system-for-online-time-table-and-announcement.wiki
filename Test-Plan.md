@@ -85,15 +85,10 @@ Utku KILAVUZ c1411031@student.cankaya.edu.tr
 6.19	[GUI.IP_SND_BTN_WS.03](#61-gui-.-r-_-btn-.-01)   
 6.20	[GUI.IP_EXT_BTN_WS.01](#61-gui-.-r-_-btn-.-01)   
 6.21	[GUI.IP_DEL_BTN_WS.01](#61-gui-.-r-_-btn-.-01)   
-
-
 6.22	[GUI.EM_SM_BTN_WS.01](#61-gui-.-r-_-btn-.-01)   
 6.23	[GUI.SM_DEL_BTN_WS.01](#61-gui-.-r-_-btn-.-01)   
-
-
 6.24	[GUI.EM_TRS_BTN_WS.01](#61-gui-.-r-_-btn-.-01)   
 6.25	[GUI.TRS_DEL_BTN_WS.01](#61-gui-.-r-_-btn-.-01)   
-
 6.26	[GUI.EM_WBM_BTN_WS.01](#61-gui-.-r-_-btn-.-01)   
 6.27	[GUI.A_BTN_WS.01](#61-gui-.-r-_-btn-.-01)   
 6.28	[GUI. T_BTN_WS.01](#61-gui-.-r-_-btn-.-01)   
