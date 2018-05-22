@@ -309,21 +309,21 @@ Teachers can logout from the system by clicking logout button.
 
 ### 5.1.2 Test Cases
 
-![](https://imgur.com/a/WcD0Zqt)
-![](https://i.imgur.com/2EmgN72.png)
-![](https://i.imgur.com/uHxuMrB.png)
-![](https://i.imgur.com/fxC2XKr.png)
-![](https://i.imgur.com/xoT9DBh.png)
-![](https://i.imgur.com/ZARPM8d.png)
-![](https://i.imgur.com/1556WjM.png)
-![](https://i.imgur.com/CSS6UqX.png)
-![](https://i.imgur.com/o2HPVb9.png)
-![](https://i.imgur.com/zcwKWrD.png)
-![](https://i.imgur.com/NZsM4Vo.png)
-![](https://i.imgur.com/IIgavqF.png)
-![](https://i.imgur.com/vdxkYE8.png)
-![](https://i.imgur.com/HK1TsWA.png)
-![](https://i.imgur.com/eeVG8jp.png)
+![](https://i.imgur.com/Mh8YB71.png)
+![](https://i.imgur.com/9qH00h8.png)
+![](https://i.imgur.com/C5Kmjmn.png)
+![](https://i.imgur.com/DctVYwO.png)
+![](https://i.imgur.com/ksgXqix.png)
+![](https://i.imgur.com/TQNA0me.png)
+![](https://i.imgur.com/II128R7.png)
+![](https://i.imgur.com/1D0lVWz.png)
+![](https://i.imgur.com/dkLtFrY.png)
+![](https://i.imgur.com/HqDfR7I.png)
+![](https://i.imgur.com/98Q9PJF.png)
+![](https://i.imgur.com/SDoK6GD.png)
+![](https://i.imgur.com/oQsuLZM.png)
+![](https://i.imgur.com/ySOumIz.png)
+![](https://i.imgur.com/aqCRZep.png)
 
 
 ## 5.2 	Mobile Application (MA) 
@@ -338,8 +338,8 @@ Teachers can see all the announcements publish before and publish a new one.
 Teachers can see their current time table and make changes on it.
 ### 5.2.2 Test Cases
 
-![](https://i.imgur.com/8Zom5CN.png)
-![](https://i.imgur.com/6xaU57n.png)
+![](https://i.imgur.com/8yNJEnP.png)
+![](https://i.imgur.com/0RfECt8.png)
 
 ## 5.3 	Website (WS)
 ### 5.3.1 Sub Features to be Tested
@@ -358,8 +358,8 @@ Admins can verify a newly registered device.
 
 ### 5.3.2 Test Cases
 
-![](https://i.imgur.com/RqhjcGp.png)
-![](https://i.imgur.com/Mmp4Efh.png)
+![](https://i.imgur.com/690VNJ8.png)
+![](https://i.imgur.com/tgYBMQS.png)
 
 ## 5.4 	Connection (CNC)
 ### 5.4.1 Sub Features to be Tested
@@ -377,7 +377,8 @@ The device will get into sleep mode when there is no one in front of it and it w
 #### 5.5.1.2	Camera (EQ.CMR)
 When someone chooses to send an email to the teacher, the camera will take the picture of him/her.
 
-![](https://i.imgur.com/dqNapba.png)
+![](https://i.imgur.com/MMsh4nU.png)
+![](https://i.imgur.com/tr6bwIi.png)
 # 6.	DETAIL TEST CASES
 ## 6.1 	GUI.R_BTN.01
 ![](https://image.ibb.co/fyWU2x/13.png)
