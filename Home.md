@@ -13,7 +13,7 @@
                                  c1411031@student.cankaya.edu.tr 
 
 
-* [Project Website](https://onlinetimetableandannouncement.wordpress.com/)
+* [Project Website](http://cankayaweb.com/Homepage.aspx)
 * [Literature Review](https://github.com/CankayaUniversity/ceng-407-408-project-adroit-system-for-online-time-table-and-announcement/wiki/Literature-Review)
 * [Software Requirements Specification](https://github.com/CankayaUniversity/ceng-407-408-project-adroit-system-for-online-time-table-and-announcement/wiki/Software-Requirements-Specification)
 * [Software Design Document](https://github.com/CankayaUniversity/ceng-407-408-project-adroit-system-for-online-time-table-and-announcement/wiki/Software-Design-Document)
