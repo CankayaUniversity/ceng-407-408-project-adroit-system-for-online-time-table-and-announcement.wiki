@@ -1,6 +1,12 @@
 # User Manual      
+# **Table Of Contents**
 
-## Overview
+1.[Overview](#1-Overview)
+2.[How to Use](#2-how-to-use)
+2.1.[Website](#2.1-website)
+2.2.[Touchscreen](#2.2-touchscreen)
+2.3.[Mobile Application](#2.3-mobile-application)
+# 1. Overview
 
 Adroit System for Online Time Table and Announcement is a real-time communication and an informative project that aims to replace the current paper-based announcement and time table methods. Another objective is to ease the communication between the teachers and students by using real-time communication. There will be different interfaces for students and teachers.
  
@@ -9,8 +15,8 @@ On students’ side, they will only be able to interact with the touchscreen. Th
 On teachers’ side, by using the Wi-Fi connection between Raspberry Pi and their PC or mobile application, they will be able to make changes to their time table such as adding meetings, office hours, rendezvous for meeting students, publishing new announcements. To be able to do all these actions, teachers must login to their pre-determined accounts. These accounts will be created to prevent students using those abilities.
 
 On admins’ side, by using the website, they will be able to add a teacher to the database and to verify the device.
-
-## Website
+# 2. How to Use
+## 2.1 Website
 The website has been implemented for the use of teachers and admins. According to user type, the pages they use will change. First of all, all users have to login to the system by entering email and password for performing various actions by clicking login button (Figure 1). If user clicks on the remember me box, the user name will be automatically written on the next login. 
 ![Figure 1: Website- Login](https://i.imgur.com/sivIslN.png)   
 _Figure 1: Website-Login_   
@@ -65,7 +71,7 @@ You can go to add a teacher page by clicking add a teacher button. This is the A
 ![Figure 13: Website-AddTeacher](https://i.imgur.com/iRlVofA.png)
 _Figure 13: Website-AddTeacher_   
 
-## Touchscreen
+## 2.2 Touchscreen
 The website has been implemented for the use of students. If you are a student, you can use touchscreen to communicate with the teacher. You can navigate between the pages by using right arrow button and left arrow button. Timetable of the teacher displays to you on the main page of the touchscreen (Figure 14). If you click the right arrow button, you go to Email page. On the other hand, if you click the left arrow button, you go to Announcement page.
 
 ![Figure 14: Touchscreen- Timetable](https://i.imgur.com/YdWOEBV.png)    
@@ -80,10 +86,7 @@ Announcements published by the teacher displays to you on announcement page (Fig
 ![Figure 16: Touchscreen- Announcement](https://i.imgur.com/0jy9MXS.png)    
 _Figure 16: Touchscreen- Announcement_   
 
-
-
-
-## Mobile Application
+## 2.3 Mobile Application
 The mobile application has been implemented for the use of teacher. If you are a teacher, you can use mobile application to communicate with the students. You have to login to the system by entering email and password for performing various actions by clicking login button (Figure 17).  
   
 ![LoginPageMobile](https://image.ibb.co/hbadwT/mobile1_1.png)  
