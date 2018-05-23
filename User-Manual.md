@@ -2,10 +2,15 @@
 # **Table Of Contents**
 
 1.[Overview](#1-Overview)   
+
 2.[How to Use](#2-how-to-use)   
+
 2.1.[Website](#2.1-website)    
+
 2.2.[Touchscreen](#2.2-touchscreen)    
-2.3.[Mobile Application](#2.3-mobile-application)    
+
+2.3.[Mobile Application](#2.3-mobile-application)  
+  
 # 1. Overview
 
 Adroit System for Online Time Table and Announcement is a real-time communication and an informative project that aims to replace the current paper-based announcement and time table methods. Another objective is to ease the communication between the teachers and students by using real-time communication. There will be different interfaces for students and teachers.
@@ -18,42 +23,69 @@ On admins’ side, by using the website, they will be able to add a teacher to t
 # 2. How to Use
 ## 2.1 Website
 The website has been implemented for the use of teachers and admins. According to user type, the pages they use will change. First of all, all users have to login to the system by entering email and password for performing various actions by clicking login button (Figure 1). If user clicks on the remember me box, the user name will be automatically written on the next login. 
+
+
 ![Figure 1: Website- Login](https://i.imgur.com/sivIslN.png)   
 _Figure 1: Website-Login_   
+
+
 If you are a teacher, you will see and use this homepage (Figure 2). There are four buttons; timetable button, announcements button, email button and logout button. You can go to timetable page by clicking timetable button. You can go to announcement page by clicking announcement button. You can go to emails page by clicking the email button. You can logout from the system by clicking logout button.
 
 ![Figure 2: Website-TeacherHomepage ](https://i.imgur.com/6TrxkzO.png)   
 _Figure 2: Website-TeacherHomepage_     
+
+
 This page is the Timetable Page (Figure 3). You can add extra hours into your timetable by selecting day, hour and content. Also, you can delete all the added extra hours in Timetable page. By clicking homepage button, you come back to Teacher Homepage (Figure 2).   
+
 
 ![Figure 3: Website-Timetable ](https://i.imgur.com/IFYNq42.png)
 _Figure 3: Website-Timetable_   
+
+
 This page is the Announcement Page (Figure 4). You can see all the published announcements with their published date by clicking the all announcements button. If the ‘Last Day’ warning it appears for any announcement, it is the last day for this announcement before it expires.  
  
+
 ![Figure 4: Website- Announcement](https://i.imgur.com/O5pOVog.png)
 _Figure 4: Website-Announcement_   
+
+
 You can go to edit announcements page by clicking the edit announcement button. This page is the Edit Announcements Page (Figure 5). You can select any announcement to perform actions by clicking the select button appearing on the gridview. After clicking the select button, you can update your announcement content via textboxes and by clicking the update announcements button. After clicking the select button, you can choose not to perform any action by clicking the exit button appearing on the gridview. You can remove an announcement by clicking the remove button appearing on the gridview.   
+
 
 ![Figure 5: Website- EditAnnouncement](https://i.imgur.com/3fGzeA9.png)
 _Figure 5: Website-EditAnnouncement_   
+
+
 You can go to publish announcements page by clicking the new announcement button. This page is the New Announcement Page (Figure 6). You can publish a new announcement after filling the content textbox, selecting an expire date and clicking the publish button.   
+
 
 ![Figure 6: Website- NewAnnouncement](https://i.imgur.com/HVQdayM.png)
 _Figure 6: Website-NewAnnouncement_   
 
+
 You can go to emails page by clicking the email button. You can see the received emails by clicking the inbox button on the email page. This is the Inbox Page (Figure 7).  You can select any emails to perform actions by clicking the select button appearing on the gridview. You can go to Çankaya University Webmail service by clicking the webmail button.   
+
 
 ![Figure 7: Website- Email](https://i.imgur.com/t58X9o5.png)
 _Figure 7: Website-Email_   
+
+
 After clicking on the select button, you can reply an email by clicking the reply button appearing on the gridview. After clicking the reply button, you can send replies to the students by writing an email content and clicking the send button. After clicking the select button, you can choose not to perform any action by clicking the exit button appearing on the gridview. After selecting emails by clicking on the checkboxes, you can delete the selected emails by clicking the delete button. (Figure 8)   
+
 
 ![Figure 8: Website- ReplyEmail](https://i.imgur.com/AbRPipJ.png)
 _Figure 8: Website-ReplyEmail_   
+
+
 You can see the emails sent to the students by clicking the sent mail button. This is the Sent Mail Page (Figure 9). After selecting emails by clicking on the checkboxes, you can delete the selected emails by clicking the delete button.   
+
 
 ![Figure 9: Website- SentEmail](https://i.imgur.com/mSk1oSw.png)
 _Figure 9: Website-SentEmail_   
+
+
 You can see the deleted emails by clicking the trash button. This is the Trash Page (Figure 10). After selecting emails by clicking on the checkboxes, you can delete the selected emails permanently by clicking the delete button.   
+
 
 ![Figure 10: Website- TrashEmail](https://i.imgur.com/dkERk0X.png)
 _Figure 10: Website-TrashEmail_   
