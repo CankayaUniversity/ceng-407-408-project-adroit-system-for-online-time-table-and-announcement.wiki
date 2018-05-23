@@ -196,7 +196,8 @@ Figure 2 shows how the interaction between the touchscreen and students occurs a
 
 ## 2.3 Work Load Table
 ![workloadtable](https://i.imgur.com/3yLvY7E.png)   
-_Figure 3:_ Gantt Chart of Work Plan  
+_Figure 3:_ Gantt Chart of Work Plan   
+Gantt Chart in Figure 3 represents whole development plan of the project. 
 
 # 3. USE CASE REALIZATIONS
 
