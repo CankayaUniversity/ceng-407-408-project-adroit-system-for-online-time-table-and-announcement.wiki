@@ -38,6 +38,8 @@ Utku KILAVUZ c1411031@student.cankaya.edu.tr
 
 2.3.	[Activity Diagram](#23-activity-diagram)
 
+2.4.    [Work Load Table](#24-work-load-table)
+
 3.[Use Case Realization](#3-use-case-realization)
 
 3.1.	[Brief Description of Block Diagram](#31-brief-description-of-block-diagram)
@@ -58,32 +60,33 @@ Utku KILAVUZ c1411031@student.cankaya.edu.tr
 
 * Figure 1: Class Diagram of the Project
 * Figure 2: Activity Diagram of Touchscreen Usage
-* Figure 3: Block Diagram of Project Components
-* Figure 4: Main Page with Timetable Panel
-* Figure 5: E-Mail Screen and Panel
-* Figure 6: Announcements Screen and Panel
-* Figure 7: Login Page in Websitw
-* Figure 8: Teacher Home Page
-* Figure 9: Timetable Page
-* Figure 10: Announcements Page
-* Figure 11: Edit Announcements Page
-* Figure 12: New Announcement Page
-* Figure 13: Inbox Page
-* Figure 14: Reply Page
-* Figure 15: Sent Mail Page
-* Figure 16: Trash Page
-* Figure 17: Admin Home Page
-* Figure 18: Verify the Device Page
-* Figure 19: Add a Teacher Page
-* Figure 20: Login Page in Mobile Application
-* Figure 21: Teacher Home Page
-* Figure 22: Timetable Page
-* Figure 23: Announcement Home Page
-* Figure 24: Publish Announcement Page
-* Figure 25: Edit Announcement Page
-* Figure 26: Email Page
-* Figure 27: Email-Reply Page
- 
+* Figure 3: Gantt Chart of Work Plan   
+* Figure 4: Block Diagram of Project Components
+* Figure 5: Main Page with Timetable Panel
+* Figure 6: E-Mail Screen and Panel
+* Figure 7: Announcements Screen and Panel
+* Figure 8: Login Page in Websitw
+* Figure 9: Teacher Home Page
+* Figure 10: Timetable Page
+* Figure 11: Announcements Page
+* Figure 12: Edit Announcements Page
+* Figure 13: New Announcement Page
+* Figure 14: Inbox Page
+* Figure 15: Reply Page
+* Figure 16: Sent Mail Page
+* Figure 17: Trash Page
+* Figure 18: Admin Home Page
+* Figure 19: Verify the Device Page
+* Figure 20: Add a Teacher Page
+* Figure 21: Login Page in Mobile Application
+* Figure 22: Teacher Home Page
+* Figure 23: Timetable Page
+* Figure 24: Announcement Home Page
+* Figure 25: Publish Announcement Page
+* Figure 26: Edit Announcement Page
+* Figure 27: Email Page
+* Figure 28: Email-Reply Page
+
 # 1.	INTRODUCTION
 ## 1.1	Purpose
 
@@ -191,16 +194,20 @@ _Figure 2:_ Activity Diagram of Touchscreen Usage
 
 Figure 2 shows how the interaction between the touchscreen and students occurs as an activity diagram. The student shall click on right or left arrow button on the screen or none of them. If he/she chooses not to click anything, the timetable stays on the screen. If the student presses the right arrow button, e-mail page appears on the screen. If he/she presses the right arrow button while on the e-mail page, the touchscreen returns to the main page. If the left arrow is pressed, the page goes to the announcements screen.
 
+## 2.3 Work Load Table
+![workloadtable](https://i.imgur.com/3yLvY7E.png)   
+_Figure 3:_ Gantt Chart of Work Plan  
+
 # 3. USE CASE REALIZATIONS
 
 **Adroit System for Online Time Table and Announcement Project**
 
 ![block](https://image.ibb.co/gKPMGT/Project_Components.jpg)   
 
-_Figure 3:_ Block Diagram of Project Components 
+_Figure 4:_ Block Diagram of Project Components 
 
 ## 3.1 Brief Description of Block Diagram
-Components of the Adroit System for Online Timetable and Announcements Project are shown in the Figure 3. All designed systems of the project are displayed in the block diagram in this figure. There are three main components of the system which have their own sub- systems.
+Components of the Adroit System for Online Timetable and Announcements Project are shown in the Figure 4. All designed systems of the project are displayed in the block diagram in this figure. There are three main components of the system which have their own sub- systems.
 
 ### 3.1.1 GUI Design
 
@@ -218,137 +225,137 @@ Database design is responsible for the data that will be read, written and kept 
 # 4. Human Interface Design
 ## 4.1. Overview of User Interface
 
-For an effective interaction between the users and the system, a user interface is crucial. Our project consists of three different user interface designs. Touchscreen, Website and Mobile Application. These three divides into sub-parts in themselves. Timetable Panel is placed on the main page which show the students the teacher’s timetable and schedule (Figure 4). 
+For an effective interaction between the users and the system, a user interface is crucial. Our project consists of three different user interface designs. Touchscreen, Website and Mobile Application. These three divides into sub-parts in themselves. Timetable Panel is placed on the main page which show the students the teacher’s timetable and schedule (Figure 5). 
 
 ![main](https://image.ibb.co/gUkTwT/touch1.png)   
-_Figure 4:_ Main Page with Timetable Panel
+_Figure 5:_ Main Page with Timetable Panel
 
-When the right arrow button is pressed, e-mail page is opened and e-mail panel appears on the screen (Figure 5). Student can select a message template and send it to the teacher after entering his/her e-mail address. 
+When the right arrow button is pressed, e-mail page is opened and e-mail panel appears on the screen (Figure 6). Student can select a message template and send it to the teacher after entering his/her e-mail address. 
 
 ![email](https://image.ibb.co/btVBGT/touch2.png)   
-_Figure 5:_ E-Mail Screen and Panel  
+_Figure 6:_ E-Mail Screen and Panel  
 
-If the right arrow is pressed again in this page, announcement page is opened and both announcements panels appear on the screen (Figure 6). Student can check published announcements. Moreover, if the left arrow button is pressed while the system is on the main page, announcements page is opened. If again the left arrow is pressed on the announcements page, e-mail page is opened.
+If the right arrow is pressed again in this page, announcement page is opened and both announcements panels appear on the screen (Figure 7). Student can check published announcements. Moreover, if the left arrow button is pressed while the system is on the main page, announcements page is opened. If again the left arrow is pressed on the announcements page, e-mail page is opened.
 
 ![announcement](https://image.ibb.co/khuMGT/touch3.png)   
-_Figure 6:_ Announcements Screen and Panel  
+_Figure 7:_ Announcements Screen and Panel  
 
 In the website, Teacher Pages include specific designs for teachers to login, check, publish and edit announcements, check the received e-mails and reply them, edit his/her timetable and logout. Admin Pages include specific designs for admins to login, add a teacher to the database and verify a newly registered device.
 
-![Figure 7: Login Page in Website](https://preview.ibb.co/kfsGko/weblog.png)   
-_Figure 7:_ Login Page in Website
+![Figure 8: Login Page in Website](https://preview.ibb.co/kfsGko/weblog.png)   
+_Figure 8:_ Login Page in Website
 
-All users have to login to the system by entering email and password for performing various actions by clicking login button (Figure 7). If user clicks on the remember me box, the user name will be automatically written on the next login. 
+All users have to login to the system by entering email and password for performing various actions by clicking login button (Figure 8). If user clicks on the remember me box, the user name will be automatically written on the next login. 
 
 ![figure8](https://image.ibb.co/e4xDy8/webthom.png)   
-_Figure 8:_ Teacher Home Page
+_Figure 9:_ Teacher Home Page
 
-There are four buttons on the teacher home page (Figure 8). You can go to timetable page by clicking timetable button. You can go to announcement page by clicking announcement button. You can go to emails page by clicking the email button. You can logout from the system by clicking logout button.
+There are four buttons on the teacher home page (Figure 9). You can go to timetable page by clicking timetable button. You can go to announcement page by clicking announcement button. You can go to emails page by clicking the email button. You can logout from the system by clicking logout button.
 
 ![figure9](https://image.ibb.co/dO0oWT/webtimet.png)      
-_Figure 9:_ Timetable Page
+_Figure 10:_ Timetable Page
 
 This page is the Timetable Page (Figure 9). You can add extra hours into your timetable by selecting day, hour and content. Also, you can delete all the added extra hours in Timetable page. 
 
-![figure10](https://preview.ibb.co/e2a5BT/webann.png)    
-_Figure 10:_ Announcements Page
+![figure11](https://preview.ibb.co/e2a5BT/webann.png)    
+_Figure 11:_ Announcements Page
 
-This page is the Announcement Page (Figure 10). You can see all the published announcements with their published date by clicking the all announcements button. If the ‘Last Day’ warning it appears for any announcement, it is the last day for this announcement before it expires.
+This page is the Announcement Page (Figure 11). You can see all the published announcements with their published date by clicking the all announcements button. If the ‘Last Day’ warning it appears for any announcement, it is the last day for this announcement before it expires.
 
-![figure11](https://preview.ibb.co/dj7P5o/webupann.png)       
-_Figure 11:_ Edit Announcements Page
+![figure12](https://preview.ibb.co/dj7P5o/webupann.png)       
+_Figure 12:_ Edit Announcements Page
 
-This page is the Edit Announcements Page (Figure 11). You can select any announcement to perform actions by clicking the select button appearing on the gridview. After clicking the select button, you can update your announcement content via textboxes and by clicking the update announcements button. After clicking the select button, you can choose not to perform any action by clicking the exit button appearing on the gridview. You can remove an announcement by clicking the remove button appearing on the gridview.
+This page is the Edit Announcements Page (Figure 12). You can select any announcement to perform actions by clicking the select button appearing on the gridview. After clicking the select button, you can update your announcement content via textboxes and by clicking the update announcements button. After clicking the select button, you can choose not to perform any action by clicking the exit button appearing on the gridview. You can remove an announcement by clicking the remove button appearing on the gridview.
 
-![figure12](https://image.ibb.co/mMG6J8/webnewann.png)       
-_Figure 12:_ New Announcement Page
+![figure13](https://image.ibb.co/mMG6J8/webnewann.png)       
+_Figure 13:_ New Announcement Page
 
-This page is the New Announcement Page (Figure 12). You can publish a new announcement after filling the content textbox, selecting an expiry date and clicking the publish button.
+This page is the New Announcement Page (Figure 13). You can publish a new announcement after filling the content textbox, selecting an expiry date and clicking the publish button.
 
-![figure13](https://preview.ibb.co/iuVcQo/webemail.png)      
-_Figure 13:_ Inbox Page
+![figure14](https://preview.ibb.co/iuVcQo/webemail.png)      
+_Figure 14:_ Inbox Page
 
-This is the Inbox Page (Figure 13). You can select any emails to perform actions by clicking the select button appearing on the gridview. You can go to Çankaya University Webmail service by clicking the webmail button.
+This is the Inbox Page (Figure 14)You can select any emails to perform actions by clicking the select button appearing on the gridview. You can go to Çankaya University Webmail service by clicking the webmail button.
 
-![figure14](https://preview.ibb.co/nC0fBT/webemailreply.png)     
-_Figure 14:_ Reply Page
+![figure15](https://preview.ibb.co/nC0fBT/webemailreply.png)     
+_Figure 15:_ Reply Page
 
-After clicking on the select button, you can reply an email by clicking the reply button appearing on the gridview. After clicking the reply button, you can send replies to the students by writing an email content and clicking the send button. After clicking the select button, you can choose not to perform any action by clicking the exit button appearing on the gridview. After selecting emails by clicking on the checkboxes, you can delete the selected emails by clicking the delete button (Figure 14).
+After clicking on the select button, you can reply an email by clicking the reply button appearing on the gridview. After clicking the reply button, you can send replies to the students by writing an email content and clicking the send button. After clicking the select button, you can choose not to perform any action by clicking the exit button appearing on the gridview. After selecting emails by clicking on the checkboxes, you can delete the selected emails by clicking the delete button (Figure 15).
 
-![figure15](https://preview.ibb.co/nO7Gko/websent.png)      
-_Figure 15:_ Sent Mail Page
+![figure16](https://preview.ibb.co/nO7Gko/websent.png)      
+_Figure 16:_ Sent Mail Page
 
-This is the Sent Mail Page (Figure 15). After selecting emails by clicking on the checkboxes, you can delete the selected emails by clicking the delete button.
+This is the Sent Mail Page (Figure 16). After selecting emails by clicking on the checkboxes, you can delete the selected emails by clicking the delete button.
 
-![figure16](https://preview.ibb.co/hOkad8/webtrash.png)        
-_Figure 16:_ Trash Page
+![figure17](https://preview.ibb.co/hOkad8/webtrash.png)        
+_Figure 17:_ Trash Page
 
-This is the Trash Page (Figure 16). After selecting emails by clicking on the checkboxes, you can delete the selected emails permanently by clicking the delete button.
+This is the Trash Page (Figure 17). After selecting emails by clicking on the checkboxes, you can delete the selected emails permanently by clicking the delete button.
 
-![figure17](https://preview.ibb.co/niLmko/webadmin.png)        
-_Figure 17:_ Admin Home Page
+![figure18](https://preview.ibb.co/niLmko/webadmin.png)        
+_Figure 18:_ Admin Home Page
 
-This is the admin homepage (Figure 17). There are three buttons; Verify the Device button, Add a Teacher button and Logout button. You can go to Verify the Device page by clicking Verify the Device button. You can go to Add a Teacher page by clicking Add a Teacher button.
+This is the admin homepage (Figure 18). There are three buttons; Verify the Device button, Add a Teacher button and Logout button. You can go to Verify the Device page by clicking Verify the Device button. You can go to Add a Teacher page by clicking Add a Teacher button.
 
-![figure18](https://image.ibb.co/eazJy8/webverify.png)        
-_Figure 18:_ Verify Device Page
+![figure19](https://image.ibb.co/eazJy8/webverify.png)        
+_Figure 19:_ Verify Device Page
 
-This is the Verify the Device Page (Figure 18). Device Id automatically comes up. You cannot change the Device Id. You can write new code for the device.
+This is the Verify the Device Page (Figure 19). Device Id automatically comes up. You cannot change the Device Id. You can write new code for the device.
 
-![figure19](https://preview.ibb.co/frm3WT/webadd.png)       
-_Figure 19:_ Add a Teacher Page
+![figure20](https://preview.ibb.co/frm3WT/webadd.png)       
+_Figure 20:_ Add a Teacher Page
 
-This is the Add a Teacher Page (Figure 19). You can select a teacher and a device that are available. After these selections, by clicking the match button, you can match them.
+This is the Add a Teacher Page (Figure 20). You can select a teacher and a device that are available. After these selections, by clicking the match button, you can match them.
 
 In the Mobile Application, Teacher Pages include specific designs for teachers to login, check, publish and edit announcements, check the received e-mails and reply them, edit his/her timetable and logout.
 
-![figure20](https://image.ibb.co/hmR6J8/mobile1_1.png)
+![figure21](https://image.ibb.co/hmR6J8/mobile1_1.png)
 
-_Figure 20:_ Login Page on Mobile Application
+_Figure 21:_ Login Page on Mobile Application
 
-You have to login to the system by entering email and password for performing various actions by clicking login button (Figure 20).
+You have to login to the system by entering email and password for performing various actions by clicking login button (Figure 21).
 
-![figure21](https://image.ibb.co/dH6Uo8/mobile2_1.png)
+![figure22](https://image.ibb.co/dH6Uo8/mobile2_1.png)
 
-_Figure 21:_ Teacher Home Page
+_Figure 22:_ Teacher Home Page
 
-There are four buttons; timetable button, announcements button, email button and logout button. You can go to timetable page by clicking timetable button. You can go to announcement page by clicking announcement button. You can go to emails page by clicking the email button. You can logout from the system by clicking logout button (Figure 21).
+There are four buttons; timetable button, announcements button, email button and logout button. You can go to timetable page by clicking timetable button. You can go to announcement page by clicking announcement button. You can go to emails page by clicking the email button. You can logout from the system by clicking logout button (Figure 22).
 
-![figure22](https://image.ibb.co/jOh8gT/mobile3_1.png)
+![figure23](https://image.ibb.co/jOh8gT/mobile3_1.png)
 
-_Figure 22:_ Timetable Page
+_Figure 23: Timetable Page
 
-This page is the Timetable Page (Figure 22). You can add extra hours into your timetable by selecting day, hour and content. Also, you can delete all the edit extra hours in Timetable page. You can see your timetable for Tuesday by clicking the Tuesday button. You can see your timetable for Wednesday by clicking the Wednesday button. You can see your timetable for Thursday by clicking the Thursday button. You can see your timetable for Friday by clicking the Friday button.
+This page is the Timetable Page (Figure 23). You can add extra hours into your timetable by selecting day, hour and content. Also, you can delete all the edit extra hours in Timetable page. You can see your timetable for Tuesday by clicking the Tuesday button. You can see your timetable for Wednesday by clicking the Wednesday button. You can see your timetable for Thursday by clicking the Thursday button. You can see your timetable for Friday by clicking the Friday button.
 
-![figure23](https://image.ibb.co/jsrjMT/mobile4_1.png)
+![figure24](https://image.ibb.co/jsrjMT/mobile4_1.png)
 
 _Figure 23:_ Announcement Home Page
 
-This is the Announcement Homepage (Figure 23). There are two buttons; Publish an Announcement button and Edit Announcement button.
+This is the Announcement Homepage (Figure 24). There are two buttons; Publish an Announcement button and Edit Announcement button.
 
-![figure24](https://image.ibb.co/c7Xxao/mobile4_2.png)
+![figure25](https://image.ibb.co/c7Xxao/mobile4_2.png)
 
-_Figure 24:_ Publish Announcement Page
+_Figure 25:_ Publish Announcement Page
 
-This is the Publish Announcement Page (Figure 24). You can publish a new announcement after entering a content, selecting an expiry date and clicking the publish button.
+This is the Publish Announcement Page (Figure 25). You can publish a new announcement after entering a content, selecting an expiry date and clicking the publish button.
 
-![figure25](https://image.ibb.co/bMr11T/mobile4_3.png)
+![figure26](https://image.ibb.co/bMr11T/mobile4_3.png)
 
-_Figure 25:_ Edit Announcement Page
+_Figure 26:_ Edit Announcement Page
 
-This is the Edit Announcement Page (Figure 25). You can update a selected announcement by entering a new content and clicking on the update button. You can delete a selected announcement by clicking on the delete button. 
+This is the Edit Announcement Page (Figure 26). You can update a selected announcement by entering a new content and clicking on the update button. You can delete a selected announcement by clicking on the delete button. 
 
-![figure26](https://image.ibb.co/hUvpo8/mobile5_1.png)
+![figure27](https://image.ibb.co/hUvpo8/mobile5_1.png)
 
-_Figure 26:_ Email Page
+_Figure 27:_ Email Page
 
-This page is the Email Page (Figure 26). You can see all emails in this page. Also, you can send a message with reply button.
+This page is the Email Page (Figure 27). You can see all emails in this page. Also, you can send a message with reply button.
 
-![figure27](https://image.ibb.co/fPJQT8/mobile5_2.png)
+![figure28](https://image.ibb.co/fPJQT8/mobile5_2.png)
 
-_Figure 27:_ Login Page on Mobile Application
+_Figure 28:_ Login Page on Mobile Application
 
-This page is the Email Reply Page (Figure 27). You can reply an email by typing in the sender’s email address, message subject and the message content with send button.
+This page is the Email Reply Page (Figure 28). You can reply an email by typing in the sender’s email address, message subject and the message content with send button.
 
 # 5. REFERENCES
   
