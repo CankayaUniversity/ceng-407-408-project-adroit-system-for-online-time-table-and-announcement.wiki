@@ -8,6 +8,8 @@ On students’ side, they will only be able to interact with the touchscreen. Th
 
 On teachers’ side, by using the Wi-Fi connection between Raspberry Pi and their PC or mobile application, they will be able to make changes to their time table such as adding meetings, office hours, rendezvous for meeting students, publishing new announcements. To be able to do all these actions, teachers must login to their pre-determined accounts. These accounts will be created to prevent students using those abilities.
 
+On admins’ side, by using the website, they will be able to add a teacher to the database and to verify the device.
+
 ## Website
 The website has been implemented for the use of teachers and admins. According to user type, the pages they use will change. First of all, all users have to login to the system by entering email and password for performing various actions by clicking login button (Figure 1). If user clicks on the remember me box, the user name will be automatically written on the next login. 
 ![Figure 1: Website- Login](https://i.imgur.com/sivIslN.png)   
