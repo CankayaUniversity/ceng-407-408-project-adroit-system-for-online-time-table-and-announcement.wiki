@@ -1,17 +1,17 @@
 # **User Manual**      
-# Table Of Contents
+##  Table Of Contents
 
-1.[Overview](#1-overview)   
+##  1.[Overview](#1-overview)   
 
-2.[User Interface & How to Use](#2-how-to-use)   
+##  2.[User Interface & How to Use](#2-how-to-use)   
 
-2.1.[Website](#2.1-website)    
+##  2.1.[Website](#2.1-website)    
 
-2.2.[Touchscreen](#2.2-touchscreen)    
+##  2.2.[Touchscreen](#2.2-touchscreen)    
 
-2.3.[Mobile Application](#2.3-mobile-application)  
+##  2.3.[Mobile Application](#2.3-mobile-application)  
   
-# 1. Overview
+##  1. Overview
 
 Adroit System for Online Time Table and Announcement is a real-time communication and an informative project that aims to replace the current paper-based announcement and time table methods. Another objective is to ease the communication between the teachers and students by using real-time communication. There will be different interfaces for students and teachers.
  
