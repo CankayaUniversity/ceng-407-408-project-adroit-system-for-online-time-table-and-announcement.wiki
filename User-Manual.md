@@ -1,7 +1,7 @@
-# User Manual      
-# **Table Of Contents**
+# **User Manual**      
+# Table Of Contents
 
-1.[Overview](#1-Overview)   
+1.[Overview](#1-overview)   
 
 2.[How to Use](#2-how-to-use)   
 
@@ -88,41 +88,59 @@ You can see the deleted emails by clicking the trash button. This is the Trash P
 
 
 ![Figure 10: Website- TrashEmail](https://i.imgur.com/dkERk0X.png)
-_Figure 10: Website-TrashEmail_   
+_Figure 10: Website-TrashEmail_ 
+
+  
 If you are an admin, you will see and use this homepage (Figure 11). There are three buttons; Verify the Device button, Add a Teacher button and Logout button. You can go to Verify the Device page by clicking Verify the Device button. You can go to Add a Teacher page by clicking Add a Teacher button.   
+
 
 ![Figure 11: Website- AdminHomepage](https://i.imgur.com/ja8fAhX.png)
 _Figure 11: Website-AdminHomepage_   
+
+
 You can go to verify the device page by clicking verify the device button. This is the Verify the Device Page (Figure 12). Device Id automatically comes up. You cannot change the Device Id. You can write new code for the device.    
+
 
 ![Figure 12: Website-VerifytheDevice](https://i.imgur.com/lXKl5xY.png)
 _Figure 12: Website-VerifytheDevice_  
 
+
 You can go to add a teacher page by clicking add a teacher button. This is the Add a Teacher Page (Figure 13). You can select a teacher and a device that are available. After these selections, by clicking the match button, you can match them.
  
+
 ![Figure 13: Website-AddTeacher](https://i.imgur.com/iRlVofA.png)
 _Figure 13: Website-AddTeacher_   
+
 
 ## 2.2 Touchscreen
 The website has been implemented for the use of students. If you are a student, you can use touchscreen to communicate with the teacher. You can navigate between the pages by using right arrow button and left arrow button. Timetable of the teacher displays to you on the main page of the touchscreen (Figure 14). If you click the right arrow button, you go to Email page. On the other hand, if you click the left arrow button, you go to Announcement page.
 
+
 ![Figure 14: Touchscreen- Timetable](https://i.imgur.com/YdWOEBV.png)    
 _Figure 14: Touchscreen- Timetable_      
 
+
 You can send an email to the teacher by selecting a template message and typing in their email address (Figure 15). You can select one of four template messages by clicking on the selected one. By clicking the numbers on the numpad, you can enter their student numbers. You can delete a number they entered by clicking the del button. You can delete all the entered numbers by clicking the res button. If you click the right arrow button, you go to Announcement page. On the other hand, if you click the left arrow button, you go to Timetable page.   
+
 
 ![Figure 15: Touchscreen-Email](https://i.imgur.com/P2jfcRA.png)    
 _Figure 15: Touchscreen-Email_   
 
+
 Announcements published by the teacher displays to you on announcement page (Figure 16). If you click the right arrow button, you go to Timetable page. On the other hand, if you click the left arrow button, you go to Email page.
+
+
 ![Figure 16: Touchscreen- Announcement](https://i.imgur.com/0jy9MXS.png)    
 _Figure 16: Touchscreen- Announcement_   
 
+
 ## 2.3 Mobile Application
 The mobile application has been implemented for the use of teacher. If you are a teacher, you can use mobile application to communicate with the students. You have to login to the system by entering email and password for performing various actions by clicking login button (Figure 17).  
-  
+ 
+ 
 ![LoginPageMobile](https://image.ibb.co/hbadwT/mobile1_1.png)  
 _Figure 17: Mobile Application-Login Page_   
+
 
 There are four buttons; timetable button, announcements button, email button and logout button. You can go to timetable page by clicking timetable button. You can go to announcement page by clicking announcement button. You can go to emails page by clicking the email button. You can logout from the system by clicking logout button.(Figure 18).   
 
@@ -130,21 +148,27 @@ There are four buttons; timetable button, announcements button, email button and
 ![Figure 18: Mobile Application-Teacher Homepage](https://image.ibb.co/iZQiVo/mobile2_1.png)   
 _Figure 18: Mobile Application-Teacher Homepage_   
 
+
 This page is the Timetable Page (Figure 19). You can add extra hours into your timetable by selecting day, hour and content. Also, you can delete all the edit extra hours in Timetable page. You can see your timetable for Tuesday by clicking the Tuesday button. You can see your timetable for Wednesday by clicking the Wednesday button. You can see your timetable for Thursday by clicking the Thursday button. You can see your timetable for Friday by clicking the Friday button(Figure 18).
   
 
 ![Figure 19: Mobile Application- TimeTable](https://image.ibb.co/iEMU38/mobile3_1.png)   
 _Figure 19: Mobile Application- TimeTable_   
 
+
 This is the Announcement Homepage (Figure 20). There are two buttons; Publish an Announcement button and Edit Announcement button. If you click the Publish an Announcement button, you are directed to Publish Announcement Page (Figure 21). On the other hand, if you click the Edit Announcement button, you are directed to Edit Announcement Page (Figure 22).
+
 
 ![Figure 20: Mobile Application- Announcement HomePage](https://image.ibb.co/gHYgGT/mobile4_1.png)       
 _Figure 20: Mobile Application- Announcement HomePage_   
 
+
 This is the Publish Announcement Page (Figure 21). You can publish a new announcement after entering a content, selecting an expiry date and clicking the publish button.
+
 
 ![Figure 21: Mobile Application- Publish Announcement Page](https://image.ibb.co/nDZowT/mobile4_2.png)       
 _Figure 21: Mobile Application- Publish Announcement Page_   
+
 
 This is the Edit Announcement Page (Figure 22). You can update a selected announcement by entering a new content and clicking on the update button. You can delete a selected announcement by clicking on the delete button.
 
@@ -152,11 +176,16 @@ This is the Edit Announcement Page (Figure 22). You can update a selected announ
 ![Figure 22: Mobile Application- Edit Announcement Page](https://image.ibb.co/fd1wi8/mobile4_3.png)       
 _Figure 22: Mobile Application- Edit Announcement Page_   
 
-This page is the Email Page (Figure 23). You can see all emails in this page. Also, you can send a message with reply button.  
+
+This page is the Email Page (Figure 23). You can see all emails in this page. Also, you can send a message with reply button. 
+
+ 
 ![Figure 23: Mobile Application- Email Page](https://image.ibb.co/m9qTwT/mobile5_1.png)   
 _Figure 23: Mobile Application- EmailPage_   
 
+
 This page is the Reply Page(Figure 24). You can reply an email by typing in the sender’s email address, message subject and the message content with send button.
+
 
 ![Figure 24: Mobile Application- Email-Reply Page](https://image.ibb.co/i1jtVo/mobile5_2.png)    
 _Figure 24: Mobile Application- Email-Reply Page_   
