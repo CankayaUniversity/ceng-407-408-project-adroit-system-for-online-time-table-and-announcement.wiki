@@ -194,7 +194,7 @@ _Figure 2:_ Activity Diagram of Touchscreen Usage
 
 Figure 2 shows how the interaction between the touchscreen and students occurs as an activity diagram. The student shall click on right or left arrow button on the screen or none of them. If he/she chooses not to click anything, the timetable stays on the screen. If the student presses the right arrow button, e-mail page appears on the screen. If he/she presses the right arrow button while on the e-mail page, the touchscreen returns to the main page. If the left arrow is pressed, the page goes to the announcements screen.
 
-## 2.3 Work Load Table
+## 2.4 Work Load Table
 ![workloadtable](https://i.imgur.com/3yLvY7E.png)   
 _Figure 3:_ Gantt Chart of Work Plan   
 Gantt Chart in Figure 3 represents whole development plan of the project. 
