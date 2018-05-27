@@ -21,3 +21,4 @@
 * [Project Work Plan](https://docs.google.com/spreadsheets/d/1R5OZuXpnrZETuuiR06nfPwE7E36ugMfoPXRMzjUD410/edit?usp=sharing)
 * [Test Plan, Test Design Specifications and Test Cases](https://github.com/CankayaUniversity/ceng-407-408-project-adroit-system-for-online-time-table-and-announcement/wiki/Test-Plan)
 * [User Manual](https://github.com/CankayaUniversity/ceng-407-408-project-adroit-system-for-online-time-table-and-announcement/wiki/User-Manual)
+* [Demo Video](https://www.youtube.com/watch?v=XQR9-DSAD4s&t=63s)
