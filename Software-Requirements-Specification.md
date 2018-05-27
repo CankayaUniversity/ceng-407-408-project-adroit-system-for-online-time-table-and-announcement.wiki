@@ -408,25 +408,5 @@ Since there will be three different roles for this project, the system will adap
 
      o	Verify a newly registered device.
  
-# 5. Appendix C: To Be Determined List
 
-* Communication Interfaces
-* Safety Requirements
-* Software Quality Requirements
-
-   o	Flexibility
-
-   o	Interoperability
-
-   o	Maintainability
-
-   o	Portability
-
-   o	Reliability
-
-   o	Reusability
-
-   o	Robustness
-
-   o	Testability
 
