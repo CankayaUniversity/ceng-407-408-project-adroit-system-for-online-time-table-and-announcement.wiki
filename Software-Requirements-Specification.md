@@ -290,13 +290,13 @@ _Figure 2:_ Mobile Application Use Case
 
 5.1. The teacher shall publish a new announcement which will be on display for a period of time that the teacher chose.
 
-****6.** Check Announcements **
+****6.** Check Announcements**
 
 6.1.	Teacher shall check all published announcements. 
 
 6.1.1.	If there are no announcements, a message will be displayed in the middle of the screen.
 
-****7.** Edit an Announcement **
+****7.** Edit an Announcement**
 
 7.1. Teacher shall modify his/her published announcements.
 
